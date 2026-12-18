@@ -1,0 +1,6 @@
+research/audit/_work/
+__pycache__/
+*.pyc
+.venv/
+results/raw/
+.DS_Store

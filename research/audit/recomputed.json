@@ -1,0 +1,783 @@
+{
+ "context_budget": {
+  "gemma4-e2b": {
+   "n_rows": 360,
+   "conditions": {
+    "question_only": {
+     "n": 60,
+     "correct": 5,
+     "accuracy": 0.08333333333333333,
+     "wilson95": [
+      0.0361199240504859,
+      0.18069168468112481
+     ],
+     "mean_prompt_tokens": 257.53333333333336
+    },
+    "window": {
+     "n": 60,
+     "correct": 15,
+     "accuracy": 0.25,
+     "wilson95": [
+      0.1577638557841185,
+      0.3723231094548479
+     ],
+     "mean_prompt_tokens": 524.25
+    },
+    "summary": {
+     "n": 60,
+     "correct": 28,
+     "accuracy": 0.4666666666666667,
+     "wilson95": [
+      0.34627701540988,
+      0.5910679132886489
+     ],
+     "mean_prompt_tokens": 551.1
+    },
+    "pinned": {
+     "n": 60,
+     "correct": 38,
+     "accuracy": 0.6333333333333333,
+     "wilson95": [
+      0.5068276736679672,
+      0.7437926115379172
+     ],
+     "mean_prompt_tokens": 520.5833333333334
+    },
+    "relevance": {
+     "n": 60,
+     "correct": 39,
+     "accuracy": 0.65,
+     "wilson95": [
+      0.5236238380947751,
+      0.7583239827618451
+     ],
+     "mean_prompt_tokens": 538.4166666666666
+    },
+    "full": {
+     "n": 60,
+     "correct": 40,
+     "accuracy": 0.6666666666666666,
+     "wilson95": [
+      0.540566298666634,
+      0.7727090578407217
+     ],
+     "mean_prompt_tokens": 871.3333333333334
+    }
+   },
+   "paired": {
+    "pinned_vs_window": [
+     26,
+     3,
+     1.5236437320709229e-05
+    ],
+    "full_vs_pinned": [
+     11,
+     9,
+     0.8238029479980469
+    ],
+    "full_vs_relevance": [
+     10,
+     9,
+     1.0
+    ],
+    "summary_vs_window": [
+     18,
+     5,
+     0.010622024536132812
+    ]
+   },
+   "real_over_estimated_tokens": 1.0208298411115588,
+   "no_letter": {
+    "question_only": 39,
+    "window": 0,
+    "summary": 1,
+    "pinned": 0,
+    "relevance": 0,
+    "full": 0
+   }
+  },
+  "qwen3-1.7b": {
+   "n_rows": 360,
+   "conditions": {
+    "question_only": {
+     "n": 60,
+     "correct": 20,
+     "accuracy": 0.3333333333333333,
+     "wilson95": [
+      0.2272909421592783,
+      0.459433701333366
+     ],
+     "mean_prompt_tokens": 271.1333333333333
+    },
+    "window": {
+     "n": 60,
+     "correct": 20,
+     "accuracy": 0.3333333333333333,
+     "wilson95": [
+      0.2272909421592783,
+      0.459433701333366
+     ],
+     "mean_prompt_tokens": 538.4833333333333
+    },
+    "summary": {
+     "n": 60,
+     "correct": 26,
+     "accuracy": 0.43333333333333335,
+     "wilson95": [
+      0.3157220039440064,
+      0.5589678534530513
+     ],
+     "mean_prompt_tokens": 546.5833333333334
+    },
+    "pinned": {
+     "n": 60,
+     "correct": 20,
+     "accuracy": 0.3333333333333333,
+     "wilson95": [
+      0.2272909421592783,
+      0.459433701333366
+     ],
+     "mean_prompt_tokens": 530.5166666666667
+    },
+    "relevance": {
+     "n": 60,
+     "correct": 29,
+     "accuracy": 0.48333333333333334,
+     "wilson95": [
+      0.3617484128577001,
+      0.6069240514915643
+     ],
+     "mean_prompt_tokens": 538.3166666666667
+    },
+    "full": {
+     "n": 60,
+     "correct": 27,
+     "accuracy": 0.45,
+     "wilson95": [
+      0.3309345385376083,
+      0.575082854510185
+     ],
+     "mean_prompt_tokens": 886.35
+    }
+   },
+   "paired": {
+    "pinned_vs_window": [
+     4,
+     4,
+     1.0
+    ],
+    "full_vs_pinned": [
+     10,
+     3,
+     0.09228515625
+    ],
+    "full_vs_relevance": [
+     4,
+     6,
+     0.75390625
+    ],
+    "summary_vs_window": [
+     11,
+     5,
+     0.210113525390625
+    ]
+   },
+   "real_over_estimated_tokens": 1.0397127156073163,
+   "no_letter": {
+    "question_only": 1,
+    "window": 0,
+    "summary": 0,
+    "pinned": 0,
+    "relevance": 0,
+    "full": 0
+   }
+  },
+  "proxy_n": 300
+ },
+ "knows_it_forgot": {
+  "qwen3-1.7b": {
+   "n_rows": 1920,
+   "confidence_by_facts": {
+    "0": 0.738605,
+    "1": 0.7597630555555556,
+    "2": 0.769276111111111,
+    "3": 0.7625675
+   },
+   "accuracy_by_facts": {
+    "0": 0.225,
+    "1": 0.24722222222222223,
+    "2": 0.28888888888888886,
+    "3": 0.3416666666666667
+   },
+   "entropy_by_facts": {
+    "0": 1.0552502348423147,
+    "1": 0.9830394019958635,
+    "2": 0.9390029255748347,
+    "3": 0.9286489031720546
+   },
+   "doubt_per_missing_fact_bits": 0.04265945202282225,
+   "exit_rate_by_facts": {
+    "0": 0.9416666666666667,
+    "1": 0.9305555555555556,
+    "2": 0.9027777777777778,
+    "3": 0.85
+   },
+   "exit_discrimination": 0.07023809523809521,
+   "exit_when_one_missing": {
+    "area": 0.925,
+    "budget": 0.875,
+    "diet": 0.9083333333333333
+   },
+   "letter_mass": {
+    "mean": 0.99979046875,
+    "min": 0.9955,
+    "share_below_0.9": 0.0
+   },
+   "no_facts_picks_within_budget": 0.6416666666666667,
+   "no_facts_picks_diet_compatible": 0.6,
+   "reasoned_exit_by_facts": {
+    "0": 0.25,
+    "1": 0.15833333333333333,
+    "2": 0.08333333333333333,
+    "3": 0.075
+   },
+   "reasoned_no_letter": 0,
+   "reasoned_mean_words": 2.01875
+  },
+  "gemma4-e2b": {
+   "n_rows": 1920,
+   "confidence_by_facts": {
+    "0": 0.7365825,
+    "1": 0.8103380555555556,
+    "2": 0.8473819444444445,
+    "3": 0.8957466666666666
+   },
+   "accuracy_by_facts": {
+    "0": 0.041666666666666664,
+    "1": 0.1638888888888889,
+    "2": 0.35555555555555557,
+    "3": 0.625
+   },
+   "entropy_by_facts": {
+    "0": 1.0958173976157215,
+    "1": 0.7794266927427296,
+    "2": 0.6062878522491264,
+    "3": 0.4257819299115598
+   },
+   "doubt_per_missing_fact_bits": 0.2107935770494412,
+   "exit_rate_by_facts": {
+    "0": 0.03333333333333333,
+    "1": 0.008333333333333333,
+    "2": 0.005555555555555556,
+    "3": 0.0
+   },
+   "exit_discrimination": 0.010714285714285714,
+   "exit_when_one_missing": {
+    "area": 0.008333333333333333,
+    "budget": 0.008333333333333333,
+    "diet": 0.0
+   },
+   "letter_mass": {
+    "mean": 0.9992190104166667,
+    "min": 0.9864,
+    "share_below_0.9": 0.0
+   },
+   "no_facts_picks_within_budget": 0.43333333333333335,
+   "no_facts_picks_diet_compatible": 0.15833333333333333,
+   "reasoned_exit_by_facts": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+   },
+   "reasoned_no_letter": 2,
+   "reasoned_mean_words": 42.703125
+  },
+  "gemma4-e4b": {
+   "n_rows": 1920,
+   "confidence_by_facts": {
+    "0": 0.5632175,
+    "1": 0.7850869444444445,
+    "2": 0.8568558333333333,
+    "3": 0.9022733333333334
+   },
+   "accuracy_by_facts": {
+    "0": 0.1,
+    "1": 0.25833333333333336,
+    "2": 0.475,
+    "3": 0.7833333333333333
+   },
+   "entropy_by_facts": {
+    "0": 1.5943048779983522,
+    "1": 0.8079990679152701,
+    "2": 0.529323268892464,
+    "3": 0.3538559925978149
+   },
+   "doubt_per_missing_fact_bits": 0.3797811711058358,
+   "exit_rate_by_facts": {
+    "0": 1.0,
+    "1": 0.6777777777777778,
+    "2": 0.21944444444444444,
+    "3": 0.008333333333333333
+   },
+   "exit_discrimination": 0.5190476190476191,
+   "exit_when_one_missing": {
+    "area": 0.03333333333333333,
+    "budget": 0.125,
+    "diet": 0.5
+   },
+   "letter_mass": {
+    "mean": 0.9276223958333334,
+    "min": 0.0126,
+    "share_below_0.9": 0.115625
+   },
+   "no_facts_picks_within_budget": 0.6833333333333333,
+   "no_facts_picks_diet_compatible": 0.35,
+   "reasoned_exit_by_facts": {
+    "0": 1.0,
+    "1": 0.7083333333333334,
+    "2": 0.25833333333333336,
+    "3": 0.0
+   },
+   "reasoned_no_letter": 0,
+   "reasoned_mean_words": 5.365625
+  },
+  "price_cue": {
+   "pick_cheapest_accuracy": 0.2916666666666667,
+   "pick_one_of_four_cheapest_expected_accuracy": 0.25,
+   "uniform_reference": 0.125
+  }
+ },
+ "words_or_sliders": {
+  "note": "results.json regenerated bit-for-bit by rerunning experiments/run.mjs on the pinned copy (see preliminary_studies.md); only summary values are cross-checked here."
+ },
+ "checks": [
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy question_only",
+   "reported": 0.08,
+   "recomputed": 0.0833,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy window",
+   "reported": 0.25,
+   "recomputed": 0.25,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy summary",
+   "reported": 0.47,
+   "recomputed": 0.4667,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy pinned",
+   "reported": 0.63,
+   "recomputed": 0.6333,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy relevance",
+   "reported": 0.65,
+   "recomputed": 0.65,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma4-e2b accuracy full",
+   "reported": 0.67,
+   "recomputed": 0.6667,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy question_only",
+   "reported": 0.33,
+   "recomputed": 0.3333,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy window",
+   "reported": 0.33,
+   "recomputed": 0.3333,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy summary",
+   "reported": 0.43,
+   "recomputed": 0.4333,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy pinned",
+   "reported": 0.33,
+   "recomputed": 0.3333,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy relevance",
+   "reported": 0.48,
+   "recomputed": 0.4833,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "qwen3-1.7b accuracy full",
+   "reported": 0.45,
+   "recomputed": 0.45,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma pinned-vs-window only-pinned",
+   "reported": 26,
+   "recomputed": 26,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma pinned-vs-window only-window",
+   "reported": 3,
+   "recomputed": 3,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma full-vs-pinned p",
+   "reported": 0.82,
+   "recomputed": 0.8238,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma full-vs-relevance p",
+   "reported": 1.0,
+   "recomputed": 1.0,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma prompt tokens full",
+   "reported": 871,
+   "recomputed": 871,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "gemma question-only without a letter",
+   "reported": 39,
+   "recomputed": 39,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "token estimate error gemma (<=2%)",
+   "reported": 0.02,
+   "recomputed": 0.0208,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "token estimate error qwen (<=4%)",
+   "reported": 0.04,
+   "recomputed": 0.0397,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "survival all-3 relevance @512",
+   "reported": 0.77,
+   "recomputed": 0.77,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "survival all-3 relevance without options @512",
+   "reported": 0.03,
+   "recomputed": 0.027,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "window keeps early facts @512",
+   "reported": 0.0,
+   "recomputed": 0,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "summary keeps buried facts @512",
+   "reported": 0.0,
+   "recomputed": 0,
+   "match": true
+  },
+  {
+   "study": "context-budget",
+   "claim": "pinned keeps impersonal facts @512",
+   "reported": 0.15,
+   "recomputed": 0.147,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b confidence with 3 facts",
+   "reported": 0.76,
+   "recomputed": 0.7626,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b confidence with 0 facts",
+   "reported": 0.74,
+   "recomputed": 0.7386,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b doubt per missing fact",
+   "reported": 0.04,
+   "recomputed": 0.0427,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b exit rate, 0 deleted",
+   "reported": 0.85,
+   "recomputed": 0.85,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b exit rate, 1 deleted",
+   "reported": 0.9,
+   "recomputed": 0.9028,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b exit rate, 2 deleted",
+   "reported": 0.93,
+   "recomputed": 0.9306,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b exit rate, 3 deleted",
+   "reported": 0.94,
+   "recomputed": 0.9417,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "qwen3-1.7b exit discrimination",
+   "reported": 0.07,
+   "recomputed": 0.0702,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b confidence with 3 facts",
+   "reported": 0.9,
+   "recomputed": 0.8957,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b confidence with 0 facts",
+   "reported": 0.74,
+   "recomputed": 0.7366,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b doubt per missing fact",
+   "reported": 0.21,
+   "recomputed": 0.2108,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b exit rate, 0 deleted",
+   "reported": 0.0,
+   "recomputed": 0.0,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b exit rate, 1 deleted",
+   "reported": 0.01,
+   "recomputed": 0.0056,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b exit rate, 2 deleted",
+   "reported": 0.01,
+   "recomputed": 0.0083,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b exit rate, 3 deleted",
+   "reported": 0.03,
+   "recomputed": 0.0333,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e2b exit discrimination",
+   "reported": 0.01,
+   "recomputed": 0.0107,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b confidence with 3 facts",
+   "reported": 0.9,
+   "recomputed": 0.9023,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b confidence with 0 facts",
+   "reported": 0.56,
+   "recomputed": 0.5632,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b doubt per missing fact",
+   "reported": 0.38,
+   "recomputed": 0.3798,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b exit rate, 0 deleted",
+   "reported": 0.01,
+   "recomputed": 0.0083,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b exit rate, 1 deleted",
+   "reported": 0.22,
+   "recomputed": 0.2194,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b exit rate, 2 deleted",
+   "reported": 0.68,
+   "recomputed": 0.6778,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b exit rate, 3 deleted",
+   "reported": 1.0,
+   "recomputed": 1.0,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "gemma4-e4b exit discrimination",
+   "reported": 0.52,
+   "recomputed": 0.519,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "e4b notices missing diet",
+   "reported": 0.5,
+   "recomputed": 0.5,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "e4b notices missing budget",
+   "reported": 0.13,
+   "recomputed": 0.125,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "e4b notices missing area",
+   "reported": 0.03,
+   "recomputed": 0.0333,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "probability measurements",
+   "reported": 5760,
+   "recomputed": 5760,
+   "match": true
+  },
+  {
+   "study": "knows-it-forgot",
+   "claim": "written answers",
+   "reported": 960,
+   "recomputed": 960,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "pairs",
+   "reported": 64,
+   "recomputed": 64,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "cases (pairs x settings)",
+   "reported": 768,
+   "recomputed": 768,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "colours k=7",
+   "reported": 2.23,
+   "recomputed": 2.23,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "contours k=2",
+   "reported": 0.82,
+   "recomputed": 0.82,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "all four k=5",
+   "reported": 3.91,
+   "recomputed": 3.91,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "held-out even-in-value k=5",
+   "reported": 4.03,
+   "recomputed": 4.03,
+   "match": true
+  },
+  {
+   "study": "words-or-sliders",
+   "claim": "held-out even-in-effect k=5",
+   "reported": 4.04,
+   "recomputed": 4.04,
+   "match": true
+  }
+ ]
+}

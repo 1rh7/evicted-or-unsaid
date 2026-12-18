@@ -1,0 +1,18 @@
+# Hypothèses
+
+Les huit hypothèses du prompt maître (H1 à H8) sont reprises telles quelles. Pour chacune, l'hypothèse nulle, le contraste, l'unité d'analyse, l'effet minimal et le critère de réfutation seront écrits **avant** le test, après la revue de littérature.
+
+État au 2026-12-18 :
+
+| ID | Hypothèse | État |
+|---|---|---|
+| H1 | Un budget réduit augmente les pertes pertinentes. | Déjà observé dans context-budget (étude préliminaire, tâche unique). |
+| H2 | La confiance reste trop élevée quand les faits disparaissent. | Observé pour qwen3:1.7b et gemma4:e2b. **Non établi pour gemma4:e4b** après l'audit (voir `preliminary_studies.md`, §4.1). |
+| H3 | Le registre améliore la détection d'insuffisance. | Non testé. Contraste principal pressenti (MVT-1). |
+| H4 | La récupération ciblée améliore les réponses. | Non testé. |
+| H5 | TRACE réduit les erreurs à forte confiance. | Non testé. |
+| H6 | TRACE améliore le compromis coût–fiabilité. | Non testé. |
+| H7 | Le gain est plus grand pour les petits modèles. | Non testé. Trois modèles de deux familles ne suffisent pas à l'établir. |
+| H8 | L'abstention contrôlée évite des erreurs sans excès de refus. | Non testé. |
+
+**Contraste principal pressenti :** exactitude de l'action, TRACE-Metadata contre B10, sur des triplets à contexte actif identique. À figer avant le pilote.

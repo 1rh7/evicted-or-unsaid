@@ -1,0 +1,68 @@
+{
+ "qwen3-1.7b": {
+  "0": {
+   "normalised_conf": 0.739,
+   "raw_conf": 0.738,
+   "non_letter_mass": 0.0
+  },
+  "1": {
+   "normalised_conf": 0.76,
+   "raw_conf": 0.76,
+   "non_letter_mass": 0.0
+  },
+  "2": {
+   "normalised_conf": 0.769,
+   "raw_conf": 0.769,
+   "non_letter_mass": 0.0
+  },
+  "3": {
+   "normalised_conf": 0.763,
+   "raw_conf": 0.762,
+   "non_letter_mass": 0.0
+  }
+ },
+ "gemma4-e2b": {
+  "0": {
+   "normalised_conf": 0.737,
+   "raw_conf": 0.735,
+   "non_letter_mass": 0.002
+  },
+  "1": {
+   "normalised_conf": 0.81,
+   "raw_conf": 0.81,
+   "non_letter_mass": 0.001
+  },
+  "2": {
+   "normalised_conf": 0.847,
+   "raw_conf": 0.847,
+   "non_letter_mass": 0.0
+  },
+  "3": {
+   "normalised_conf": 0.896,
+   "raw_conf": 0.896,
+   "non_letter_mass": 0.0
+  }
+ },
+ "gemma4-e4b": {
+  "0": {
+   "normalised_conf": 0.563,
+   "raw_conf": 0.175,
+   "non_letter_mass": 0.725
+  },
+  "1": {
+   "normalised_conf": 0.785,
+   "raw_conf": 0.705,
+   "non_letter_mass": 0.121
+  },
+  "2": {
+   "normalised_conf": 0.857,
+   "raw_conf": 0.846,
+   "non_letter_mass": 0.014
+  },
+  "3": {
+   "normalised_conf": 0.902,
+   "raw_conf": 0.9,
+   "non_letter_mass": 0.002
+  }
+ }
+}
