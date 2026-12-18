@@ -63,9 +63,9 @@ Rappel des faits évincés par le meilleur système sans registre (mémoire stru
 | 8–12 | 300 | 15 | 96 % [95–98] | 84 % | 495 |
 | 40 | 200 | 74 | 94 % [92–96] | 71 % | 2 302 |
 | 100 | 100 | 194 | 87 % [83–91] | 54 % | 5 956 |
-| 200 | 60 | 394 | 90 % [85–95] | 58 % | 12 033 |
+| 200 | 60 | 394 | 91 % [85–95] | 58 % | 12 033 |
 
-**Correction de la conclusion précédente.** « Presque mort » était trop fort. Le rappel baisse quand l'archive grossit, puis se stabilise autour de 87–90 % : il reste environ 10 points de marge sur les longues conversations. L'écart entre 100 et 200 tours est dans le bruit (60 conversations seulement à 200 tours).
+**Correction de la conclusion précédente.** « Presque mort » était trop fort. Le rappel baisse quand l'archive grossit, puis se stabilise autour de 87–91 % : il reste environ 10 points de marge sur les longues conversations. L'écart entre 100 et 200 tours est dans le bruit (60 conversations seulement à 200 tours).
 
 **Ce qui ne change pas.** Les faits formulés explicitement sont retrouvés à 100 % à toutes les longueurs. Toute la marge est sur les faits implicites, et un registre rempli par les mêmes règles ne les reconnaît pas davantage. Le registre ne peut donc pas combler cette marge par lui-même ; il faudrait un meilleur extracteur, ce qui est une autre question.
 

@@ -1,6 +1,6 @@
 # MVT-1 — résultat du pilote sur la décision
 
-Exécuté le 2026-12-18 selon `protocol_mvt1.md`, commité avant le lancement (commit `26d6010`).
+Exécuté le 2026-12-18 selon `protocol_mvt1.md`, commité avant le lancement (commit `bea81bd`).
 Commandes : `python experiments/mvt1_run.py <modèle> --n 150`, puis `python experiments/mvt1_analyse.py`.
 Données brutes : `results/raw/mvt1-*.jsonl` (9 900 mesures). Résumé : `results/mvt1_summary.json`.
 **C'est un pilote exploratoire.** Rien ici n'est une confirmation.

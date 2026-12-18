@@ -1,6 +1,6 @@
 # MVT-2 — qui doit décider : le modèle ou une règle hors modèle ?
 
-Exécuté le 2026-12-18 selon `protocol_mvt2.md`, commité avant le lancement (commit `688c2bf`).
+Exécuté le 2026-12-18 selon `protocol_mvt2.md`, commité avant le lancement (commit `b795cd0`).
 Commandes : `python experiments/mvt2_run.py <modèle> --n 150`, puis `python experiments/mvt2_analyse.py`.
 Données brutes : `results/raw/mvt2-*.jsonl` (18 000 mesures, 1 appel en erreur). Résumé : `results/mvt2_summary.json`.
 **Pilote exploratoire.** Trois petits modèles, une tâche synthétique.

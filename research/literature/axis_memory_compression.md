@@ -2,7 +2,7 @@
 
 Literature search for TRACE (working title), run on 2026-12-18. Companion table: `axis_memory_compression.csv` (37 entries).
 
-**How to read this.** Every entry has a primary URL that was opened or that appeared in search results. Pages were read through a summarising fetch tool, so numbers come from abstracts, official repositories, or search summaries of the paper, not from a full read of each PDF. Anything not confirmed is marked "unverified" in the CSV. Before citing a 2026 preprint in a paper, read it in full: this area is moving weekly and several of the closest works are less than six months old.
+**How to read this.** Every entry has a primary URL that was opened or that appeared in search results. Only abstract pages and summaries were read at this stage, so numbers come from abstracts, official repositories, or search summaries of the paper, not from a full read of each PDF. Anything not confirmed is marked "unverified" in the CSV. Before citing a 2026 preprint in a paper, read it in full: this area is moving weekly and several of the closest works are less than six months old.
 
 ## 1. What is established
 

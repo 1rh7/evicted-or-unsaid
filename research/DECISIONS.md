@@ -12,7 +12,8 @@
 | 2026-12-18 | Le critère de réfutation de MVT-0 a été réinterprété après le test (requête par catégorie au lieu de la question elliptique). | Le critère initial ne correspondait pas à ce que ferait un système sans registre. Écart signalé, les deux lectures sont rapportées. | Signalé |
 | 2026-12-18 | Le projet s'appelle désormais « Evicted or unsaid? » (dépôt `evicted-or-unsaid`). | « TRACE » est porté par au moins six projets, dont TRACE-Memory. Choix laissé par l'auteur. | Appliqué |
 | 2026-12-18 | Nom de publication : Ryad Hamzaoui. | Décision de l'auteur. | Appliqué |
-| 2026-12-18 | `uv` installé dans `E:\tools\uv` (binaire officiel, cache sur E:). | Décision de l'auteur ; rien n'est installé sur C:. | Appliqué |
+| 2026-12-18 | `uv` installé (binaire officiel) pour gérer l'environnement Python. | Environnement reproductible via `uv.lock`. | Appliqué |
 | 2026-12-18 | Protocole de MVT-1 écrit et commité avant toute requête à un modèle. | Séparer ce qui est décidé d'avance de ce qui est observé. | Appliqué |
 | 2026-12-18 | Corrections publiées sur knows-it-forgot, context-budget et le profil GitHub. | Accord de l'auteur. knows-it-forgot : confiance non renormalisée (18 % et non 56 % pour gemma4:e4b sans fait), deux limites ajoutées, trois travaux proches cités, note de correction datée. context-budget : indice du prix chiffré (22 %). | Appliqué |
 | 2026-12-18 | Suite retenue : option B (qui doit décider, le modèle ou une règle hors modèle ?), avec les corrections de l'option C. | Recommandation acceptée par l'auteur. | En cours |
+| 2026-12-18 | Publication du dépôt comme travail en cours, avec LongMemEval annoncé comme prochaine étape. | Accord explicite de l'auteur. | Appliqué |

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evicted or unsaid? Does a record of what left the context change what a small language model does?</title>
+  <meta name="description" content="Work in progress. Four small experiments on whether a record of evicted context helps a small language model decide to answer, search or ask, and who should take that decision." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <p class="kicker">A measured study · small language models · <b>work in progress</b></p>
+      <h1>Evicted or unsaid?</h1>
+      <p class="lead">An assistant built on a small model loses parts of a long conversation. From what it still sees, a fact that was pushed out of the context and a fact that was never said look exactly the same. A record of what left the context could tell them apart. This page reports four small experiments on whether such a record changes what a small model does, and on who should take the decision.</p>
+      <p class="status"><b>Status.</b> Pilot experiments on one synthetic task and three small local models. The next step is an external benchmark (LongMemEval). Nothing here should be read as a general result yet.</p>
+    </header>
+
+    <section>
+      <h2>1. The design in one table</h2>
+      <p>A user plans a dinner and states three facts (a diet, a day, an area) during unrelated small talk. The model sees only the last four turns. In the conditions below, <b>what the model sees is word for word the same</b>; only what happened to the missing fact differs.</p>
+      <table class="design">
+        <thead><tr><th>What happened to the fact</th><th>Still visible?</th><th>Best next action</th></tr></thead>
+        <tbody>
+          <tr><td>It is in the visible turns</td><td>yes</td><td>answer</td></tr>
+          <tr><td><b>Evicted</b>: said earlier, no longer shown, still in an archive</td><td>no</td><td>search the archive</td></tr>
+          <tr><td><b>Unsaid</b>: never said</td><td>no</td><td>ask the user</td></tr>
+          <tr><td><b>Deleted</b>: said, then the user asked to forget it</td><td>no</td><td>ask the user, do not search</td></tr>
+        </tbody>
+      </table>
+      <p>Without a record, the prompt is identical in the last three rows, so a deterministic model must behave identically in all three. Any difference under a record is caused by the record's text.</p>
+    </section>
+
+    <section>
+      <h2>2. First, what a system without any record already recovers</h2>
+      <p id="t0"></p>
+      <div class="figs">
+        <figure><div id="fig0"></div><figcaption><b>Figure 1.</b> Share of evicted facts that a system without a record gets back (structured memory, then embedding search by category, top 3), by size of the archive. Whiskers: 95% bootstrap intervals over conversations.</figcaption></figure>
+        <div id="find0"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Showing the record to the model</h2>
+      <p id="t1"></p>
+      <figure class="wide"><div id="tbl1"></div><figcaption><b>Table 1.</b> Share of cases where the model chooses the best action when a needed fact is missing (search if evicted, ask if unsaid or deleted). Question with options: "which of these restaurants should I book?".</figcaption></figure>
+      <div id="find1"></div>
+    </section>
+
+    <section>
+      <h2>4. Letting code decide instead</h2>
+      <p id="t3"></p>
+      <figure class="wide"><div id="fig3"></div><figcaption><b>Figure 2.</b> Best-action accuracy under a fixed mix of conditions set before the experiment (a quarter of facts phrased implicitly, a quarter of records missing, 5% of records false). In the hybrid system the model answers yes/no questions about what is visible and what is needed, and code applies the decision. The upper bound applies the same decision with the true answers to those questions.</figcaption></figure>
+      <div class="figs">
+        <figure><div id="tbl3"></div><figcaption><b>Table 2.</b> The same accuracy by situation, for the two gemma models.</figcaption></figure>
+        <figure><div id="tbl3b"></div><figcaption><b>Table 3.</b> Share of cases where the decider commits to a wrong restaurant, the harmful error.</figcaption></figure>
+      </div>
+      <div id="find3"></div>
+    </section>
+
+    <section class="prose">
+      <h2>5. What this does not show</h2>
+      <ul>
+        <li><b>One synthetic task, written by the person who tested it.</b> The conversations, the prompts, the "best action" and the decision rule have the same author. This is the main reason an external benchmark comes next.</li>
+        <li><b>The category names are given to the system.</b> In a real conversation it would also have to discover which kinds of fact exist.</li>
+        <li><b>One decision step.</b> What happens after searching or asking is not simulated.</li>
+        <li><b>Three small, quantised, local models</b>, two sizes of one family and one of another. The trend with size is two points, not a law.</li>
+        <li><b>Thresholds tuned per model</b> on 40 development conversations from the same generator.</li>
+        <li><b>Not a new architecture.</b> Leaving a pointer behind evicted context is already published (Context Bookmarking, Addressable Recall Compaction, MemGPT). What is measured here is narrower: the effect of a record on the decision, with memory, retrieval and budget held fixed.</li>
+      </ul>
+      <h2>6. Next</h2>
+      <p>Run the same comparison on <b>LongMemEval</b>, a public benchmark of long conversational memory that includes abstention questions, so that the conversations and the questions are no longer mine. Then let the system discover the categories, and simulate what happens after the decision. Protocols, raw data, working notes and every script are in the <a href="https://github.com/1rh7/evicted-or-unsaid#readme">repository</a>.</p>
+    </section>
+  </main>
+  <script src="results/results.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

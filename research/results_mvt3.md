@@ -1,6 +1,6 @@
 # MVT-3 — la même question, sans dire au système ce dont la question a besoin
 
-Exécuté le 2026-12-18 selon `protocol_mvt3.md`, commité avant le lancement (commit `41ffb9a`).
+Exécuté le 2026-12-18 selon `protocol_mvt3.md`, commité avant le lancement (commit `c2ae615`).
 Commandes : `python experiments/mvt3_run.py <modèle> --n 150`, puis `python experiments/mvt3_analyse.py`.
 Données brutes : `results/raw/mvt3-*.jsonl` (32 400 mesures, aucune erreur). Résumé : `results/mvt3_summary.json`.
 **Pilote exploratoire.** Trois petits modèles, une tâche synthétique.

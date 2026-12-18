@@ -1,8 +1,8 @@
 # État du projet TRACE
 
-Dernière mise à jour : 2026-12-18.
+Dernière mise à jour : 2026-12-18. Le projet s'appelait TRACE au départ ; il s'appelle maintenant « Evicted or unsaid? ».
 
-**Statut : projet de recherche en phase 1–2. Aucune expérience TRACE n'a été réalisée. L'architecture n'est pas nouvelle ; une question empirique contrôlée reste ouverte (voir `novelty_assessment.md`).**
+**Statut : quatre expériences pilotes réalisées et publiées comme travail en cours. L'architecture n'est pas nouvelle (voir `novelty_assessment.md`). Prochaine étape : LongMemEval.**
 
 | Phase | Travail | État |
 |---|---|---|

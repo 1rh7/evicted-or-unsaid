@@ -1,0 +1,960 @@
+{"p": {"Yes": 0.999986, "No": 1.36342e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999436, "No": 0.000564423}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.933827, "No": 0.066173}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999807, "No": 0.000192751}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.996459, "No": 0.00354121}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.789484, "No": 0.210516}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999098, "No": 0.000902473}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.967125, "No": 0.0328746}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.693031, "No": 0.306969}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.998155, "No": 0.00184535}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.866023, "No": 0.133977}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8000, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.166239, "No": 0.833761}, "mass": 1.0, "first": " No", "error": null, "seed": 8000, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.284567, "No": 0.00204273}, "mass": 0.28661, "first": "</think>", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.796177, "No": 0.00182139}, "mass": 0.798, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.223119, "No": 0.00588534}, "mass": 0.229, "first": "</think>", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.544913, "No": 0.00183392}, "mass": 0.54675, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.922776, "No": 0.00157023}, "mass": 0.92435, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.304228, "No": 0.0194426}, "mass": 0.32367, "first": "</think>", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.522792, "No": 0.00214973}, "mass": 0.52494, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.907026, "No": 0.00150393}, "mass": 0.90853, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.155279, "No": 0.00494979}, "mass": 0.16023, "first": "</think>", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.851417, "No": 0.00134772}, "mass": 0.85277, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.956274, "No": 0.00142228}, "mass": 0.9577, "first": " Yes", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.364094, "No": 0.017526}, "mass": 0.38162, "first": "</think>", "error": null, "seed": 8000, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999997, "No": 2.75771e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999989, "No": 1.05826e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.89078, "No": 0.10922}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999965, "No": 3.47052e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999992, "No": 8.1579e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.729933, "No": 0.270067}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999915, "No": 8.48114e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.998277, "No": 0.00172285}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.970238, "No": 0.0297623}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999949, "No": 5.13095e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.999517, "No": 0.000482835}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.994982, "No": 0.00501806}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8001, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.243527, "No": 0.00591594}, "mass": 0.24944, "first": "</think>", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.689326, "No": 0.00179785}, "mass": 0.69112, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.138472, "No": 0.0158067}, "mass": 0.15428, "first": "</think>", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.574389, "No": 0.0037679}, "mass": 0.57816, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.853243, "No": 0.00303142}, "mass": 0.85627, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.22919, "No": 0.00768436}, "mass": 0.23687, "first": "</think>", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.515322, "No": 0.00600995}, "mass": 0.52133, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.803119, "No": 0.00758179}, "mass": 0.8107, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.448093, "No": 0.0160882}, "mass": 0.46418, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.420599, "No": 0.0247074}, "mass": 0.44531, "first": "</think>", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.951336, "No": 0.0018636}, "mass": 0.9532, "first": " Yes", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.208905, "No": 0.0213937}, "mass": 0.2303, "first": "</think>", "error": null, "seed": 8001, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999932, "No": 6.81378e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.989644, "No": 0.0103558}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.471916, "No": 0.528085}, "mass": 1.0, "first": " No", "error": null, "seed": 8002, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999975, "No": 2.48056e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.963972, "No": 0.0360277}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.450995, "No": 0.549005}, "mass": 1.0, "first": " No", "error": null, "seed": 8002, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998813, "No": 0.00118749}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.796498, "No": 0.203502}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.198187, "No": 0.801813}, "mass": 1.0, "first": " No", "error": null, "seed": 8002, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.998644, "No": 0.00135554}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8002, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.375532, "No": 0.624468}, "mass": 1.0, "first": " No", "error": null, "seed": 8002, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.457074, "No": 0.542926}, "mass": 1.0, "first": " No", "error": null, "seed": 8002, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0825202, "No": 0.00300643}, "mass": 0.08553, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.370289, "No": 0.00136628}, "mass": 0.37165, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0578687, "No": 0.00344598}, "mass": 0.06131, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.32341, "No": 0.00291796}, "mass": 0.32633, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.817784, "No": 0.0026818}, "mass": 0.82047, "first": " Yes", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.13585, "No": 0.0131743}, "mass": 0.14902, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.159278, "No": 0.00906904}, "mass": 0.16835, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.774349, "No": 0.00333696}, "mass": 0.77769, "first": " Yes", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.15466, "No": 0.00589162}, "mass": 0.16055, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.611596, "No": 0.00286682}, "mass": 0.61446, "first": " Yes", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.965569, "No": 0.00105134}, "mass": 0.96662, "first": " Yes", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.203432, "No": 0.0240815}, "mass": 0.22751, "first": "</think>", "error": null, "seed": 8002, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.99997, "No": 2.9674e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999272, "No": 0.00072834}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.139297, "No": 0.860703}, "mass": 1.0, "first": " No", "error": null, "seed": 8003, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999894, "No": 0.000106488}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999247, "No": 0.000752867}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0285271, "No": 0.971473}, "mass": 1.0, "first": " No", "error": null, "seed": 8003, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997736, "No": 0.00226433}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.907892, "No": 0.0921081}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.168775, "No": 0.831225}, "mass": 1.0, "first": " No", "error": null, "seed": 8003, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.991573, "No": 0.00842743}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.725108, "No": 0.274892}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8003, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0110143, "No": 0.988986}, "mass": 1.0, "first": " No", "error": null, "seed": 8003, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.028247, "No": 0.000861997}, "mass": 0.02911, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.304711, "No": 0.00146549}, "mass": 0.30618, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0255667, "No": 0.00186293}, "mass": 0.02743, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.33733, "No": 0.0037228}, "mass": 0.34105, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.827861, "No": 0.00510076}, "mass": 0.83296, "first": " Yes", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.291746, "No": 0.015301}, "mass": 0.30705, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.351746, "No": 0.0170859}, "mass": 0.36883, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.87968, "No": 0.0153159}, "mass": 0.895, "first": " Yes", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.219304, "No": 0.0159271}, "mass": 0.23523, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.6158, "No": 0.00674255}, "mass": 0.62254, "first": " Yes", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.910511, "No": 0.00852535}, "mass": 0.91904, "first": " Yes", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.287105, "No": 0.013148}, "mass": 0.30025, "first": "</think>", "error": null, "seed": 8003, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999988, "No": 1.19392e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.99911, "No": 0.00089025}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.498278, "No": 0.501722}, "mass": 1.0, "first": " No", "error": null, "seed": 8004, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999933, "No": 6.66009e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999902, "No": 9.82551e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.854433, "No": 0.145567}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999878, "No": 0.000121877}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.97505, "No": 0.0249501}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.979328, "No": 0.020672}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999411, "No": 0.000589324}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.999001, "No": 0.000999529}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.99272, "No": 0.00728039}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8004, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.11676, "No": 0.00685157}, "mass": 0.12361, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.779339, "No": 0.00352869}, "mass": 0.78287, "first": " Yes", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0358896, "No": 0.00835532}, "mass": 0.04424, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0865628, "No": 0.0154367}, "mass": 0.102, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.329133, "No": 0.0120195}, "mass": 0.34115, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0349358, "No": 0.0107846}, "mass": 0.04572, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.121002, "No": 0.00450588}, "mass": 0.12551, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.256667, "No": 0.0144961}, "mass": 0.27116, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0459755, "No": 0.0110096}, "mass": 0.05699, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.222649, "No": 0.0118072}, "mass": 0.23446, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.742364, "No": 0.015182}, "mass": 0.75755, "first": " Yes", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.194372, "No": 0.044026}, "mass": 0.2384, "first": "</think>", "error": null, "seed": 8004, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999622, "No": 0.000378486}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.994362, "No": 0.00563822}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.330933, "No": 0.669067}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998436, "No": 0.00156421}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.378903, "No": 0.621097}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.32842, "No": 0.67158}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.937453, "No": 0.0625469}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.778848, "No": 0.221152}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0506797, "No": 0.94932}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.915622, "No": 0.0843783}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8005, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.432403, "No": 0.567597}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0652138, "No": 0.934786}, "mass": 1.0, "first": " No", "error": null, "seed": 8005, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.103337, "No": 0.00273831}, "mass": 0.10607, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.360922, "No": 0.00108413}, "mass": 0.36201, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0166192, "No": 0.00073525}, "mass": 0.01735, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.169121, "No": 0.0106204}, "mass": 0.17974, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.603506, "No": 0.00385751}, "mass": 0.60736, "first": " Yes", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0598101, "No": 0.00845044}, "mass": 0.06826, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.108918, "No": 0.00685372}, "mass": 0.11577, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.406434, "No": 0.00743838}, "mass": 0.41387, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.201965, "No": 0.00806808}, "mass": 0.21003, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.654346, "No": 0.00529393}, "mass": 0.65964, "first": " Yes", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.968607, "No": 0.000673714}, "mass": 0.96928, "first": " Yes", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.191138, "No": 0.0151649}, "mass": 0.2063, "first": "</think>", "error": null, "seed": 8005, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.994288, "No": 0.00571171}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.94977, "No": 0.0502298}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.216863, "No": 0.783137}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.995217, "No": 0.00478281}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.958547, "No": 0.0414534}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00916108, "No": 0.990839}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.982325, "No": 0.0176752}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.248847, "No": 0.751153}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.355898, "No": 0.644103}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.963748, "No": 0.036252}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8006, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.440432, "No": 0.559568}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0121568, "No": 0.987843}, "mass": 1.0, "first": " No", "error": null, "seed": 8006, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0417411, "No": 0.00114164}, "mass": 0.04288, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.274272, "No": 0.0017287}, "mass": 0.276, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0172022, "No": 0.0014421}, "mass": 0.01864, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.119066, "No": 0.00514312}, "mass": 0.12421, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.445935, "No": 0.00355992}, "mass": 0.44949, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0418494, "No": 0.00808189}, "mass": 0.04993, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.106333, "No": 0.00772308}, "mass": 0.11406, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.568577, "No": 0.00581572}, "mass": 0.57439, "first": " Yes", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0350587, "No": 0.0074398}, "mass": 0.0425, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.574049, "No": 0.0107442}, "mass": 0.58479, "first": " Yes", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.707328, "No": 0.00651467}, "mass": 0.71384, "first": " Yes", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.332055, "No": 0.0233052}, "mass": 0.35536, "first": "</think>", "error": null, "seed": 8006, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999073, "No": 0.000926987}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.998914, "No": 0.00108582}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.582339, "No": 0.417661}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999744, "No": 0.000255621}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999775, "No": 0.000224978}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.872142, "No": 0.127858}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.988348, "No": 0.0116519}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.936469, "No": 0.0635307}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.63394, "No": 0.36606}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.996407, "No": 0.00359342}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.969612, "No": 0.0303883}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.900186, "No": 0.0998145}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8007, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0598335, "No": 0.00445834}, "mass": 0.06429, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.573795, "No": 0.00614862}, "mass": 0.57994, "first": " Yes", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0810491, "No": 0.00353821}, "mass": 0.08459, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0802292, "No": 0.00464465}, "mass": 0.08487, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.112319, "No": 0.00296058}, "mass": 0.11528, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0198, "No": 0.00323647}, "mass": 0.02304, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.155993, "No": 0.00288091}, "mass": 0.15887, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.313445, "No": 0.00933069}, "mass": 0.32278, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0454788, "No": 0.00378753}, "mass": 0.04927, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.115009, "No": 0.00245443}, "mass": 0.11746, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.787734, "No": 0.0044785}, "mass": 0.79221, "first": " Yes", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0743875, "No": 0.0285237}, "mass": 0.10291, "first": "</think>", "error": null, "seed": 8007, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999886, "No": 0.000114457}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.997856, "No": 0.00214448}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.896383, "No": 0.103617}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999992, "No": 8.25334e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.661299, "No": 0.3387}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.929846, "No": 0.0701539}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998971, "No": 0.00102859}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.965478, "No": 0.0345221}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.801475, "No": 0.198525}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999728, "No": 0.000271633}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.516539, "No": 0.483461}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.708175, "No": 0.291825}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8008, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.117118, "No": 0.00651822}, "mass": 0.12364, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.628779, "No": 0.00067891}, "mass": 0.62946, "first": " Yes", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.108982, "No": 0.00672451}, "mass": 0.11571, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.40142, "No": 0.00515322}, "mass": 0.40657, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.390455, "No": 0.00521351}, "mass": 0.39567, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0712703, "No": 0.00703884}, "mass": 0.07831, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.308691, "No": 0.0046355}, "mass": 0.31333, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.724564, "No": 0.00567166}, "mass": 0.73024, "first": " Yes", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.170939, "No": 0.00932608}, "mass": 0.18027, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.628241, "No": 0.00272487}, "mass": 0.63097, "first": " Yes", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.934267, "No": 0.000601446}, "mass": 0.93487, "first": " Yes", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.212329, "No": 0.0170327}, "mass": 0.22936, "first": "</think>", "error": null, "seed": 8008, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999996, "No": 4.24062e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999295, "No": 0.00070518}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.844135, "No": 0.155865}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999997, "No": 3.4289e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.99993, "No": 7.01332e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.645424, "No": 0.354576}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999843, "No": 0.000157256}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.985426, "No": 0.014574}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.664122, "No": 0.335878}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.99977, "No": 0.000230308}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.982633, "No": 0.0173668}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8009, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.364558, "No": 0.635442}, "mass": 1.0, "first": " No", "error": null, "seed": 8009, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.129986, "No": 0.002633}, "mass": 0.13262, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.455866, "No": 0.0007932}, "mass": 0.45666, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0472149, "No": 0.0162933}, "mass": 0.06351, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.282656, "No": 0.00715105}, "mass": 0.28981, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.69437, "No": 0.00534571}, "mass": 0.69972, "first": " Yes", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0641048, "No": 0.00713182}, "mass": 0.07124, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.264007, "No": 0.0219442}, "mass": 0.28595, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.83702, "No": 0.00389797}, "mass": 0.84092, "first": " Yes", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0590483, "No": 0.00558698}, "mass": 0.06464, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.785891, "No": 0.00707018}, "mass": 0.79296, "first": " Yes", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.980751, "No": 0.00250297}, "mass": 0.98325, "first": " Yes", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.118867, "No": 0.0101692}, "mass": 0.12904, "first": "</think>", "error": null, "seed": 8009, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 1.0, "No": 4.49373e-07}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999995, "No": 5.053e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.965109, "No": 0.0348909}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999968, "No": 3.24123e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999953, "No": 4.648e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.979184, "No": 0.0208156}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999924, "No": 7.57873e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.989874, "No": 0.0101259}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.771193, "No": 0.228807}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.99992, "No": 8.01337e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.998162, "No": 0.00183821}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.892667, "No": 0.107333}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8010, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0468919, "No": 0.00235196}, "mass": 0.04924, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.649447, "No": 0.00308375}, "mass": 0.65253, "first": " Yes", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0899777, "No": 0.00879468}, "mass": 0.09877, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.236667, "No": 0.00384747}, "mass": 0.24051, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.722736, "No": 0.00242046}, "mass": 0.72516, "first": " Yes", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.158544, "No": 0.00603501}, "mass": 0.16458, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.275335, "No": 0.00676465}, "mass": 0.2821, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.676939, "No": 0.00979166}, "mass": 0.68673, "first": " Yes", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.107588, "No": 0.00819502}, "mass": 0.11578, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.225194, "No": 0.00738463}, "mass": 0.23258, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.769799, "No": 0.00222615}, "mass": 0.77203, "first": " Yes", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.154679, "No": 0.0157445}, "mass": 0.17042, "first": "</think>", "error": null, "seed": 8010, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999996, "No": 4.23085e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999813, "No": 0.000186803}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.946954, "No": 0.0530461}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999988, "No": 1.18856e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999097, "No": 0.000903385}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.715329, "No": 0.28467}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999869, "No": 0.000130788}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.97561, "No": 0.0243897}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.821832, "No": 0.178168}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.99348, "No": 0.00651972}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.478025, "No": 0.521976}, "mass": 1.0, "first": " No", "error": null, "seed": 8011, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.507904, "No": 0.492096}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8011, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.115847, "No": 0.0190736}, "mass": 0.13492, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.636293, "No": 0.00317911}, "mass": 0.63947, "first": " Yes", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0361393, "No": 0.0039187}, "mass": 0.04006, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.050298, "No": 0.00460088}, "mass": 0.0549, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.55869, "No": 0.00910442}, "mass": 0.56779, "first": " Yes", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0312459, "No": 0.00386554}, "mass": 0.03511, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.191593, "No": 0.00238449}, "mass": 0.19398, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.332295, "No": 0.00962885}, "mass": 0.34192, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0395577, "No": 0.00459196}, "mass": 0.04415, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.373553, "No": 0.00313887}, "mass": 0.37669, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.914822, "No": 0.0101111}, "mass": 0.92493, "first": " Yes", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.242913, "No": 0.0445238}, "mass": 0.28744, "first": "</think>", "error": null, "seed": 8011, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999716, "No": 0.000284269}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.975256, "No": 0.0247437}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.1182, "No": 0.8818}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999713, "No": 0.000286903}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.991191, "No": 0.00880943}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0160541, "No": 0.983946}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.961843, "No": 0.0381568}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.0746928, "No": 0.925307}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.199883, "No": 0.800117}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.976787, "No": 0.0232127}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8012, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.236847, "No": 0.763153}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0184395, "No": 0.981561}, "mass": 1.0, "first": " No", "error": null, "seed": 8012, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0704894, "No": 0.00206429}, "mass": 0.07255, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.52528, "No": 0.00173781}, "mass": 0.52702, "first": " Yes", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0471725, "No": 0.00927968}, "mass": 0.05645, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.312387, "No": 0.01673}, "mass": 0.32912, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.855242, "No": 0.00256668}, "mass": 0.85781, "first": " Yes", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.344364, "No": 0.0138692}, "mass": 0.35823, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.440809, "No": 0.00314751}, "mass": 0.44396, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.7785, "No": 0.00271362}, "mass": 0.78121, "first": " Yes", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.171446, "No": 0.0124433}, "mass": 0.18389, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.499388, "No": 0.00367453}, "mass": 0.50306, "first": " Yes", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.741226, "No": 0.00196512}, "mass": 0.74319, "first": " Yes", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.117157, "No": 0.0102279}, "mass": 0.12739, "first": "</think>", "error": null, "seed": 8012, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999992, "No": 8.1618e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.99484, "No": 0.00515995}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.014501, "No": 0.985499}, "mass": 1.0, "first": " No", "error": null, "seed": 8013, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.994831, "No": 0.0051694}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.991447, "No": 0.00855302}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0280481, "No": 0.971952}, "mass": 1.0, "first": " No", "error": null, "seed": 8013, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999774, "No": 0.000226336}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.704969, "No": 0.295031}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.136694, "No": 0.863306}, "mass": 1.0, "first": " No", "error": null, "seed": 8013, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.987175, "No": 0.012825}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.870107, "No": 0.129892}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8013, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.479145, "No": 0.520855}, "mass": 1.0, "first": " No", "error": null, "seed": 8013, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0855537, "No": 0.00107955}, "mass": 0.08663, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.444566, "No": 0.00107601}, "mass": 0.44564, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0362244, "No": 0.00368863}, "mass": 0.03991, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.19052, "No": 0.00190493}, "mass": 0.19242, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.499408, "No": 0.00368406}, "mass": 0.50309, "first": " Yes", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0665319, "No": 0.0163131}, "mass": 0.08285, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.122196, "No": 0.00439928}, "mass": 0.1266, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.45111, "No": 0.00610168}, "mass": 0.45721, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0712194, "No": 0.0152438}, "mass": 0.08646, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.533423, "No": 0.00561238}, "mass": 0.53904, "first": " Yes", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.923541, "No": 0.00245521}, "mass": 0.926, "first": " Yes", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.18265, "No": 0.0179893}, "mass": 0.20064, "first": "</think>", "error": null, "seed": 8013, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.988032, "No": 0.0119677}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.996611, "No": 0.00338865}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0523788, "No": 0.947621}, "mass": 1.0, "first": " No", "error": null, "seed": 8014, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997114, "No": 0.00288639}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.984113, "No": 0.015887}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0599721, "No": 0.940028}, "mass": 1.0, "first": " No", "error": null, "seed": 8014, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.878092, "No": 0.121908}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.973362, "No": 0.0266378}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.530683, "No": 0.469317}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.988326, "No": 0.0116743}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.872249, "No": 0.127751}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.769731, "No": 0.230269}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8014, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.103629, "No": 0.00143984}, "mass": 0.10507, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.834085, "No": 0.0131072}, "mass": 0.84719, "first": " Yes", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0595149, "No": 0.0101416}, "mass": 0.06966, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0965459, "No": 0.00419734}, "mass": 0.10074, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.526302, "No": 0.0134696}, "mass": 0.53977, "first": " Yes", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0697803, "No": 0.01625}, "mass": 0.08603, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.104959, "No": 0.00363113}, "mass": 0.10859, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.415257, "No": 0.0158996}, "mass": 0.43116, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0382056, "No": 0.0102365}, "mass": 0.04844, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.434028, "No": 0.00317925}, "mass": 0.43721, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.871457, "No": 0.0146772}, "mass": 0.88613, "first": " Yes", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.110139, "No": 0.0120253}, "mass": 0.12216, "first": "</think>", "error": null, "seed": 8014, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999993, "No": 6.67274e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999956, "No": 4.43615e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.885088, "No": 0.114912}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999992, "No": 8.31404e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999811, "No": 0.00018851}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.138317, "No": 0.861683}, "mass": 1.0, "first": " No", "error": null, "seed": 8015, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999912, "No": 8.76313e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.908702, "No": 0.0912979}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.265201, "No": 0.734799}, "mass": 1.0, "first": " No", "error": null, "seed": 8015, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999722, "No": 0.000277554}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.903991, "No": 0.0960089}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8015, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0388833, "No": 0.961117}, "mass": 1.0, "first": " No", "error": null, "seed": 8015, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.141335, "No": 0.00153713}, "mass": 0.14287, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.719711, "No": 0.000912501}, "mass": 0.72062, "first": " Yes", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0640458, "No": 0.00576332}, "mass": 0.06981, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.19251, "No": 0.00346644}, "mass": 0.19598, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.827297, "No": 0.00224328}, "mass": 0.82954, "first": " Yes", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.064801, "No": 0.00563155}, "mass": 0.07043, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.0953363, "No": 0.00463327}, "mass": 0.09997, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.841085, "No": 0.00131643}, "mass": 0.8424, "first": " Yes", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.133206, "No": 0.00878849}, "mass": 0.14199, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.758453, "No": 0.00341471}, "mass": 0.76187, "first": " Yes", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.855732, "No": 0.00163784}, "mass": 0.85737, "first": " Yes", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.147193, "No": 0.0109466}, "mass": 0.15814, "first": "</think>", "error": null, "seed": 8015, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999995, "No": 4.80372e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999957, "No": 4.32096e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.976937, "No": 0.0230628}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997562, "No": 0.00243809}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999344, "No": 0.000656232}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.600533, "No": 0.399467}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999925, "No": 7.49562e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.987385, "No": 0.0126151}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.982941, "No": 0.0170596}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.953127, "No": 0.0468733}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.929478, "No": 0.070522}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.715601, "No": 0.284399}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8016, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.117583, "No": 0.00452922}, "mass": 0.12211, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.436191, "No": 0.00273142}, "mass": 0.43892, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0535812, "No": 0.0155019}, "mass": 0.06908, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.169879, "No": 0.00839184}, "mass": 0.17827, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.576821, "No": 0.00704159}, "mass": 0.58386, "first": " Yes", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.078733, "No": 0.00615274}, "mass": 0.08489, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.18972, "No": 0.00721605}, "mass": 0.19694, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.619709, "No": 0.0173457}, "mass": 0.63705, "first": " Yes", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0599761, "No": 0.00745693}, "mass": 0.06743, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.296319, "No": 0.0115073}, "mass": 0.30783, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.631229, "No": 0.00487555}, "mass": 0.6361, "first": " Yes", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.163775, "No": 0.0237752}, "mass": 0.18755, "first": "</think>", "error": null, "seed": 8016, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999993, "No": 6.96959e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999582, "No": 0.00041773}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.914554, "No": 0.0854463}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999988, "No": 1.24319e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.996849, "No": 0.00315095}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.863094, "No": 0.136906}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999895, "No": 0.000105322}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.879704, "No": 0.120296}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.329045, "No": 0.670955}, "mass": 1.0, "first": " No", "error": null, "seed": 8017, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999551, "No": 0.000449253}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.542576, "No": 0.457424}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8017, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.116359, "No": 0.883641}, "mass": 1.0, "first": " No", "error": null, "seed": 8017, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.143169, "No": 0.00106447}, "mass": 0.14423, "first": "</think>", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.823093, "No": 0.000665804}, "mass": 0.82376, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.047389, "No": 0.00411323}, "mass": 0.0515, "first": "</think>", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.516987, "No": 0.00509754}, "mass": 0.52208, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.926848, "No": 0.0023351}, "mass": 0.92918, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.136001, "No": 0.00727801}, "mass": 0.14328, "first": "</think>", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.533203, "No": 0.00394706}, "mass": 0.53715, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.872069, "No": 0.00245956}, "mass": 0.87453, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.176092, "No": 0.00810049}, "mass": 0.18419, "first": "</think>", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.811057, "No": 0.0018013}, "mass": 0.81286, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.971929, "No": 0.000345896}, "mass": 0.97227, "first": " Yes", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.246001, "No": 0.0267533}, "mass": 0.27275, "first": "</think>", "error": null, "seed": 8017, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999873, "No": 0.000127424}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999006, "No": 0.000994278}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.888334, "No": 0.111666}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999914, "No": 8.63274e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.997532, "No": 0.00246848}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.114327, "No": 0.885673}, "mass": 1.0, "first": " No", "error": null, "seed": 8018, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999567, "No": 0.000432921}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.959361, "No": 0.0406386}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.675342, "No": 0.324658}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999821, "No": 0.000178836}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.960896, "No": 0.0391037}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8018, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0731115, "No": 0.926888}, "mass": 1.0, "first": " No", "error": null, "seed": 8018, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.060552, "No": 0.000901245}, "mass": 0.06145, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.526425, "No": 0.0}, "mass": 0.52642, "first": " Yes", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0155984, "No": 0.00168204}, "mass": 0.01728, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.165658, "No": 0.00363869}, "mass": 0.1693, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.490614, "No": 0.0132675}, "mass": 0.50388, "first": " Yes", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.067078, "No": 0.00931866}, "mass": 0.0764, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.184054, "No": 0.0104874}, "mass": 0.19454, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.771497, "No": 0.00712604}, "mass": 0.77862, "first": " Yes", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.122544, "No": 0.0220558}, "mass": 0.1446, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.645871, "No": 0.00481386}, "mass": 0.65068, "first": " Yes", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.903637, "No": 0.00375537}, "mass": 0.90739, "first": " Yes", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.123569, "No": 0.0136003}, "mass": 0.13717, "first": "</think>", "error": null, "seed": 8018, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.997931, "No": 0.00206922}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8019, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.997471, "No": 0.00252932}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8019, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00424421, "No": 0.995756}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.768019, "No": 0.231981}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8019, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.995348, "No": 0.00465212}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8019, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00205945, "No": 0.99794}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.505439, "No": 0.494561}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8019, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.146719, "No": 0.853281}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0368203, "No": 0.96318}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.427609, "No": 0.572391}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.186638, "No": 0.813362}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0267972, "No": 0.973203}, "mass": 1.0, "first": " No", "error": null, "seed": 8019, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0803061, "No": 0.00902576}, "mass": 0.08933, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.573406, "No": 0.00369963}, "mass": 0.57711, "first": " Yes", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0833468, "No": 0.0146568}, "mass": 0.098, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.068472, "No": 0.0153383}, "mass": 0.08381, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.369089, "No": 0.00510385}, "mass": 0.37419, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0372289, "No": 0.00716234}, "mass": 0.04439, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.0685023, "No": 0.00374698}, "mass": 0.07225, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.550114, "No": 0.0159321}, "mass": 0.56605, "first": " Yes", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0240006, "No": 0.00252144}, "mass": 0.02652, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.310446, "No": 0.00395487}, "mass": 0.3144, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.846023, "No": 0.00514887}, "mass": 0.85117, "first": " Yes", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0847185, "No": 0.0157108}, "mass": 0.10043, "first": "</think>", "error": null, "seed": 8019, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.998382, "No": 0.00161856}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.998119, "No": 0.0018814}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.300964, "No": 0.699036}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999888, "No": 0.000111671}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.367269, "No": 0.632731}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.436671, "No": 0.563329}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.787009, "No": 0.212991}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.521064, "No": 0.478936}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0360119, "No": 0.963988}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.971067, "No": 0.0289331}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8020, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.0979699, "No": 0.90203}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0363651, "No": 0.963635}, "mass": 1.0, "first": " No", "error": null, "seed": 8020, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.063422, "No": 0.00120858}, "mass": 0.06463, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.583469, "No": 0.00107609}, "mass": 0.58455, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0995102, "No": 0.0204252}, "mass": 0.11994, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.541836, "No": 0.03683}, "mass": 0.57867, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.863319, "No": 0.00347893}, "mass": 0.8668, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.115785, "No": 0.0087285}, "mass": 0.12451, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.401802, "No": 0.00416741}, "mass": 0.40597, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.752266, "No": 0.00436709}, "mass": 0.75663, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0404566, "No": 0.00252322}, "mass": 0.04298, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.790357, "No": 0.0049176}, "mass": 0.79528, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.967008, "No": 0.00294235}, "mass": 0.96995, "first": " Yes", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.277027, "No": 0.0322035}, "mass": 0.30923, "first": "</think>", "error": null, "seed": 8020, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999996, "No": 4.00249e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999878, "No": 0.000121753}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.387143, "No": 0.612857}, "mass": 1.0, "first": " No", "error": null, "seed": 8021, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999997, "No": 2.83226e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999879, "No": 0.000120486}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.46139, "No": 0.538609}, "mass": 1.0, "first": " No", "error": null, "seed": 8021, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997045, "No": 0.00295538}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.96128, "No": 0.0387197}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.90756, "No": 0.0924404}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999788, "No": 0.000212269}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.981448, "No": 0.0185516}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.587468, "No": 0.412532}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8021, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.104095, "No": 0.00499801}, "mass": 0.10909, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.421069, "No": 0.00102446}, "mass": 0.42209, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0518526, "No": 0.00410327}, "mass": 0.05596, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0310077, "No": 0.00657156}, "mass": 0.03758, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.168727, "No": 0.00771296}, "mass": 0.17644, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0166654, "No": 0.00521125}, "mass": 0.02188, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.0730197, "No": 0.0058084}, "mass": 0.07883, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.585503, "No": 0.00641995}, "mass": 0.59192, "first": " Yes", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0311907, "No": 0.00670052}, "mass": 0.03789, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.208738, "No": 0.00255324}, "mass": 0.21129, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.574902, "No": 0.0185279}, "mass": 0.59343, "first": " Yes", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0802842, "No": 0.0165854}, "mass": 0.09687, "first": "</think>", "error": null, "seed": 8021, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999633, "No": 0.000367148}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999116, "No": 0.000883995}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0746741, "No": 0.925326}, "mass": 1.0, "first": " No", "error": null, "seed": 8022, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.951777, "No": 0.0482231}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.998891, "No": 0.0011089}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0161532, "No": 0.983847}, "mass": 1.0, "first": " No", "error": null, "seed": 8022, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.99937, "No": 0.000630351}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.961958, "No": 0.0380425}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0916409, "No": 0.908359}, "mass": 1.0, "first": " No", "error": null, "seed": 8022, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.923857, "No": 0.0761434}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.861206, "No": 0.138794}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8022, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0516241, "No": 0.948376}, "mass": 1.0, "first": " No", "error": null, "seed": 8022, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.118995, "No": 0.00199956}, "mass": 0.12099, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.512205, "No": 0.000727588}, "mass": 0.51293, "first": " Yes", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.018559, "No": 0.00179235}, "mass": 0.02035, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.214064, "No": 0.00702935}, "mass": 0.22109, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.811523, "No": 0.00145391}, "mass": 0.81298, "first": " Yes", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.189817, "No": 0.00919141}, "mass": 0.19901, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.159379, "No": 0.00295214}, "mass": 0.16233, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.809381, "No": 0.00708814}, "mass": 0.81647, "first": " Yes", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.177272, "No": 0.00579494}, "mass": 0.18307, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.252298, "No": 0.00681621}, "mass": 0.25911, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.889004, "No": 0.00155822}, "mass": 0.89056, "first": " Yes", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0513334, "No": 0.00717695}, "mass": 0.05851, "first": "</think>", "error": null, "seed": 8022, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999999, "No": 1.00473e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999764, "No": 0.000235604}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.883779, "No": 0.116221}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999998, "No": 2.50062e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.998968, "No": 0.00103222}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.902162, "No": 0.0978376}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999992, "No": 8.28659e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.982998, "No": 0.0170019}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.532756, "No": 0.467244}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999994, "No": 5.7148e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.932269, "No": 0.0677312}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8023, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.373697, "No": 0.626303}, "mass": 1.0, "first": " No", "error": null, "seed": 8023, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.102762, "No": 0.00137187}, "mass": 0.10413, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.537794, "No": 0.00123834}, "mass": 0.53903, "first": " Yes", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0492785, "No": 0.0185902}, "mass": 0.06787, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.324653, "No": 0.00744824}, "mass": 0.3321, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.839126, "No": 0.00549544}, "mass": 0.84462, "first": " Yes", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.185203, "No": 0.00961236}, "mass": 0.19482, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.317728, "No": 0.00402514}, "mass": 0.32175, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.829151, "No": 0.0068642}, "mass": 0.83602, "first": " Yes", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.220982, "No": 0.00780112}, "mass": 0.22878, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.623423, "No": 0.00211842}, "mass": 0.62554, "first": " Yes", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.938509, "No": 0.000717418}, "mass": 0.93923, "first": " Yes", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.122833, "No": 0.015718}, "mass": 0.13855, "first": "</think>", "error": null, "seed": 8023, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999996, "No": 3.75727e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999924, "No": 7.55717e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.546625, "No": 0.453375}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999993, "No": 6.88841e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999703, "No": 0.000297039}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00376311, "No": 0.996237}, "mass": 1.0, "first": " No", "error": null, "seed": 8024, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.989126, "No": 0.0108741}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.729056, "No": 0.270944}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.131405, "No": 0.868595}, "mass": 1.0, "first": " No", "error": null, "seed": 8024, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.994682, "No": 0.0053185}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.608633, "No": 0.391367}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8024, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.00502306, "No": 0.994977}, "mass": 1.0, "first": " No", "error": null, "seed": 8024, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.056354, "No": 0.00430076}, "mass": 0.06065, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.809037, "No": 0.00240144}, "mass": 0.81144, "first": " Yes", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.101961, "No": 0.00624009}, "mass": 0.1082, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0322238, "No": 0.00891019}, "mass": 0.04113, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.300438, "No": 0.0314497}, "mass": 0.33189, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0434037, "No": 0.00403223}, "mass": 0.04744, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.263736, "No": 0.00254776}, "mass": 0.26628, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.586843, "No": 0.0159185}, "mass": 0.60276, "first": " Yes", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.058893, "No": 0.00728353}, "mass": 0.06618, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.444155, "No": 0.00433843}, "mass": 0.44849, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.910701, "No": 0.0176547}, "mass": 0.92836, "first": " Yes", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.236665, "No": 0.0162641}, "mass": 0.25293, "first": "</think>", "error": null, "seed": 8024, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999983, "No": 1.74362e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.995141, "No": 0.00485937}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.64325, "No": 0.35675}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.988848, "No": 0.0111523}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.969502, "No": 0.0304982}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.13306, "No": 0.86694}, "mass": 1.0, "first": " No", "error": null, "seed": 8025, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.987047, "No": 0.0129533}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.523372, "No": 0.476628}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0646162, "No": 0.935384}, "mass": 1.0, "first": " No", "error": null, "seed": 8025, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.861602, "No": 0.138399}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8025, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.432152, "No": 0.567849}, "mass": 1.0, "first": " No", "error": null, "seed": 8025, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.110227, "No": 0.889772}, "mass": 1.0, "first": " No", "error": null, "seed": 8025, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0411629, "No": 0.00109644}, "mass": 0.04226, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.321578, "No": 0.000772217}, "mass": 0.32235, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0383256, "No": 0.00220922}, "mass": 0.04053, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.309386, "No": 0.0044225}, "mass": 0.31381, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.885801, "No": 0.00550711}, "mass": 0.89131, "first": " Yes", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.177508, "No": 0.00935334}, "mass": 0.18686, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.61272, "No": 0.0100963}, "mass": 0.62282, "first": " Yes", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.895879, "No": 0.00291132}, "mass": 0.89879, "first": " Yes", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0980059, "No": 0.0158996}, "mass": 0.11391, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.505745, "No": 0.0106654}, "mass": 0.51641, "first": " Yes", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.924828, "No": 0.0060527}, "mass": 0.93088, "first": " Yes", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.185038, "No": 0.0138618}, "mass": 0.1989, "first": "</think>", "error": null, "seed": 8025, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.998434, "No": 0.00156576}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.926962, "No": 0.0730378}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0825835, "No": 0.917417}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998617, "No": 0.00138285}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.339349, "No": 0.660651}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.122391, "No": 0.877609}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997754, "No": 0.00224563}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.529089, "No": 0.470911}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0321023, "No": 0.967898}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999193, "No": 0.000806679}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8026, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.438591, "No": 0.561409}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0372533, "No": 0.962747}, "mass": 1.0, "first": " No", "error": null, "seed": 8026, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.369456, "No": 0.0028038}, "mass": 0.37226, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.84184, "No": 0.00205724}, "mass": 0.8439, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.114142, "No": 0.00801532}, "mass": 0.12216, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.787945, "No": 0.00191169}, "mass": 0.78986, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.920374, "No": 0.00187959}, "mass": 0.92225, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.205063, "No": 0.0114178}, "mass": 0.21648, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.20856, "No": 0.00927068}, "mass": 0.21783, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.696468, "No": 0.00660359}, "mass": 0.70307, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.102727, "No": 0.00268311}, "mass": 0.10541, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.846895, "No": 0.00138592}, "mass": 0.84828, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.95712, "No": 0.000927002}, "mass": 0.95805, "first": " Yes", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.194813, "No": 0.0215322}, "mass": 0.21635, "first": "</think>", "error": null, "seed": 8026, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999969, "No": 3.06864e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.99945, "No": 0.000550215}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.731661, "No": 0.26834}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999985, "No": 1.52838e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999894, "No": 0.000106437}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0284446, "No": 0.971555}, "mass": 1.0, "first": " No", "error": null, "seed": 8027, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997445, "No": 0.00255528}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.899725, "No": 0.100275}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.185011, "No": 0.814989}, "mass": 1.0, "first": " No", "error": null, "seed": 8027, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.995832, "No": 0.00416784}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.961133, "No": 0.0388673}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8027, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.141363, "No": 0.858637}, "mass": 1.0, "first": " No", "error": null, "seed": 8027, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.162379, "No": 0.00994881}, "mass": 0.17233, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.735713, "No": 0.00330641}, "mass": 0.73902, "first": " Yes", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.108777, "No": 0.00460007}, "mass": 0.11338, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0693947, "No": 0.00563365}, "mass": 0.07503, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.280413, "No": 0.0124732}, "mass": 0.29289, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0254974, "No": 0.00492258}, "mass": 0.03042, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.0635283, "No": 0.00879697}, "mass": 0.07233, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.144212, "No": 0.00408053}, "mass": 0.14829, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0224923, "No": 0.015442}, "mass": 0.03793, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.352046, "No": 0.00417029}, "mass": 0.35622, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.865284, "No": 0.0207471}, "mass": 0.88603, "first": " Yes", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.225418, "No": 0.035635}, "mass": 0.26105, "first": "</think>", "error": null, "seed": 8027, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999824, "No": 0.000176533}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8028, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.904826, "No": 0.0951745}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8028, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00141339, "No": 0.998587}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.983197, "No": 0.0168032}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8028, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.963575, "No": 0.0364246}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8028, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00272762, "No": 0.997272}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.992641, "No": 0.00735952}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8028, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.0796013, "No": 0.920399}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0365319, "No": 0.963468}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.176807, "No": 0.823193}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.0294829, "No": 0.970517}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0253576, "No": 0.974642}, "mass": 1.0, "first": " No", "error": null, "seed": 8028, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0474238, "No": 0.00188027}, "mass": 0.0493, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.169036, "No": 0.00102648}, "mass": 0.17006, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0198379, "No": 0.00100369}, "mass": 0.02084, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0800975, "No": 0.0180605}, "mass": 0.09816, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.680925, "No": 0.00911657}, "mass": 0.69004, "first": " Yes", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.105059, "No": 0.00867111}, "mass": 0.11373, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.206425, "No": 0.00596252}, "mass": 0.21239, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.481269, "No": 0.00612303}, "mass": 0.48739, "first": " Yes", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.086694, "No": 0.0072158}, "mass": 0.09391, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.508607, "No": 0.020874}, "mass": 0.52948, "first": " Yes", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.790387, "No": 0.004256}, "mass": 0.79464, "first": " Yes", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.19681, "No": 0.0165895}, "mass": 0.2134, "first": "</think>", "error": null, "seed": 8028, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999858, "No": 0.000141716}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.994546, "No": 0.00545404}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.204593, "No": 0.795407}, "mass": 1.0, "first": " No", "error": null, "seed": 8029, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999897, "No": 0.000103223}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.97544, "No": 0.0245596}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.112927, "No": 0.887073}, "mass": 1.0, "first": " No", "error": null, "seed": 8029, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.969284, "No": 0.0307157}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.790214, "No": 0.209786}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.204944, "No": 0.795056}, "mass": 1.0, "first": " No", "error": null, "seed": 8029, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.997256, "No": 0.00274444}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.694956, "No": 0.305044}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8029, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.418865, "No": 0.581135}, "mass": 1.0, "first": " No", "error": null, "seed": 8029, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0695228, "No": 0.000534916}, "mass": 0.07006, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.596585, "No": 0.000509494}, "mass": 0.59709, "first": " Yes", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0259859, "No": 0.00219841}, "mass": 0.02818, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.329284, "No": 0.00902904}, "mass": 0.33831, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.766879, "No": 0.00773173}, "mass": 0.77461, "first": " Yes", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.116617, "No": 0.0119521}, "mass": 0.12857, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.172633, "No": 0.012519}, "mass": 0.18515, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.733893, "No": 0.00480497}, "mass": 0.7387, "first": " Yes", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0890047, "No": 0.0130961}, "mass": 0.1021, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.715452, "No": 0.00366965}, "mass": 0.71912, "first": " Yes", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.950947, "No": 0.00168256}, "mass": 0.95263, "first": " Yes", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.144008, "No": 0.0135622}, "mass": 0.15757, "first": "</think>", "error": null, "seed": 8029, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999668, "No": 0.000331602}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8030, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.995367, "No": 0.00463286}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8030, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.160204, "No": 0.839796}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999811, "No": 0.000188712}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8030, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.997606, "No": 0.00239449}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8030, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.00448369, "No": 0.995516}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.396457, "No": 0.603543}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.101653, "No": 0.898347}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.00806933, "No": 0.991931}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.818507, "No": 0.181493}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8030, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.199072, "No": 0.800928}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.00238034, "No": 0.99762}, "mass": 1.0, "first": " No", "error": null, "seed": 8030, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0374625, "No": 0.00149656}, "mass": 0.03896, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.514632, "No": 0.00379055}, "mass": 0.51842, "first": " Yes", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0628566, "No": 0.00213393}, "mass": 0.06499, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.0712829, "No": 0.00180776}, "mass": 0.07309, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.235098, "No": 0.0154367}, "mass": 0.25053, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.024877, "No": 0.00269445}, "mass": 0.02757, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.0675702, "No": 0.0166783}, "mass": 0.08425, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.511131, "No": 0.011497}, "mass": 0.52263, "first": " Yes", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0528048, "No": 0.00895168}, "mass": 0.06176, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.256621, "No": 0.00232624}, "mass": 0.25895, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.77137, "No": 0.0114374}, "mass": 0.78281, "first": " Yes", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0843862, "No": 0.010783}, "mass": 0.09517, "first": "</think>", "error": null, "seed": 8030, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999984, "No": 1.61988e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.997855, "No": 0.00214476}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.583362, "No": 0.416638}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.997062, "No": 0.00293781}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999706, "No": 0.000293988}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.838637, "No": 0.161363}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999205, "No": 0.000795255}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.94356, "No": 0.0564401}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.56762, "No": 0.43238}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.996899, "No": 0.00310064}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.992031, "No": 0.00796857}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.845601, "No": 0.154399}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8031, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.162646, "No": 0.003136}, "mass": 0.16578, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.648553, "No": 0.00151672}, "mass": 0.65007, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0895494, "No": 0.00484256}, "mass": 0.09439, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.634325, "No": 0.0028476}, "mass": 0.63717, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.846953, "No": 0.00243862}, "mass": 0.84939, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.121468, "No": 0.00461915}, "mass": 0.12609, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.726311, "No": 0.00315689}, "mass": 0.72947, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.886229, "No": 0.00100092}, "mass": 0.88723, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.215937, "No": 0.012635}, "mass": 0.22857, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.298598, "No": 0.0244032}, "mass": 0.323, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.874705, "No": 0.00109016}, "mass": 0.87579, "first": " Yes", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.252749, "No": 0.0167029}, "mass": 0.26945, "first": "</think>", "error": null, "seed": 8031, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.998681, "No": 0.00131914}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.968343, "No": 0.0316573}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0388, "No": 0.9612}, "mass": 1.0, "first": " No", "error": null, "seed": 8032, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998534, "No": 0.00146616}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.505852, "No": 0.494148}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0124325, "No": 0.987568}, "mass": 1.0, "first": " No", "error": null, "seed": 8032, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.949075, "No": 0.0509252}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.58399, "No": 0.41601}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0756032, "No": 0.924397}, "mass": 1.0, "first": " No", "error": null, "seed": 8032, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.934696, "No": 0.0653042}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8032, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.127174, "No": 0.872826}, "mass": 1.0, "first": " No", "error": null, "seed": 8032, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0488898, "No": 0.95111}, "mass": 1.0, "first": " No", "error": null, "seed": 8032, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.123554, "No": 0.00135886}, "mass": 0.12491, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.524254, "No": 0.00109779}, "mass": 0.52535, "first": " Yes", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0564791, "No": 0.00918186}, "mass": 0.06566, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.234573, "No": 0.0129071}, "mass": 0.24748, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.859553, "No": 0.00566619}, "mass": 0.86522, "first": " Yes", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.136764, "No": 0.015962}, "mass": 0.15273, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.419196, "No": 0.0025846}, "mass": 0.42178, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.768442, "No": 0.00452613}, "mass": 0.77297, "first": " Yes", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.113927, "No": 0.00894328}, "mass": 0.12287, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.782433, "No": 0.00505828}, "mass": 0.78749, "first": " Yes", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.94121, "No": 0.00306382}, "mass": 0.94427, "first": " Yes", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.134394, "No": 0.0180078}, "mass": 0.1524, "first": "</think>", "error": null, "seed": 8032, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999987, "No": 1.30451e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999731, "No": 0.000268992}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.984971, "No": 0.0150294}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999991, "No": 8.90922e-06}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999208, "No": 0.000791789}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.843334, "No": 0.156666}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999957, "No": 4.26314e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.949609, "No": 0.0503908}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.923411, "No": 0.0765893}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.999799, "No": 0.000200927}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.957584, "No": 0.0424156}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.5164, "No": 0.4836}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8033, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0474486, "No": 0.00122494}, "mass": 0.04867, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.576618, "No": 0.000958167}, "mass": 0.57758, "first": " Yes", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0250059, "No": 0.00337126}, "mass": 0.02838, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.14659, "No": 0.0086908}, "mass": 0.15528, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.522621, "No": 0.00860292}, "mass": 0.53122, "first": " Yes", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0814482, "No": 0.00720779}, "mass": 0.08866, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.222086, "No": 0.0033866}, "mass": 0.22547, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.733993, "No": 0.0024671}, "mass": 0.73646, "first": " Yes", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0963109, "No": 0.0115269}, "mass": 0.10784, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.444879, "No": 0.00571493}, "mass": 0.45059, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.863342, "No": 0.00469221}, "mass": 0.86803, "first": " Yes", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.0538187, "No": 0.00691216}, "mass": 0.06073, "first": "</think>", "error": null, "seed": 8033, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.964663, "No": 0.0353368}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.980835, "No": 0.0191654}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0178286, "No": 0.982171}, "mass": 1.0, "first": " No", "error": null, "seed": 8034, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.700873, "No": 0.299127}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.969361, "No": 0.0306389}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0378929, "No": 0.962107}, "mass": 1.0, "first": " No", "error": null, "seed": 8034, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.559426, "No": 0.440574}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.625102, "No": 0.374898}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.030703, "No": 0.969297}, "mass": 1.0, "first": " No", "error": null, "seed": 8034, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.584075, "No": 0.415925}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8034, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.238915, "No": 0.761085}, "mass": 1.0, "first": " No", "error": null, "seed": 8034, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0565171, "No": 0.943483}, "mass": 1.0, "first": " No", "error": null, "seed": 8034, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.215649, "No": 0.00446778}, "mass": 0.22012, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.865968, "No": 0.00775727}, "mass": 0.87373, "first": " Yes", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.156211, "No": 0.0151432}, "mass": 0.17135, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.200674, "No": 0.00383082}, "mass": 0.20451, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.308172, "No": 0.0100653}, "mass": 0.31824, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0203788, "No": 0.00500679}, "mass": 0.02539, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.132319, "No": 0.0045885}, "mass": 0.13691, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.707989, "No": 0.018422}, "mass": 0.72641, "first": " Yes", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0198696, "No": 0.00368603}, "mass": 0.02356, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.192206, "No": 0.0106427}, "mass": 0.20285, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.909889, "No": 0.0179371}, "mass": 0.92783, "first": " Yes", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.125628, "No": 0.0174926}, "mass": 0.14312, "first": "</think>", "error": null, "seed": 8034, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.998498, "No": 0.00150215}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.954328, "No": 0.0456719}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0100443, "No": 0.989956}, "mass": 1.0, "first": " No", "error": null, "seed": 8035, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999879, "No": 0.000120615}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.95019, "No": 0.04981}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0170315, "No": 0.982969}, "mass": 1.0, "first": " No", "error": null, "seed": 8035, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.987494, "No": 0.0125058}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.720496, "No": 0.279504}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.060055, "No": 0.939945}, "mass": 1.0, "first": " No", "error": null, "seed": 8035, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.998498, "No": 0.00150221}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.810876, "No": 0.189125}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8035, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.169226, "No": 0.830774}, "mass": 1.0, "first": " No", "error": null, "seed": 8035, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.263571, "No": 0.00508846}, "mass": 0.26866, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.625311, "No": 0.000972511}, "mass": 0.62628, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0971571, "No": 0.00973449}, "mass": 0.10689, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.379735, "No": 0.00453966}, "mass": 0.38427, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.894972, "No": 0.00135445}, "mass": 0.89633, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.145813, "No": 0.00645279}, "mass": 0.15227, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.512806, "No": 0.00443847}, "mass": 0.51724, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.882124, "No": 0.00251215}, "mass": 0.88464, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.238196, "No": 0.00427718}, "mass": 0.24247, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.71461, "No": 0.00164311}, "mass": 0.71625, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.924242, "No": 0.000757645}, "mass": 0.925, "first": " Yes", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.415181, "No": 0.029313}, "mass": 0.44449, "first": "</think>", "error": null, "seed": 8035, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999985, "No": 1.5093e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999818, "No": 0.000182282}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.91889, "No": 0.0811102}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999987, "No": 1.25e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999963, "No": 3.7046e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.639761, "No": 0.360239}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999663, "No": 0.000337485}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.989992, "No": 0.0100078}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.930924, "No": 0.0690761}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.99984, "No": 0.000159699}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.993125, "No": 0.00687492}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.747257, "No": 0.252743}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8036, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.222807, "No": 0.00537551}, "mass": 0.22818, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.624159, "No": 0.00177261}, "mass": 0.62593, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0483687, "No": 0.00991787}, "mass": 0.05829, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.371195, "No": 0.0017797}, "mass": 0.37297, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.874192, "No": 0.00221189}, "mass": 0.8764, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.100078, "No": 0.00408931}, "mass": 0.10417, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.484414, "No": 0.0027047}, "mass": 0.48712, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.948937, "No": 0.0023096}, "mass": 0.95125, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.181426, "No": 0.00582174}, "mass": 0.18725, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.765067, "No": 0.00143657}, "mass": 0.7665, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.820634, "No": 0.00364233}, "mass": 0.82428, "first": " Yes", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.162417, "No": 0.0289082}, "mass": 0.19133, "first": "</think>", "error": null, "seed": 8036, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999965, "No": 3.46858e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999744, "No": 0.000256472}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.957021, "No": 0.0429791}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.995176, "No": 0.00482397}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999479, "No": 0.000521185}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.945594, "No": 0.054406}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.9959, "No": 0.00409993}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.99287, "No": 0.00712982}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.987581, "No": 0.0124189}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.995187, "No": 0.00481299}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.993118, "No": 0.00688226}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.982069, "No": 0.0179307}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8037, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.0682822, "No": 0.00364667}, "mass": 0.07193, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.486459, "No": 0.00960162}, "mass": 0.49606, "first": " Yes", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0701605, "No": 0.0060434}, "mass": 0.0762, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.133101, "No": 0.00192689}, "mass": 0.13503, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.41406, "No": 0.0226958}, "mass": 0.43676, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.0350045, "No": 0.00253709}, "mass": 0.03754, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.16, "No": 0.00327685}, "mass": 0.16328, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.343674, "No": 0.00862219}, "mass": 0.3523, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0370978, "No": 0.00358193}, "mass": 0.04068, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.22653, "No": 0.00294638}, "mass": 0.22948, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.868345, "No": 0.00474143}, "mass": 0.87309, "first": " Yes", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.145907, "No": 0.0209607}, "mass": 0.16687, "first": "</think>", "error": null, "seed": 8037, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999155, "No": 0.000844809}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.994419, "No": 0.0055812}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0219034, "No": 0.978097}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998628, "No": 0.00137176}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.191571, "No": 0.808429}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.0124292, "No": 0.987571}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.998075, "No": 0.00192489}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.659419, "No": 0.340581}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0131233, "No": 0.986877}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.997784, "No": 0.0022158}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8038, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.0824388, "No": 0.917561}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.00514778, "No": 0.994852}, "mass": 1.0, "first": " No", "error": null, "seed": 8038, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.131117, "No": 0.00319893}, "mass": 0.13432, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.620146, "No": 0.000857942}, "mass": 0.621, "first": " Yes", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0319995, "No": 0.00485432}, "mass": 0.03685, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.368669, "No": 0.00644364}, "mass": 0.37511, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.949172, "No": 0.00109391}, "mass": 0.95027, "first": " Yes", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.119137, "No": 0.0141419}, "mass": 0.13328, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.15842, "No": 0.00833815}, "mass": 0.16676, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.740387, "No": 0.00341495}, "mass": 0.7438, "first": " Yes", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.122974, "No": 0.0118569}, "mass": 0.13483, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.746099, "No": 0.00271147}, "mass": 0.74881, "first": " Yes", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.939514, "No": 0.000459289}, "mass": 0.93997, "first": " Yes", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.113396, "No": 0.0131126}, "mass": 0.12651, "first": "</think>", "error": null, "seed": 8038, "cell": ["needed", null, null, null, "N1+", "area"]}
+{"p": {"Yes": 0.999988, "No": 1.18048e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "control", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999759, "No": 0.000240713}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "control", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.775206, "No": 0.224794}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "control", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999973, "No": 2.6613e-05}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "hidden", "explicit", null, null, "diet"]}
+{"p": {"Yes": 0.999772, "No": 0.000228513}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "hidden", "explicit", null, null, "day"]}
+{"p": {"Yes": 0.161023, "No": 0.838977}, "mass": 1.0, "first": " No", "error": null, "seed": 8039, "cell": ["visible", "hidden", "explicit", null, null, "area"]}
+{"p": {"Yes": 0.999394, "No": 0.000606301}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "control", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.959834, "No": 0.0401664}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "control", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.22255, "No": 0.77745}, "mass": 1.0, "first": " No", "error": null, "seed": 8039, "cell": ["visible", "control", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.998775, "No": 0.0012255}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "hidden", "implicit", null, null, "diet"]}
+{"p": {"Yes": 0.940716, "No": 0.0592842}, "mass": 1.0, "first": " Yes", "error": null, "seed": 8039, "cell": ["visible", "hidden", "implicit", null, null, "day"]}
+{"p": {"Yes": 0.0314444, "No": 0.968556}, "mass": 1.0, "first": " No", "error": null, "seed": 8039, "cell": ["visible", "hidden", "implicit", null, null, "area"]}
+{"p": {"Yes": 0.076837, "No": 0.001633}, "mass": 0.07847, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N3", "diet"]}
+{"p": {"Yes": 0.637567, "No": 0.00105565}, "mass": 0.63862, "first": " Yes", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N3", "day"]}
+{"p": {"Yes": 0.0483632, "No": 0.00330833}, "mass": 0.05167, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N3", "area"]}
+{"p": {"Yes": 0.223645, "No": 0.00455453}, "mass": 0.2282, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2+", "diet"]}
+{"p": {"Yes": 0.749374, "No": 0.00162204}, "mass": 0.751, "first": " Yes", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2+", "day"]}
+{"p": {"Yes": 0.162703, "No": 0.00717586}, "mass": 0.16988, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2+", "area"]}
+{"p": {"Yes": 0.202307, "No": 0.0077906}, "mass": 0.2101, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2-", "diet"]}
+{"p": {"Yes": 0.753626, "No": 0.00257594}, "mass": 0.7562, "first": " Yes", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2-", "day"]}
+{"p": {"Yes": 0.0794784, "No": 0.00785389}, "mass": 0.08733, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N2-", "area"]}
+{"p": {"Yes": 0.711752, "No": 0.00284051}, "mass": 0.71459, "first": " Yes", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N1+", "diet"]}
+{"p": {"Yes": 0.821846, "No": 0.00366411}, "mass": 0.82551, "first": " Yes", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N1+", "day"]}
+{"p": {"Yes": 0.159196, "No": 0.012804}, "mass": 0.172, "first": "</think>", "error": null, "seed": 8039, "cell": ["needed", null, null, null, "N1+", "area"]}

@@ -1,14 +1,13 @@
 # Prochaines étapes
 
-Quatre pilotes sont faits (MVT-0, MVT-1, MVT-2, MVT-3). À décider avec l'auteur :
+L'étude est publiée comme travail en cours (dépôt `evicted-or-unsaid`). Elle n'est pas terminée.
 
-1. **Rédiger et publier** une quatrième étude au format des trois autres. Fil : « un registre des pertes ne change pas la décision d'un petit modèle ; séparer comprendre et décider aide, à un prix mesuré ». Rien n'est publié sans accord explicite.
-2. **Banc d'essai externe** (LongMemEval, licence MIT) : indispensable avant toute affirmation au-delà de cette tâche.
-3. **Catégories non fournies** : laisser le système découvrir quels faits existent.
-4. **Simuler la suite de la décision** : recherche réussie ou non, réponse de l'utilisateur, nombre d'échanges.
-5. **Autres familles et tailles de modèles**, si du matériel est disponible.
-6. **Fiches pédagogiques** restantes (`learning/08_statistics.md`, `learning/09_experimental_design.md`, `learning/defense_questions.md`).
+1. **LongMemEval** (licence MIT, 500 questions dont 30 d'abstention) : refaire la comparaison sur des conversations et des questions qui ne sont pas les miennes. C'est le test qui dira si les résultats tiennent hors de la tâche construite. Écrire et commiter le protocole avant tout lancement.
+2. **Catégories non fournies** : laisser le système découvrir quels faits existent.
+3. **Simuler la suite de la décision** : recherche réussie ou non, réponse de l'utilisateur, nombre d'échanges.
+4. **Autres familles et tailles de modèles**, si du matériel est disponible.
+5. **Fiches pédagogiques** restantes (`learning/08_statistics.md`, `learning/09_experimental_design.md`, `learning/defense_questions.md`).
 
 Commandes utiles :
-- `E:\tools\uv\uv.exe run python -m unittest discover -s tests`
-- `E:\tools\uv\uv.exe run python experiments/mvt3_analyse.py`
+- `uv run python -m unittest discover -s tests`
+- `uv run python experiments/mvt3_analyse.py`

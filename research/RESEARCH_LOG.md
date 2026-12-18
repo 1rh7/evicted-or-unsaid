@@ -45,7 +45,7 @@
 
 ## 2026-12-18 — MVT-0b et MVT-1 (pilote)
 
-**Fait.** MVT-0b sur des conversations de 40, 100 et 200 tours. Protocole MVT-1 commité avant exécution (`26d6010`). 9 900 mesures sur gemma4:e2b, qwen3:1.7b, gemma4:e4b. Analyse écrite avant de voir les résultats complets, rendue tolérante à une exécution en cours après un premier plantage.
+**Fait.** MVT-0b sur des conversations de 40, 100 et 200 tours. Protocole MVT-1 commité avant exécution (`bea81bd`). 9 900 mesures sur gemma4:e2b, qwen3:1.7b, gemma4:e4b. Analyse écrite avant de voir les résultats complets, rendue tolérante à une exécution en cours après un premier plantage.
 
 **Observé.** Critère principal (question à options) : S2 contre S1 = 0 % contre 0 % (e2b), 12 % contre 3 % (qwen, mais 11 % avec un registre hors sujet), 4 % contre 1 % (e4b). Question directe : +13 points pour e4b avec lecture du contenu ; e2b cherche un fait supprimé dans 100 % des cas avec registre.
 
@@ -57,7 +57,7 @@
 
 ## 2026-12-18 — Corrections publiques et MVT-2
 
-**Fait.** Corrections publiées sur knows-it-forgot (confiance non renormalisée, limites, travaux proches, note datée), context-budget (indice du prix chiffré) et le profil. Tâche corrigée (jours d'ouverture formulés positivement), vérifiée sur 30 graines de développement. Protocole MVT-2 commité avant exécution (`688c2bf`). 18 000 mesures sur trois modèles.
+**Fait.** Corrections publiées sur knows-it-forgot (confiance non renormalisée, limites, travaux proches, note datée), context-budget (indice du prix chiffré) et le profil. Tâche corrigée (jours d'ouverture formulés positivement), vérifiée sur 30 graines de développement. Protocole MVT-2 commité avant exécution (`b795cd0`). 18 000 mesures sur trois modèles.
 
 **Observé.** Critère principal : RÈGLE 70–85 %, MR 10–31 %, écart de +54 à +67 points. Engagements sur une mauvaise option : 1–16 % pour la règle, 27–83 % pour les modèles. La formulation B réduit fortement la recherche d'un fait supprimé.
 
@@ -67,7 +67,7 @@
 
 ## 2026-12-18 — MVT-3
 
-**Fait.** Variantes de question où les faits nécessaires changent (N3, N2+, N2−, N1+). Système hybride : perception par le modèle (oui/non), décision par le code. Trois formulations de la question de perception essayées sur graines de développement ; seuils réglés sur 40 conversations de développement et figés (`results/mvt3_thresholds.json`). Protocole commité avant exécution (`41ffb9a`). 32 400 mesures, aucune erreur.
+**Fait.** Variantes de question où les faits nécessaires changent (N3, N2+, N2−, N1+). Système hybride : perception par le modèle (oui/non), décision par le code. Trois formulations de la question de perception essayées sur graines de développement ; seuils réglés sur 40 conversations de développement et figés (`results/mvt3_thresholds.json`). Protocole commité avant exécution (`c2ae615`). 32 400 mesures, aucune erreur.
 
 **Observé.** Hybride − MR : +35 (gemma4:e2b), +18 (gemma4:e4b), +16 (qwen3:1.7b). Quatrième critère défavorable atteint : l'hybride pose plus de questions inutiles que MR. Règle à mots-clés : 0 % quand le fait manquant n'est pas nécessaire. Perception de qwen3:1.7b proche du hasard.
 
