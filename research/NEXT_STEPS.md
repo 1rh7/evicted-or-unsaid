@@ -1,17 +1,14 @@
 # Prochaines étapes
 
-Le pilote est terminé. Trois suites possibles, à choisir avec l'auteur :
+Les trois pilotes sont faits (MVT-0, MVT-1, MVT-2). À décider avec l'auteur :
 
-**A. S'arrêter ici et rédiger.** Un compte rendu court et honnête : audit des études préliminaires, revue, résultat négatif sur le critère principal, résultat mitigé sur la question directe. Publiable comme quatrième étude du même format que les trois autres.
-
-**B. Changer la question, puisque le pilote la déplace.** Le registre sert au système, pas au modèle. Comparer (1) le modèle qui décide seul, (2) le modèle qui décide en voyant le registre, (3) une règle hors modèle qui lit le registre, y compris quand le registre contient des erreurs (faits implicites non reconnus, catégories fausses). C'est la suite la plus intéressante scientifiquement.
-
-**C. Essai de confirmation du pilote**, après correction des défauts : tâche plus facile (retirer la négation « fermé le … »), plusieurs formulations du registre, réponse libre en plus de la lettre forcée, modèles plus gros si du matériel est disponible.
-
-Avant tout essai : écrire et commiter un nouveau protocole.
-
-Toujours en attente : l'erratum du README public de knows-it-forgot.
+1. **Rédiger et publier** une quatrième étude, au format des trois autres : question, méthode, résultats, limites. Le fil : « un registre des pertes ne sert presque à rien si on le montre au modèle ; il sert si c'est le système qui le lit ». Rien n'est publié sans accord explicite.
+2. **Rendre la comparaison moins construite.** Tester une tâche où les faits nécessaires ne sont pas connus d'avance : l'analyse des dépendances devient alors une vraie source d'erreur pour la règle.
+3. **Simuler la suite de la décision** : la recherche trouve-t-elle le fait, l'utilisateur répond-il, combien d'échanges en plus ?
+4. **Modèles plus gros**, si du matériel est disponible : l'avantage de la règle se réduit de 2 à 4 milliards de paramètres.
+5. **Banc d'essai externe** (LongMemEval, licence MIT) avant toute affirmation générale.
+6. **Fiches pédagogiques** restantes (`learning/08_statistics.md`, `learning/09_experimental_design.md`, `learning/defense_questions.md`).
 
 Commandes utiles :
 - `E:\tools\uv\uv.exe run python -m unittest discover -s tests`
-- `E:\tools\uv\uv.exe run python experiments/mvt1_analyse.py`
+- `E:\tools\uv\uv.exe run python experiments/mvt2_analyse.py`

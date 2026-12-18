@@ -54,3 +54,13 @@
 **Reste hypothétique.** Généralisation à d'autres formulations, tâches et modèles.
 
 **Écarts au protocole.** Aucun sur les critères. L'analyse intermédiaire a été consultée avant la fin du troisième modèle (pilote exploratoire, signalé). Deux appels en erreur comptés comme incorrects, comme prévu.
+
+## 2026-12-18 — Corrections publiques et MVT-2
+
+**Fait.** Corrections publiées sur knows-it-forgot (confiance non renormalisée, limites, travaux proches, note datée), context-budget (indice du prix chiffré) et le profil. Tâche corrigée (jours d'ouverture formulés positivement), vérifiée sur 30 graines de développement. Protocole MVT-2 commité avant exécution (`688c2bf`). 18 000 mesures sur trois modèles.
+
+**Observé.** Critère principal : RÈGLE 70–85 %, MR 10–31 %, écart de +54 à +67 points. Engagements sur une mauvaise option : 1–16 % pour la règle, 27–83 % pour les modèles. La formulation B réduit fortement la recherche d'un fait supprimé.
+
+**Déduit.** La décision gagne à être prise par le système. Une partie du résultat est construite (la règle applique la définition de la meilleure action) ; les points non construits sont listés dans `results_mvt2.md`.
+
+**Reste hypothétique.** La tenue du résultat quand les faits nécessaires ne sont pas connus d'avance, sur d'autres tâches et sur des modèles plus gros.
