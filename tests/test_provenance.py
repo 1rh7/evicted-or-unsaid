@@ -59,3 +59,46 @@ class ProvenanceDesign(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Provenance2Design(unittest.TestCase):
+    def test_hidden_prompts_differ_only_by_the_record(self):
+        from benchmark import provenance2 as p2
+
+        for seed in range(6000, 6150):
+            item = p2.make_item(seed)
+            for q in p2.QUESTIONS:
+                for style in p2.STYLES:
+                    for w in p2.WORDINGS:
+                        base = None
+                        for r in p2.RECORDS:
+                            msgs, _ = p2.prompt(item, "hidden", style, "S2", r, w, q)
+                            texts = [m["content"].replace(p2.record_text(item, r, w), "<RECORD>") for m in msgs]
+                            base = base or texts
+                            self.assertEqual(texts, base)
+
+    def test_record_arm_never_gets_more_tokens_and_one_right_option(self):
+        from benchmark import provenance2 as p2
+
+        for seed in range(6000, 6150):
+            item = p2.make_item(seed)
+            self.assertEqual(sum(1 for o in item.options if not o["breaks"]), 1)
+            for q in p2.QUESTIONS:
+                for style in p2.STYLES:
+                    m_tokens = tokens(p2.prompt(item, "hidden", style, "S1", None, None, q)[0])
+                    for w in p2.WORDINGS:
+                        for r in p2.RECORDS:
+                            self.assertLessEqual(tokens(p2.prompt(item, "hidden", style, "S2", r, w, q)[0]), m_tokens)
+
+    def test_keyword_rule_sees_explicit_facts_and_not_implicit_ones(self):
+        from baselines.extraction import extract
+        from benchmark import provenance2 as p2
+
+        for seed in range(6000, 6150):
+            item = p2.make_item(seed)
+            for style, expected in (("explicit", 3), ("implicit", 0)):
+                found = {}
+                for m in p2.window_messages(item, "control", style, extra_turn=False):
+                    if m["role"] == "user":
+                        found.update(extract(m["content"]))
+                self.assertEqual(len(found), expected, (seed, style, found))
