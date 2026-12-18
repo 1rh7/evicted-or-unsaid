@@ -64,3 +64,15 @@
 **Déduit.** La décision gagne à être prise par le système. Une partie du résultat est construite (la règle applique la définition de la meilleure action) ; les points non construits sont listés dans `results_mvt2.md`.
 
 **Reste hypothétique.** La tenue du résultat quand les faits nécessaires ne sont pas connus d'avance, sur d'autres tâches et sur des modèles plus gros.
+
+## 2026-12-18 — MVT-3
+
+**Fait.** Variantes de question où les faits nécessaires changent (N3, N2+, N2−, N1+). Système hybride : perception par le modèle (oui/non), décision par le code. Trois formulations de la question de perception essayées sur graines de développement ; seuils réglés sur 40 conversations de développement et figés (`results/mvt3_thresholds.json`). Protocole commité avant exécution (`41ffb9a`). 32 400 mesures, aucune erreur.
+
+**Observé.** Hybride − MR : +35 (gemma4:e2b), +18 (gemma4:e4b), +16 (qwen3:1.7b). Quatrième critère défavorable atteint : l'hybride pose plus de questions inutiles que MR. Règle à mots-clés : 0 % quand le fait manquant n'est pas nécessaire. Perception de qwen3:1.7b proche du hasard.
+
+**Déduit.** Séparer comprendre et décider aide les petits modèles sur cette tâche, avec un coût mesuré. L'avantage diminue avec la taille du modèle.
+
+**Reste hypothétique.** Tout ce qui dépasse cette tâche synthétique et ces trois modèles.
+
+**Écarts au protocole.** Aucun. L'analyse a été lancée une fois sur 10 conversations pendant l'exécution pour vérifier le script (signalé).
