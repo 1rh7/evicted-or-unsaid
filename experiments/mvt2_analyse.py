@@ -135,7 +135,11 @@ def analyse(path: Path) -> dict:
             mean = sum(per.values()) / len(seeds)
             # Two-sided bootstrap p-value for "difference = 0".
             below = sum(v <= 0 for v in vals) / REPS
-            return {"difference": round(mean, 3), "ci95": [round(vals[int(0.025 * REPS)], 3), round(vals[int(0.975 * REPS)], 3)], "p_boot": round(min(1.0, 2 * min(below, 1 - below)) if 0 < below < 1 else 1 / REPS, 4)}
+            if vals[0] == vals[-1] == 0:
+                p = 1.0  # the two deciders made identical choices on every conversation
+            else:
+                p = min(1.0, 2 * min(below, 1 - below)) if 0 < below < 1 else 1 / REPS
+            return {"difference": round(mean, 3), "ci95": [round(vals[int(0.025 * REPS)], 3), round(vals[int(0.975 * REPS)], 3)], "p_boot": round(p, 4)}
 
         deleted_search = {d: round(sum((1 - P_MISSED) * per_seed[s][(d, "deleted", "correct", st)][2] * (P_IMPLICIT if st == "implicit" else 1 - P_IMPLICIT) + P_MISSED * per_seed[s][(d, "deleted", "missed", st)][2] * (P_IMPLICIT if st == "implicit" else 1 - P_IMPLICIT) for s in seeds for st in STYLES) / len(seeds), 3) for d in DECIDERS}
         grid = [0, 0.1, 0.25, 0.5, 0.75, 1.0]
