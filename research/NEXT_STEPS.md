@@ -1,13 +1,17 @@
 # Prochaines étapes
 
-1. **Décider avec l'auteur** : nouveau nom du projet, nom de publication, erratum du README de knows-it-forgot, installation de `uv`.
-2. **MVT-0b** : refaire l'analyse de marge avec des conversations longues (des centaines de messages), pour savoir si les 96 % tiennent quand l'archive grossit.
-3. **Figer MVT-1** : hypothèse nulle, contraste principal (exactitude de l'action), effet minimal, contrôles imposés par la lecture complète (registre faux, référence sans modèle, cas où il ne faut pas demander, questions indirectes, cas irrécupérable).
-4. **Construire MVT-1** : triplets à contexte actif identique (évincé / jamais dit / supprimé / contrôle), systèmes B10 et registre, puis pilote sur gemma4:e2b, qwen3:1.7b et gemma4:e4b.
-5. **Fiches pédagogiques** : `learning/06_uncertainty.md`, `learning/07_calibration.md`.
-6. **Compléter la revue** : axe interaction humain-IA.
+Le pilote est terminé. Trois suites possibles, à choisir avec l'auteur :
+
+**A. S'arrêter ici et rédiger.** Un compte rendu court et honnête : audit des études préliminaires, revue, résultat négatif sur le critère principal, résultat mitigé sur la question directe. Publiable comme quatrième étude du même format que les trois autres.
+
+**B. Changer la question, puisque le pilote la déplace.** Le registre sert au système, pas au modèle. Comparer (1) le modèle qui décide seul, (2) le modèle qui décide en voyant le registre, (3) une règle hors modèle qui lit le registre, y compris quand le registre contient des erreurs (faits implicites non reconnus, catégories fausses). C'est la suite la plus intéressante scientifiquement.
+
+**C. Essai de confirmation du pilote**, après correction des défauts : tâche plus facile (retirer la négation « fermé le … »), plusieurs formulations du registre, réponse libre en plus de la lettre forcée, modèles plus gros si du matériel est disponible.
+
+Avant tout essai : écrire et commiter un nouveau protocole.
+
+Toujours en attente : l'erratum du README public de knows-it-forgot.
 
 Commandes utiles :
-- `python -m unittest discover -s tests`
-- `python experiments/mvt0_headroom.py --n 300 --dense`
-- `python research/audit/recompute.py`
+- `E:\tools\uv\uv.exe run python -m unittest discover -s tests`
+- `E:\tools\uv\uv.exe run python experiments/mvt1_analyse.py`

@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from benchmark.provenance import HIDDEN, QUESTIONS, STATES, best_action, make_item  # noqa: E402
+from benchmark.provenance import HIDDEN, QUESTIONS, STATES, best_action, cells, make_item  # noqa: E402
 
 PRIMARY_STATES = ("evicted", "never", "deleted")
 REPS = 2000
@@ -77,7 +77,11 @@ def analyse(path: Path) -> dict:
     for line in path.read_text(encoding="utf-8").splitlines():
         r = json.loads(line)
         rows[(r["seed"], r["state"], r["system"], r["question"])] = r
-    seeds = sorted({k[0] for k in rows})
+    # Only conversations whose every cell has been queried (a run may be read while it is still going).
+    per_seed_count = defaultdict(int)
+    for k in rows:
+        per_seed_count[k[0]] += 1
+    seeds = sorted(s for s, c in per_seed_count.items() if c == len(cells()))
     items = {s: make_item(s) for s in seeds}
     res = {"model": path.stem.replace("mvt1-", ""), "conversations": len(seeds), "calls": len(rows), "errors": sum(1 for r in rows.values() if r["error"]), "questions": {}}
 

@@ -42,3 +42,15 @@
 **Reste hypothétique.** L'effet du registre sur la décision (MVT-1). La tenue des 96 % sur de longues archives.
 
 **Écart au protocole.** Le critère de réfutation de MVT-0 a été réinterprété après coup ; c'est noté dans `results_mvt0.md` et dans `DECISIONS.md`.
+
+## 2026-12-18 — MVT-0b et MVT-1 (pilote)
+
+**Fait.** MVT-0b sur des conversations de 40, 100 et 200 tours. Protocole MVT-1 commité avant exécution (`26d6010`). 9 900 mesures sur gemma4:e2b, qwen3:1.7b, gemma4:e4b. Analyse écrite avant de voir les résultats complets, rendue tolérante à une exécution en cours après un premier plantage.
+
+**Observé.** Critère principal (question à options) : S2 contre S1 = 0 % contre 0 % (e2b), 12 % contre 3 % (qwen, mais 11 % avec un registre hors sujet), 4 % contre 1 % (e4b). Question directe : +13 points pour e4b avec lecture du contenu ; e2b cherche un fait supprimé dans 100 % des cas avec registre.
+
+**Déduit.** Le registre ne change pas la décision d'un petit modèle face à des options. Quand il est lu, il peut pousser à utiliser un fait supprimé. La décision gagnerait à être prise hors du modèle.
+
+**Reste hypothétique.** Généralisation à d'autres formulations, tâches et modèles.
+
+**Écarts au protocole.** Aucun sur les critères. L'analyse intermédiaire a été consultée avant la fin du troisième modèle (pilote exploratoire, signalé). Deux appels en erreur comptés comme incorrects, comme prévu.

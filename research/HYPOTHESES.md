@@ -8,7 +8,7 @@ Les huit hypothèses du prompt maître (H1 à H8) sont reprises telles quelles. 
 |---|---|---|
 | H1 | Un budget réduit augmente les pertes pertinentes. | Déjà observé dans context-budget (étude préliminaire, tâche unique). |
 | H2 | La confiance reste trop élevée quand les faits disparaissent. | Observé pour qwen3:1.7b et gemma4:e2b. **Non établi pour gemma4:e4b** après l'audit (voir `preliminary_studies.md`, §4.1). |
-| H3 | Le registre améliore la détection d'insuffisance. | Non testé. Contraste principal pressenti (MVT-1). |
+| H3 | Le registre améliore la détection d'insuffisance. | **Pilote défavorable** sur la question à options (aucun gain utile) ; gain de 13 points pour gemma4:e4b sur la question directe. Voir `results_mvt1.md`. Non confirmatoire. |
 | H4 | La récupération ciblée améliore les réponses. | Non testé. |
 | H5 | TRACE réduit les erreurs à forte confiance. | Non testé. |
 | H6 | TRACE améliore le compromis coût–fiabilité. | Non testé. |
