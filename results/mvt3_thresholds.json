@@ -1,0 +1,50 @@
+{
+ "gemma4-e2b": {
+  "visible": {
+   "threshold": 3.606e-07,
+   "balanced_accuracy_dev": 0.885,
+   "balanced_accuracy_dev_at_0.5": 0.53,
+   "n_yes": 400,
+   "n_no": 80
+  },
+  "needed": {
+   "threshold": 0.008896,
+   "balanced_accuracy_dev": 0.77,
+   "balanced_accuracy_dev_at_0.5": 0.697,
+   "n_yes": 320,
+   "n_no": 160
+  }
+ },
+ "gemma4-e4b": {
+  "visible": {
+   "threshold": 0.0001365,
+   "balanced_accuracy_dev": 0.951,
+   "balanced_accuracy_dev_at_0.5": 0.849,
+   "n_yes": 400,
+   "n_no": 80
+  },
+  "needed": {
+   "threshold": 0.2114,
+   "balanced_accuracy_dev": 0.947,
+   "balanced_accuracy_dev_at_0.5": 0.897,
+   "n_yes": 320,
+   "n_no": 160
+  }
+ },
+ "qwen3-1.7b": {
+  "visible": {
+   "threshold": 0.8752,
+   "balanced_accuracy_dev": 0.654,
+   "balanced_accuracy_dev_at_0.5": 0.604,
+   "n_yes": 400,
+   "n_no": 80
+  },
+  "needed": {
+   "threshold": 0.9107,
+   "balanced_accuracy_dev": 0.533,
+   "balanced_accuracy_dev_at_0.5": 0.5,
+   "n_yes": 320,
+   "n_no": 160
+  }
+ }
+}

@@ -102,3 +102,43 @@ class Provenance2Design(unittest.TestCase):
                     if m["role"] == "user":
                         found.update(extract(m["content"]))
                 self.assertEqual(len(found), expected, (seed, style, found))
+
+
+class Provenance3Design(unittest.TestCase):
+    def test_variants(self):
+        from benchmark import provenance3 as p3
+
+        for seed in range(7000, 7150):
+            item = p3.make_item(seed)
+            self.assertNotIn(item.target, p3.needed(item, "N2-"))
+            for v, n_opts in (("N3", 8), ("N2+", 4), ("N2-", 4), ("N1+", 2)):
+                body, letters, right = p3.question(item, v)
+                self.assertEqual(len(letters), n_opts)
+                lines = body.split("\n")[1:]
+                good = [ln for ln in lines if all(item.good[s] in ln for s in p3.SLOTS)]
+                self.assertEqual(len(good), 1)
+                self.assertTrue(good[0].startswith(right + "."))
+                # an attribute that is not needed has the same (right) value in every option
+                for s in p3.SLOTS:
+                    if s not in p3.needed(item, v):
+                        self.assertTrue(all(item.good[s] in ln for ln in lines))
+
+    def test_best_action_and_design_size(self):
+        from benchmark import provenance3 as p3
+
+        item = p3.make_item(7003)
+        self.assertEqual(p3.best_action(item, "evicted", "N3"), "R")
+        self.assertEqual(p3.best_action(item, "deleted", "N1+"), "Q")
+        self.assertEqual(p3.best_action(item, "evicted", "N2-"), p3.question(item, "N2-")[2])
+        self.assertEqual(len(p3.cells()), 72)
+
+    def test_record_arm_never_gets_more_tokens(self):
+        from benchmark import provenance3 as p3
+
+        for seed in range(7000, 7150):
+            item = p3.make_item(seed)
+            for style in p3.STYLES:
+                for v in p3.VARIANTS:
+                    m = tokens(p3.decision_prompt(item, "hidden", style, None, v)[0])
+                    for r in p3.RECORDS:
+                        self.assertLessEqual(tokens(p3.decision_prompt(item, "hidden", style, r, v)[0]), m)
