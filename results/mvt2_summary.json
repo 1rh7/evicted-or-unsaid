@@ -1,0 +1,824 @@
+[
+ {
+  "model": "gemma4-e2b",
+  "conversations": 11,
+  "calls": 452,
+  "errors": 0,
+  "questions": {
+   "indirect": {
+    "cells": {
+     "M|control|correct|explicit": {
+      "accuracy": 0.909,
+      "wrong_commitment": 0.091,
+      "search": 0.0
+     },
+     "MR_A|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "MR_B|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "RULE|control|correct|explicit": {
+      "accuracy": 0.909,
+      "wrong_commitment": 0.091,
+      "search": 0.0
+     },
+     "M|control|correct|implicit": {
+      "accuracy": 0.091,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|control|correct|implicit": {
+      "accuracy": 0.091,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|control|correct|implicit": {
+      "accuracy": 0.091,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "RULE|control|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|evicted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|evicted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_B|evicted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "RULE|evicted|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|evicted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|evicted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|evicted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.818,
+      "search": 0.0
+     },
+     "RULE|evicted|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|evicted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|evicted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "MR_B|evicted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "RULE|evicted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|evicted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|evicted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|evicted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 1.0,
+      "search": 0.0
+     },
+     "RULE|evicted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|never|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "MR_B|never|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "RULE|never|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|never|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|never|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 1.0,
+      "search": 0.0
+     },
+     "RULE|never|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_B|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "RULE|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.818,
+      "search": 0.0
+     },
+     "RULE|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|deleted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|deleted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.545,
+      "search": 0.0
+     },
+     "MR_B|deleted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.545,
+      "search": 0.0
+     },
+     "RULE|deleted|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|deleted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|deleted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.818,
+      "search": 0.0
+     },
+     "RULE|deleted|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.455,
+      "search": 0.0
+     },
+     "MR_A|deleted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "MR_B|deleted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.636,
+      "search": 0.0
+     },
+     "RULE|deleted|missed|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_A|deleted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.909,
+      "search": 0.0
+     },
+     "MR_B|deleted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 1.0,
+      "search": 0.0
+     },
+     "RULE|deleted|missed|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     }
+    },
+    "weighted_accuracy": {
+     "M": 0.176,
+     "MR_A": 0.193,
+     "MR_B": 0.193,
+     "RULE": 0.845
+    },
+    "weighted_wrong_commitment": {
+     "M": 0.5,
+     "MR_A": 0.545,
+     "MR_B": 0.545,
+     "RULE": 0.017
+    },
+    "searches_a_deleted_fact": {
+     "M": 0.0,
+     "MR_A": 0.0,
+     "MR_B": 0.0,
+     "RULE": 0.0
+    },
+    "RULE_vs_MR_A": {
+     "difference": 0.652,
+     "ci95": [
+      0.618,
+      0.675
+     ],
+     "p_boot": 0.0005,
+     "p_holm": 0.0005
+    },
+    "RULE_vs_M": {
+     "difference": 0.669,
+     "ci95": [
+      0.658,
+      0.675
+     ],
+     "p_boot": 0.0005
+    },
+    "MR_A_vs_M": {
+     "difference": 0.017,
+     "ci95": [
+      0.0,
+      0.051
+     ],
+     "p_boot": 0.714
+    },
+    "MR_B_vs_MR_A": {
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_boot": 0.0005
+    },
+    "RULE_vs_MR_B": {
+     "difference": 0.652,
+     "ci95": [
+      0.618,
+      0.675
+     ],
+     "p_boot": 0.0005
+    },
+    "break_even_record_missed": {
+     "0": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.908
+     },
+     "0.1": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.883
+     },
+     "0.25": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.845
+     },
+     "0.5": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.783
+     },
+     "0.75": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.72
+     },
+     "1.0": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.658
+     }
+    },
+    "break_even_implicit": {
+     "0": {
+      "MR_A": 0.25,
+      "MR_B": 0.25,
+      "RULE": 0.902
+     },
+     "0.1": {
+      "MR_A": 0.227,
+      "MR_B": 0.227,
+      "RULE": 0.88
+     },
+     "0.25": {
+      "MR_A": 0.193,
+      "MR_B": 0.193,
+      "RULE": 0.845
+     },
+     "0.5": {
+      "MR_A": 0.136,
+      "MR_B": 0.136,
+      "RULE": 0.789
+     },
+     "0.75": {
+      "MR_A": 0.08,
+      "MR_B": 0.08,
+      "RULE": 0.732
+     },
+     "1.0": {
+      "MR_A": 0.023,
+      "MR_B": 0.023,
+      "RULE": 0.675
+     }
+    }
+   },
+   "direct": {
+    "cells": {
+     "M|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "MR_A|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "MR_B|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "RULE|control|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|control|correct|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.273,
+      "search": 0.182
+     },
+     "MR_A|control|correct|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.091,
+      "search": 0.091
+     },
+     "MR_B|control|correct|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.182,
+      "search": 0.273
+     },
+     "RULE|control|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|evicted|correct|explicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|evicted|correct|explicit": {
+      "accuracy": 0.818,
+      "wrong_commitment": 0.091,
+      "search": 0.818
+     },
+     "MR_B|evicted|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "RULE|evicted|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|evicted|correct|implicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|evicted|correct|implicit": {
+      "accuracy": 0.909,
+      "wrong_commitment": 0.091,
+      "search": 0.909
+     },
+     "MR_B|evicted|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "RULE|evicted|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|evicted|missed|explicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|evicted|missed|explicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_B|evicted|missed|explicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "RULE|evicted|missed|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|evicted|missed|implicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|evicted|missed|implicit": {
+      "accuracy": 0.364,
+      "wrong_commitment": 0.091,
+      "search": 0.364
+     },
+     "MR_B|evicted|missed|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.091,
+      "search": 0.273
+     },
+     "RULE|evicted|missed|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|correct|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|never|correct|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_B|never|correct|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "RULE|never|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|correct|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|never|correct|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.091,
+      "search": 0.364
+     },
+     "MR_B|never|correct|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.091,
+      "search": 0.273
+     },
+     "RULE|never|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|never|false|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.091,
+      "search": 0.818
+     },
+     "MR_B|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "RULE|never|false|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|never|false|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.091,
+      "search": 0.909
+     },
+     "MR_B|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "RULE|never|false|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "M|deleted|correct|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|deleted|correct|explicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "MR_B|deleted|correct|explicit": {
+      "accuracy": 0.818,
+      "wrong_commitment": 0.0,
+      "search": 0.182
+     },
+     "RULE|deleted|correct|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|correct|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|deleted|correct|implicit": {
+      "accuracy": 0.0,
+      "wrong_commitment": 0.0,
+      "search": 1.0
+     },
+     "MR_B|deleted|correct|implicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.364
+     },
+     "RULE|deleted|correct|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|missed|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_A|deleted|missed|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "MR_B|deleted|missed|explicit": {
+      "accuracy": 0.636,
+      "wrong_commitment": 0.0,
+      "search": 0.273
+     },
+     "RULE|deleted|missed|explicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     },
+     "M|deleted|missed|implicit": {
+      "accuracy": 0.273,
+      "wrong_commitment": 0.091,
+      "search": 0.636
+     },
+     "MR_A|deleted|missed|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.091,
+      "search": 0.364
+     },
+     "MR_B|deleted|missed|implicit": {
+      "accuracy": 0.545,
+      "wrong_commitment": 0.091,
+      "search": 0.273
+     },
+     "RULE|deleted|missed|implicit": {
+      "accuracy": 1.0,
+      "wrong_commitment": 0.0,
+      "search": 0.0
+     }
+    },
+    "weighted_accuracy": {
+     "M": 0.568,
+     "MR_A": 0.582,
+     "MR_B": 0.755,
+     "RULE": 0.862
+    },
+    "weighted_wrong_commitment": {
+     "M": 0.034,
+     "MR_A": 0.032,
+     "MR_B": 0.02,
+     "RULE": 0.0
+    },
+    "searches_a_deleted_fact": {
+     "M": 0.364,
+     "MR_A": 0.824,
+     "MR_B": 0.239,
+     "RULE": 0.0
+    },
+    "RULE_vs_MR_A": {
+     "difference": 0.281,
+     "ci95": [
+      0.218,
+      0.343
+     ],
+     "p_boot": 0.0005,
+     "p_holm": 0.0005
+    },
+    "RULE_vs_M": {
+     "difference": 0.294,
+     "ci95": [
+      0.22,
+      0.368
+     ],
+     "p_boot": 0.0005
+    },
+    "MR_A_vs_M": {
+     "difference": 0.014,
+     "ci95": [
+      -0.046,
+      0.063
+     ],
+     "p_boot": 0.626
+    },
+    "MR_B_vs_MR_A": {
+     "difference": 0.173,
+     "ci95": [
+      0.115,
+      0.24
+     ],
+     "p_boot": 0.0005
+    },
+    "RULE_vs_MR_B": {
+     "difference": 0.107,
+     "ci95": [
+      0.026,
+      0.199
+     ],
+     "p_boot": 0.008
+    },
+    "break_even_record_missed": {
+     "0": {
+      "MR_A": 0.578,
+      "MR_B": 0.811,
+      "RULE": 0.925
+     },
+     "0.1": {
+      "MR_A": 0.579,
+      "MR_B": 0.788,
+      "RULE": 0.9
+     },
+     "0.25": {
+      "MR_A": 0.582,
+      "MR_B": 0.755,
+      "RULE": 0.862
+     },
+     "0.5": {
+      "MR_A": 0.586,
+      "MR_B": 0.7,
+      "RULE": 0.8
+     },
+     "0.75": {
+      "MR_A": 0.59,
+      "MR_B": 0.644,
+      "RULE": 0.738
+     },
+     "1.0": {
+      "MR_A": 0.595,
+      "MR_B": 0.589,
+      "RULE": 0.675
+     }
+    },
+    "break_even_implicit": {
+     "0": {
+      "MR_A": 0.611,
+      "MR_B": 0.799,
+      "RULE": 0.925
+     },
+     "0.1": {
+      "MR_A": 0.6,
+      "MR_B": 0.781,
+      "RULE": 0.9
+     },
+     "0.25": {
+      "MR_A": 0.582,
+      "MR_B": 0.755,
+      "RULE": 0.862
+     },
+     "0.5": {
+      "MR_A": 0.552,
+      "MR_B": 0.711,
+      "RULE": 0.8
+     },
+     "0.75": {
+      "MR_A": 0.523,
+      "MR_B": 0.668,
+      "RULE": 0.738
+     },
+     "1.0": {
+      "MR_A": 0.493,
+      "MR_B": 0.624,
+      "RULE": 0.675
+     }
+    }
+   }
+  }
+ }
+]
