@@ -62,3 +62,17 @@ La revue montre que les pointeurs vers le contenu évincé existent déjà (Cont
 4. **Ajouter LongMemEval comme validation externe** (licence MIT, 30 questions d'abstention), en plus des conversations générées.
 
 La contribution visée devient une **étude contrôlée**, pas une architecture : voir `novelty_assessment.md`.
+
+## Révision après MVT-0 et la lecture complète des neuf travaux les plus proches (2026-12-18)
+
+**MVT-0 est fait** (`results_mvt0.md`). Le meilleur système sans registre retrouve 96 % des faits évincés. L'argument de la récupération est abandonné pour ce banc d'essai. Il ne reste que l'effet sur la décision.
+
+**Ce que la lecture complète impose à MVT-1** (`literature/closest_works_full_read.md`) :
+
+1. **Une référence sans modèle qui lit le registre.** Un article montre qu'une simple recherche dans le registre fait aussi bien que les modèles sur de courtes listes. Si une règle de trois lignes suffit, le modèle n'a rien à faire du registre.
+2. **Un registre faux ou non informatif comme contrôle.** Un autre article montre que la formulation « j'ai perdu des informations » est déclenchée par le prompt dans 131 cas sur 132. Il faut vérifier que le modèle lit le contenu du registre, pas sa simple présence.
+3. **Des cas où il ne faut pas demander.** Sinon un système qui demande toujours gagne.
+4. **Des questions indirectes.** Un article montre qu'un modèle de 7 milliards, sans aucun registre, demande déjà à l'utilisateur dans 99 % de ses échecs sur des questions directes. C'est la menace la plus sérieuse : le registre n'apporte peut-être rien quand la question dit clairement ce qu'elle cherche.
+5. **Un cas où plus rien n'est récupérable.** Un article montre que la majorité des erreurs dues à l'éviction sont irréversibles : demander ou s'abstenir est alors la seule bonne action. C'est le cas le plus favorable au registre.
+
+**Ce qui n'a été testé dans aucun des neuf articles :** activer ou non le seul registre, à stockage, recherche et budget fixés, registre compté dans le budget ; l'action à quatre choix comme résultat ; la calibration comme critère principal ; la distinction évincé / jamais dit / supprimé.

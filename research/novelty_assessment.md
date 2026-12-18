@@ -46,3 +46,13 @@ Realistic target: a short paper or workshop paper. Not a new architecture.
 
 - Read in full: Context Bookmarking, ARC, TierMem, MemR3, "Knowing the Store", "What Eviction Destroys", arXiv:2612.22551.
 - Rerun the search: most of the closest works appeared between July and December 2026.
+
+## Update after reading the nine closest papers in full (2026-12-18)
+
+Source: `literature/closest_works_full_read.md` (main bodies read in full; several appendices only partly).
+
+- **No longer safely claimable as new:** a deterministic loss record, an ID pointer, a same-store pointer ablation (Context Bookmarking reports load vs search over the same store; TierMem reports linked vs not linked), eviction stubs on small models (ARC, Qwen3-8B).
+- **Still untested in all nine:** toggling only the in-context record with store, retriever and budget fixed and the record's tokens charged; the four-way action as the outcome; calibration as a primary outcome; evicted vs never provided vs deleted; a record with nothing recoverable behind it.
+- **Strongest threat:** in "Will My Assistant Remember My Allergy?", a 7B model with no loss record already asked the user in 196 of 198 failures on direct-recall questions. A record may add nothing when the question names what it needs.
+- **Strongest support:** in "What Eviction Destroys", most eviction errors are irreversible, so asking or abstaining is the only correct action; in TierMem, 148 of 431 summary-only errors are answers given although the evidence was missing.
+- **Own result (MVT-0):** on the pilot benchmark, a system without a registry recovers 96% of evicted needed facts. The recovery argument is dropped; only the decision effect remains to be tested.

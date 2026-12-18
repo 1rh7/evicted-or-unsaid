@@ -7,8 +7,8 @@ Dernière mise à jour : 2026-12-18.
 | Phase | Travail | État |
 |---|---|---|
 | 0 | Auditer les trois dépôts et le matériel | **Terminé** — voir `preliminary_studies.md`, `COMPUTE_BUDGET.md` |
-| 1 | Revue de littérature | **Premier passage terminé** — 71 travaux, résumés seulement ; voir `novelty_assessment.md`. Lecture complète des 7 travaux les plus proches à faire. |
-| 2 | Concevoir le protocole | Commencé — test minimal de réfutation écrit dans `EXPERIMENT_PLAN.md`, à figer après la revue |
+| 1 | Revue de littérature | **Premier passage terminé** — 71 travaux, résumés seulement ; voir `novelty_assessment.md`. Les 9 travaux les plus proches ont été lus en entier (`literature/closest_works_full_read.md`). |
+| 2 | Concevoir le protocole | En cours — MVT-0 exécuté (`results_mvt0.md`) : l'argument de la récupération est abandonné. MVT-1 (effet sur la décision) à figer. |
 | 3–12 | Dépôt, benchmark, références, TRACE, pilote, étude, analyse, rédaction, reproduction, diffusion | Non commencé |
 
 ## Ce qui est établi

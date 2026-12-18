@@ -30,3 +30,15 @@
 **Reste hypothétique.** Que cette question soit réellement ouverte : seuls les résumés ont été lus.
 
 **État de vérification.** Références non vérifiées dans le texte complet. `references.bib` à contrôler entrée par entrée.
+
+## 2026-12-18 — MVT-0 et lecture complète des travaux proches
+
+**Fait.** Générateur pilote en Python (`benchmark/generator.py`) avec trois corrections issues de l'audit : la contrainte de budget est remplacée par le jour du dîner (plus d'indice par le prix), la lettre de la bonne réponse est équilibrée, une formulation implicite sans mot-clé est ajoutée. Références : BM25, recherche dense (embeddinggemma local), extraction par règles. 7 tests hors ligne. MVT-0 exécuté sur 300 conversations. Neuf articles lus en entier.
+
+**Observé.** Sans registre, mémoire structurée + recherche dense par catégorie retrouvent 96 % [95–98] des faits évincés à 512 tokens. Avec la question elliptique comme requête, seulement 18 à 24 %.
+
+**Déduit.** L'argument « la recherche rate un fait qui existe » ne tient pas sur ce banc d'essai. Le critère fixé d'avance était mal posé (il visait la question brute, pas la requête par catégorie) ; les deux lectures sont rapportées.
+
+**Reste hypothétique.** L'effet du registre sur la décision (MVT-1). La tenue des 96 % sur de longues archives.
+
+**Écart au protocole.** Le critère de réfutation de MVT-0 a été réinterprété après coup ; c'est noté dans `results_mvt0.md` et dans `DECISIONS.md`.

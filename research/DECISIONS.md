@@ -7,3 +7,6 @@
 | 2026-12-18 | Le premier test sera une analyse de marge sans modèle (MVT-0), avant toute architecture. | Si la récupération sans registre réussit déjà presque toujours, le registre ne peut rien apporter par ce mécanisme. | Planifié |
 | 2026-12-18 | Le critère principal de MVT-1 est l'exactitude de l'action, pas l'exactitude de la réponse. | Le registre agit sur la décision (récupérer, demander, s'abstenir). | À figer après la revue |
 | 2026-12-18 | Le dépôt TRACE reste local. Rien n'est publié, déposé ou soumis sans accord explicite. | Consigne du prompt maître. | Appliqué |
+| 2026-12-18 | Remplacer la contrainte de budget par le jour du dîner dans le générateur pilote. | Le prix laissait deviner la bonne option sans le fait (audit, §4.2). Un jour de fermeture n'a pas ce biais. | Appliqué |
+| 2026-12-18 | Abandonner l'argument de la récupération pour le premier article ; ne garder que l'effet sur la décision. | MVT-0 : 96 % des faits évincés sont retrouvés sans registre. | Appliqué, à revoir après MVT-0b |
+| 2026-12-18 | Le critère de réfutation de MVT-0 a été réinterprété après le test (requête par catégorie au lieu de la question elliptique). | Le critère initial ne correspondait pas à ce que ferait un système sans registre. Écart signalé, les deux lectures sont rapportées. | Signalé |
