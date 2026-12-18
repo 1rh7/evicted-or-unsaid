@@ -2,7 +2,7 @@
 
 ## Pour l'auteur (décisions qui lui reviennent)
 1. ~~Nom de publication~~ : réglé, Ryad Hamzaoui.
-2. **Erratum pour knows-it-forgot.** L'audit montre que la confiance de gemma4:e4b sans aucun fait est 17,5 % en brut et non 56 % (voir `preliminary_studies.md`, §4.1). Faut-il corriger le README public ?
+2. ~~Erratum pour knows-it-forgot~~ : publié le 2026-12-18 (commit `10a3e46` du dépôt knows-it-forgot). Ancien texte : **Erratum pour knows-it-forgot.** L'audit montre que la confiance de gemma4:e4b sans aucun fait est 17,5 % en brut et non 56 % (voir `preliminary_studies.md`, §4.1). Faut-il corriger le README public ?
 3. ~~Installer `uv`~~ : fait.
 4. ~~Nom du projet~~ : réglé, « Evicted or unsaid? ».
 
