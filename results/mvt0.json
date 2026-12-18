@@ -1,5 +1,11 @@
 {
  "n_conversations": 300,
+ "user_turns": "8-12",
+ "mean_archive_messages": {
+  "384": 18.3,
+  "512": 14.5,
+  "640": 10.8
+ },
  "budgets": [
   384,
   512,

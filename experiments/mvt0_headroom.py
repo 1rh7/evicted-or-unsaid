@@ -77,8 +77,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=300)
     ap.add_argument("--dense", action="store_true", help="also test embedding retrieval (needs Ollama + embeddinggemma)")
+    ap.add_argument("--turns", type=int, default=0, help="fixed number of user turns (0 = the default 8 to 12)")
+    ap.add_argument("--budgets", type=int, nargs="*", default=list(BUDGETS))
     args = ap.parse_args()
-    convs = [generate(1000 + i) for i in range(args.n)]
+    budgets = tuple(args.budgets)
+    convs = [generate(1000 + i, (args.turns, args.turns)) if args.turns else generate(1000 + i) for i in range(args.n)]
     retrievers = ["bm25"] + (["dense"] if args.dense else [])
     if args.dense:
         from baselines import dense
@@ -89,6 +92,7 @@ def main():
     evicted_share = defaultdict(list)
     combined = defaultdict(lambda: defaultdict(list))  # store OR archive(category, top 3)
     tokens_all_evicted = defaultdict(list)
+    archive_size = defaultdict(list)
 
     for conv in convs:
         # Route A is filled at write time, independently of the budget.
@@ -96,7 +100,7 @@ def main():
         for m in conv.messages:
             if m.role == "user":
                 extracted.update(extract(m.content))
-        for budget in BUDGETS:
+        for budget in budgets:
             gone = evicted_messages(conv, budget)
             gone_turns = {(m.role, m.turn) for m in gone}
             needed = [f for f in conv.facts.values() if ("user", f.turn) in gone_turns]
@@ -104,6 +108,7 @@ def main():
             if not needed:
                 continue
             docs = [m.content for m in gone]
+            archive_size[budget].append((len(docs), 1))
             target = {f.slot: next(i for i, m in enumerate(gone) if m.role == "user" and m.turn == f.turn) for f in needed}
 
             per_style = defaultdict(lambda: [0, 0])
@@ -152,7 +157,9 @@ def main():
 
     out = {
         "n_conversations": args.n,
-        "budgets": list(BUDGETS),
+        "user_turns": args.turns or "8-12",
+        "mean_archive_messages": {b: round(sum(a for a, _ in v) / len(v), 1) for b, v in archive_size.items()},
+        "budgets": list(budgets),
         "needed_facts_evicted": {b: rate(v) for b, v in evicted_share.items()},
         "structured_store_recall": {b: {st: rate(v) for st, v in d.items()} for b, d in store.items()},
         "store_or_archive_recall": {f"{b}|{r}": {st: rate(v) for st, v in d.items()} for (b, r), d in combined.items()},
@@ -160,13 +167,14 @@ def main():
         "archive_recall": {f"{b}|{r}|{q}|@{k}": {st: rate(v) for st, v in d.items()} for (b, r, q, k), d in counters.items()},
     }
     (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results" / "mvt0.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (ROOT / "results" / (f"mvt0_turns{args.turns}.json" if args.turns else "mvt0.json")).write_text(json.dumps(out, indent=1), encoding="utf-8")
 
     print(f"{args.n} conversations. Share of needed facts evicted by the sliding window:")
-    for b in BUDGETS:
+    for b in budgets:
         r = out["needed_facts_evicted"][b]
         print(f"  budget {b}: {r['rate']:.0%} {r['ci95']}")
-    b = 512
+    b = 512 if 512 in budgets else budgets[0]
+    print(f"Mean number of archived messages: {out['mean_archive_messages']}")
     print(f"\nBudget {b}. Recall of evicted needed facts WITHOUT a registry (95% bootstrap interval over conversations)")
     print("  A. structured store (rule extraction, category lookup):")
     for st in list(STYLES) + ["all"]:

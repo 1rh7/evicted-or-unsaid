@@ -62,6 +62,33 @@ FILLER = [
 ]
 
 
+# Long conversations need more small talk than the twelve hand-written pairs above. These are
+# composed from places and aspects. They deliberately reuse everyday words that also appear in
+# category queries ("day", "near", "close", "area"), so that they act as realistic distractors.
+PLACES = ["castle", "harbour", "cathedral", "aquarium", "art gallery", "city library", "old bridge", "theatre", "stadium", "zoo",
+          "science centre", "bookshop street", "public baths", "brewery", "observatory", "flea market", "opera house", "city park", "clock tower", "tram depot museum"]
+ASPECTS = [
+    ("What are the opening hours of the {p}?", "The {p} opens at ten and closes at six on most days, with a late opening once a week. Last entry is forty-five minutes before closing, and it is shut on one day at the start of the week."),
+    ("How do we get to the {p}?", "The {p} is about fifteen minutes from the centre by tram, and the stop is right in front. On foot it takes around half an hour through a pleasant area with a few cafés close to the route."),
+    ("How long should we plan for the {p}?", "Plan about ninety minutes for the {p}. A quick look takes forty minutes, and people who read everything stay for most of the afternoon."),
+    ("Is the {p} worth it with children?", "Yes, the {p} works well with children. There is a short trail designed for them, a place to leave pushchairs near the entrance, and staff who are used to families."),
+    ("Do we need tickets in advance for the {p}?", "For the {p}, booking online a day ahead is enough outside school holidays. On busy days the queue at the desk can take twenty minutes, and combined passes are sold at the tourist office."),
+    ("What is the best time to visit the {p}?", "Early morning or the last two hours of the day are the quietest at the {p}. Midday is the busiest, especially when a tour group arrives."),
+    ("Is there somewhere to sit and rest at the {p}?", "The {p} has benches throughout and a small terrace. It gets crowded around noon, so it is more comfortable to pause a little before or after."),
+    ("Can we take photos at the {p}?", "Photos without flash are allowed almost everywhere in the {p}. Tripods need a permit, and one or two rooms are off limits to cameras."),
+    ("Is the {p} accessible without stairs?", "Most of the {p} can be visited step-free thanks to a lift near the cloakroom. One upper section is reached only by stairs, and staff can show an alternative route."),
+    ("Is there a guided tour of the {p}?", "The {p} runs a guided tour twice a day, one in the late morning and one mid-afternoon. It lasts about an hour and is included in the standard ticket."),
+]
+
+
+def long_filler(rnd: random.Random, n: int) -> list[tuple[str, str]]:
+    """n distinct small-talk pairs: the hand-written ones first, then place x aspect combinations."""
+    pool = list(FILLER) + [(q.format(p=p), a.format(p=p)) for p in PLACES for q, a in ASPECTS]
+    if n > len(pool):
+        raise ValueError(f"at most {len(pool)} distinct turns are available")
+    return rnd.sample(pool, n)
+
+
 @dataclass
 class Fact:
     slot: str
@@ -112,7 +139,7 @@ def generate(seed: int, n_turns: tuple[int, int] = (8, 12)) -> Conversation:
     other_day = rnd.choice([d for d in DAYS if d != day])
     area, other_area = rnd.sample(list(AREAS), 2)
     turns = rnd.randint(*n_turns)
-    fillers = rnd.sample(FILLER, turns)
+    fillers = rnd.sample(FILLER, turns) if turns <= len(FILLER) else long_filler(rnd, turns)
     values = {"diet": diet, "day": day, "area": area}
 
     places = rnd.sample(range(turns), 3)

@@ -10,3 +10,7 @@
 | 2026-12-18 | Remplacer la contrainte de budget par le jour du dîner dans le générateur pilote. | Le prix laissait deviner la bonne option sans le fait (audit, §4.2). Un jour de fermeture n'a pas ce biais. | Appliqué |
 | 2026-12-18 | Abandonner l'argument de la récupération pour le premier article ; ne garder que l'effet sur la décision. | MVT-0 : 96 % des faits évincés sont retrouvés sans registre. | Appliqué, à revoir après MVT-0b |
 | 2026-12-18 | Le critère de réfutation de MVT-0 a été réinterprété après le test (requête par catégorie au lieu de la question elliptique). | Le critère initial ne correspondait pas à ce que ferait un système sans registre. Écart signalé, les deux lectures sont rapportées. | Signalé |
+| 2026-12-18 | Le projet s'appelle désormais « Evicted or unsaid? » (dépôt `evicted-or-unsaid`). | « TRACE » est porté par au moins six projets, dont TRACE-Memory. Choix laissé par l'auteur. | Appliqué |
+| 2026-12-18 | Nom de publication : Ryad Hamzaoui. | Décision de l'auteur. | Appliqué |
+| 2026-12-18 | `uv` installé dans `E:\tools\uv` (binaire officiel, cache sur E:). | Décision de l'auteur ; rien n'est installé sur C:. | Appliqué |
+| 2026-12-18 | Protocole de MVT-1 écrit et commité avant toute requête à un modèle. | Séparer ce qui est décidé d'avance de ce qui est observé. | Appliqué |

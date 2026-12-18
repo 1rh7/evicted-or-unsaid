@@ -1,12 +1,27 @@
-# TRACE (working title)
+# Evicted or unsaid?
 
-**Tracking Retained and Absent Context Explicitly.**
+**A controlled study: does a record of what left the context change what a small language model does?**
 
-> Can explicit tracking of information loss during context compression improve the reliability, uncertainty calibration and resource efficiency of small language models?
+Status: research project in progress. Local and unpublished. No claim of novelty is made; see `research/novelty_assessment.md`.
+(Earlier working title: TRACE. Dropped because the name is heavily used, including by an existing memory system.)
 
-**Status: research project, not started experimentally.** No TRACE experiment has been run and its novelty has not been established. This repository is local and unpublished.
+Author: Ryad Hamzaoui.
 
+## Where things are
+
+- `research/PROJECT_STATE.md`, `research/NEXT_STEPS.md` — state of the project (French working notes)
 - `research/preliminary_studies.md` — audit of the three preliminary studies
-- `research/EXPERIMENT_PLAN.md` — the minimal test that could refute the usefulness of a loss registry (in French, working notes)
-- `research/PROJECT_STATE.md`, `research/NEXT_STEPS.md` — where the project stands (in French)
-- `research/audit/recompute.py` — independent recomputation of the published numbers
+- `research/novelty_assessment.md`, `research/literature/` — literature review
+- `research/results_mvt0.md` — first result: what a system without a loss record already recovers
+- `research/protocol_mvt1.md` — protocol of the decision experiment, committed before it was run
+
+## Run
+
+`uv` is installed at `E:\tools\uv`. From this folder:
+
+```bash
+set UV_CACHE_DIR=E:\tools\uv\cache
+E:\tools\uv\uv.exe sync
+E:\tools\uv\uv.exe run python -m unittest discover -s tests
+E:\tools\uv\uv.exe run python experiments/mvt0_headroom.py --n 300 --dense
+```

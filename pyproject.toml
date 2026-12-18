@@ -1,0 +1,12 @@
+[project]
+name = "evicted-or-unsaid"
+version = "0.0.1"
+description = "A controlled study: does a record of evicted context change what a small language model does?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ryad Hamzaoui" }]
+dependencies = ["numpy>=2.0"]
+
+[tool.uv]
+package = false
