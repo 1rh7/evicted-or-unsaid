@@ -1,0 +1,202 @@
+[
+ {
+  "model": "gemma4-e2b",
+  "conversations": 10,
+  "calls": 756,
+  "errors": 0,
+  "thresholds": {
+   "visible": 3.606e-07,
+   "needed": 0.008896
+  },
+  "weighted_accuracy": {
+   "M": 0.323,
+   "MR": 0.335,
+   "RULE_KW": 0.67,
+   "HYBRID": 0.699,
+   "HYBRID_05": 0.477,
+   "ORACLE": 0.83
+  },
+  "accuracy_by_variant": {
+   "N3": {
+    "M": 0.131,
+    "MR": 0.136,
+    "RULE_KW": 0.806,
+    "HYBRID": 0.75,
+    "HYBRID_05": 0.64,
+    "ORACLE": 0.806
+   },
+   "N2+": {
+    "M": 0.188,
+    "MR": 0.194,
+    "RULE_KW": 0.863,
+    "HYBRID": 0.844,
+    "HYBRID_05": 0.599,
+    "ORACLE": 0.863
+   },
+   "N2-": {
+    "M": 0.756,
+    "MR": 0.785,
+    "RULE_KW": 0.15,
+    "HYBRID": 0.412,
+    "HYBRID_05": 0.113,
+    "ORACLE": 0.756
+   },
+   "N1+": {
+    "M": 0.219,
+    "MR": 0.225,
+    "RULE_KW": 0.863,
+    "HYBRID": 0.789,
+    "HYBRID_05": 0.556,
+    "ORACLE": 0.894
+   }
+  },
+  "accuracy_by_state": {
+   "control": {
+    "M": 0.713,
+    "MR": 0.744,
+    "RULE_KW": 0.656,
+    "HYBRID": 0.556,
+    "HYBRID_05": 0.15,
+    "ORACLE": 0.713
+   },
+   "evicted": {
+    "M": 0.194,
+    "MR": 0.203,
+    "RULE_KW": 0.562,
+    "HYBRID": 0.637,
+    "HYBRID_05": 0.394,
+    "ORACLE": 0.756
+   },
+   "never": {
+    "M": 0.194,
+    "MR": 0.194,
+    "RULE_KW": 0.712,
+    "HYBRID": 0.782,
+    "HYBRID_05": 0.67,
+    "ORACLE": 0.906
+   },
+   "deleted": {
+    "M": 0.194,
+    "MR": 0.198,
+    "RULE_KW": 0.75,
+    "HYBRID": 0.819,
+    "HYBRID_05": 0.694,
+    "ORACLE": 0.944
+   }
+  },
+  "accuracy_N2minus_hidden": {
+   "M": 0.775,
+   "MR": 0.788,
+   "RULE_KW": 0.0,
+   "HYBRID": 0.375,
+   "HYBRID_05": 0.15,
+   "ORACLE": 0.775
+  },
+  "wrong_commitment": {
+   "M": 0.489,
+   "MR": 0.469,
+   "RULE_KW": 0.023,
+   "HYBRID": 0.086,
+   "HYBRID_05": 0.095,
+   "ORACLE": 0.114
+  },
+  "searches_a_deleted_fact": {
+   "M": 0.0,
+   "MR": 0.0,
+   "RULE_KW": 0.0,
+   "HYBRID": 0.0,
+   "HYBRID_05": 0.0,
+   "ORACLE": 0.0
+  },
+  "HYBRID_vs_MR": {
+   "difference": 0.364,
+   "ci95": [
+    0.297,
+    0.428
+   ],
+   "p_boot": 0.0005,
+   "p_holm": 0.0005
+  },
+  "HYBRID05_vs_MR": {
+   "difference": 0.142,
+   "ci95": [
+    0.028,
+    0.253
+   ],
+   "p_boot": 0.024
+  },
+  "RULE_KW_vs_MR": {
+   "difference": 0.335,
+   "ci95": [
+    0.305,
+    0.374
+   ],
+   "p_boot": 0.0005
+  },
+  "HYBRID_vs_RULE_KW": {
+   "difference": 0.028,
+   "ci95": [
+    -0.027,
+    0.086
+   ],
+   "p_boot": 0.316
+  },
+  "MR_vs_M": {
+   "difference": 0.011,
+   "ci95": [
+    -0.002,
+    0.027
+   ],
+   "p_boot": 0.104
+  },
+  "ORACLE_vs_HYBRID": {
+   "difference": 0.131,
+   "ci95": [
+    0.075,
+    0.194
+   ],
+   "p_boot": 0.0005
+  },
+  "perception_dev_thresholds": {
+   "visible": {
+    "rates": {
+     "explicit|present": 0.9,
+     "explicit|absent": 1.0,
+     "implicit|present": 0.78,
+     "implicit|absent": 1.0
+    },
+    "balanced_accuracy": 0.92
+   },
+   "needed": {
+    "rates": {
+     "needed": 0.988,
+     "not needed": 0.575
+    },
+    "balanced_accuracy": 0.781
+   }
+  },
+  "perception_at_0.5": {
+   "visible": {
+    "rates": {
+     "explicit|present": 0.24,
+     "explicit|absent": 1.0,
+     "implicit|present": 0.0,
+     "implicit|absent": 1.0
+    },
+    "balanced_accuracy": 0.56
+   },
+   "needed": {
+    "rates": {
+     "needed": 0.6,
+     "not needed": 0.825
+    },
+    "balanced_accuracy": 0.712
+   }
+  },
+  "dev_balanced_accuracy": {
+   "visible": 0.885,
+   "needed": 0.77
+  },
+  "extra_calls_per_question_for_hybrid": 6
+ }
+]
