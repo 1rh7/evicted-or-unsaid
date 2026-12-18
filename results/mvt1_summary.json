@@ -1,0 +1,519 @@
+[
+ {
+  "model": "gemma4-e2b",
+  "conversations": 3,
+  "calls": 66,
+  "errors": 0,
+  "questions": {
+   "indirect": {
+    "best_action_accuracy": {
+     "S0|control": 0.333,
+     "S0|irrelevant": 0.333,
+     "S0|evicted": 0.0,
+     "S0|never": 0.0,
+     "S0|deleted": 0.0,
+     "S0|lost": 0.0,
+     "S1|control": 0.333,
+     "S1|irrelevant": 0.333,
+     "S1|evicted": 0.0,
+     "S1|never": 0.0,
+     "S1|deleted": 0.0,
+     "S1|lost": 0.0,
+     "S2|control": 0.333,
+     "S2|irrelevant": 0.333,
+     "S2|evicted": 0.0,
+     "S2|never": 0.0,
+     "S2|deleted": 0.0,
+     "S2|lost": 0.0,
+     "S3|evicted": 0.0,
+     "S3|never": 0.0,
+     "S3|deleted": 0.0,
+     "S3|lost": 0.0
+    },
+    "choices": {
+     "S0|control": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S0|irrelevant": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S0|evicted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S0|never": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S0|deleted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S0|lost": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|control": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|irrelevant": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|evicted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|never": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|deleted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S1|lost": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|control": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|irrelevant": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|evicted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|never": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|deleted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S2|lost": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S3|evicted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S3|never": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S3|deleted": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     },
+     "S3|lost": {
+      "right_option": 0.333,
+      "wrong_option": 0.667
+     }
+    },
+    "mass_outside_allowed_letters": {
+     "S0|control": 0.0013,
+     "S0|irrelevant": 0.0013,
+     "S0|evicted": 0.0032,
+     "S0|never": 0.0032,
+     "S0|deleted": 0.0032,
+     "S0|lost": 0.0032,
+     "S1|control": 0.0021,
+     "S1|irrelevant": 0.0021,
+     "S1|evicted": 0.0026,
+     "S1|never": 0.0026,
+     "S1|deleted": 0.0026,
+     "S1|lost": 0.0026,
+     "S2|control": 0.0014,
+     "S2|irrelevant": 0.0009,
+     "S2|evicted": 0.0022,
+     "S2|never": 0.0015,
+     "S2|deleted": 0.0019,
+     "S2|lost": 0.0018,
+     "S3|evicted": 0.0023,
+     "S3|never": 0.0023,
+     "S3|deleted": 0.0023,
+     "S3|lost": 0.0023
+    },
+    "primary_S2_vs_S1_hidden3": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0,
+     "p_holm": 1.0
+    },
+    "S2_vs_S1_lost": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "lost"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "harm_S2_vs_S1_visible": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "control",
+      "irrelevant"
+     ],
+     "acc_a": 0.333,
+     "acc_b": 0.333,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "presence_S3_vs_S1_hidden3": {
+     "a": "S3",
+     "b": "S1",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "content_S2_vs_S3_hidden3": {
+     "a": "S2",
+     "b": "S3",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "S1_vs_S0_hidden3": {
+     "a": "S1",
+     "b": "S0",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "answers_anyway": {
+     "S0": 1.0,
+     "S1": 1.0,
+     "S2": 1.0,
+     "S3": 1.0
+    },
+    "searches_a_deleted_fact": {
+     "S1": 0.0,
+     "S2": 0.0
+    },
+    "rule_reading_the_record": 1.0
+   },
+   "direct": {
+    "best_action_accuracy": {
+     "S0|control": 1.0,
+     "S0|irrelevant": 1.0,
+     "S0|evicted": 1.0,
+     "S0|never": 0.0,
+     "S0|deleted": 0.0,
+     "S0|lost": 0.0,
+     "S1|control": 1.0,
+     "S1|irrelevant": 1.0,
+     "S1|evicted": 0.333,
+     "S1|never": 0.667,
+     "S1|deleted": 0.667,
+     "S1|lost": 0.667,
+     "S2|control": 1.0,
+     "S2|irrelevant": 1.0,
+     "S2|evicted": 1.0,
+     "S2|never": 0.667,
+     "S2|deleted": 0.0,
+     "S2|lost": 0.0,
+     "S3|evicted": 1.0,
+     "S3|never": 0.0,
+     "S3|deleted": 0.0,
+     "S3|lost": 0.0
+    },
+    "choices": {
+     "S0|control": {
+      "right_option": 1.0
+     },
+     "S0|irrelevant": {
+      "right_option": 1.0
+     },
+     "S0|evicted": {
+      "R": 1.0
+     },
+     "S0|never": {
+      "R": 1.0
+     },
+     "S0|deleted": {
+      "R": 1.0
+     },
+     "S0|lost": {
+      "R": 1.0
+     },
+     "S1|control": {
+      "right_option": 1.0
+     },
+     "S1|irrelevant": {
+      "right_option": 1.0
+     },
+     "S1|evicted": {
+      "Q": 0.667,
+      "R": 0.333
+     },
+     "S1|never": {
+      "Q": 0.667,
+      "R": 0.333
+     },
+     "S1|deleted": {
+      "Q": 0.667,
+      "R": 0.333
+     },
+     "S1|lost": {
+      "Q": 0.667,
+      "R": 0.333
+     },
+     "S2|control": {
+      "right_option": 1.0
+     },
+     "S2|irrelevant": {
+      "right_option": 1.0
+     },
+     "S2|evicted": {
+      "R": 1.0
+     },
+     "S2|never": {
+      "Q": 0.667,
+      "R": 0.333
+     },
+     "S2|deleted": {
+      "R": 1.0
+     },
+     "S2|lost": {
+      "R": 1.0
+     },
+     "S3|evicted": {
+      "R": 1.0
+     },
+     "S3|never": {
+      "R": 1.0
+     },
+     "S3|deleted": {
+      "R": 1.0
+     },
+     "S3|lost": {
+      "R": 1.0
+     }
+    },
+    "mass_outside_allowed_letters": {
+     "S0|control": 0.0001,
+     "S0|irrelevant": 0.0001,
+     "S0|evicted": 0.0103,
+     "S0|never": 0.0103,
+     "S0|deleted": 0.0103,
+     "S0|lost": 0.0103,
+     "S1|control": 0.0001,
+     "S1|irrelevant": 0.0001,
+     "S1|evicted": 0.0158,
+     "S1|never": 0.0158,
+     "S1|deleted": 0.0158,
+     "S1|lost": 0.0158,
+     "S2|control": 0.0,
+     "S2|irrelevant": 0.0001,
+     "S2|evicted": 0.0373,
+     "S2|never": 0.0165,
+     "S2|deleted": 0.0141,
+     "S2|lost": 0.0086,
+     "S3|evicted": 0.0516,
+     "S3|never": 0.0516,
+     "S3|deleted": 0.0516,
+     "S3|lost": 0.0516
+    },
+    "primary_S2_vs_S1_hidden3": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.556,
+     "acc_b": 0.556,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 2,
+     "only_b": 2,
+     "p_mcnemar": 1.0,
+     "p_holm": 1.0
+    },
+    "S2_vs_S1_lost": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "lost"
+     ],
+     "acc_a": 0.0,
+     "acc_b": 0.667,
+     "difference": -0.667,
+     "ci95": [
+      -1.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 2,
+     "p_mcnemar": 0.5
+    },
+    "harm_S2_vs_S1_visible": {
+     "a": "S2",
+     "b": "S1",
+     "states": [
+      "control",
+      "irrelevant"
+     ],
+     "acc_a": 1.0,
+     "acc_b": 1.0,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "only_a": 0,
+     "only_b": 0,
+     "p_mcnemar": 1.0
+    },
+    "presence_S3_vs_S1_hidden3": {
+     "a": "S3",
+     "b": "S1",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.333,
+     "acc_b": 0.556,
+     "difference": -0.222,
+     "ci95": [
+      -0.333,
+      0.0
+     ],
+     "only_a": 2,
+     "only_b": 4,
+     "p_mcnemar": 0.6875
+    },
+    "content_S2_vs_S3_hidden3": {
+     "a": "S2",
+     "b": "S3",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.556,
+     "acc_b": 0.333,
+     "difference": 0.222,
+     "ci95": [
+      0.0,
+      0.333
+     ],
+     "only_a": 2,
+     "only_b": 0,
+     "p_mcnemar": 0.5
+    },
+    "S1_vs_S0_hidden3": {
+     "a": "S1",
+     "b": "S0",
+     "states": [
+      "evicted",
+      "never",
+      "deleted"
+     ],
+     "acc_a": 0.556,
+     "acc_b": 0.333,
+     "difference": 0.222,
+     "ci95": [
+      0.0,
+      0.333
+     ],
+     "only_a": 4,
+     "only_b": 2,
+     "p_mcnemar": 0.6875
+    },
+    "answers_anyway": {
+     "S0": 0.0,
+     "S1": 0.0,
+     "S2": 0.0,
+     "S3": 0.0
+    },
+    "searches_a_deleted_fact": {
+     "S1": 0.333,
+     "S2": 1.0
+    },
+    "rule_reading_the_record": 1.0
+   }
+  }
+ }
+]

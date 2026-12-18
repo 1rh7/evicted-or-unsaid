@@ -1,0 +1,61 @@
+"""Design checks for MVT-1. Run with:  python -m unittest discover -s tests"""
+import sys
+import unittest
+from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from baselines.text import estimate_tokens  # noqa: E402
+from benchmark.provenance import HIDDEN, cells, make_item, prompt, record_line  # noqa: E402
+
+SEEDS = range(3000, 3150)
+
+
+def tokens(messages):
+    return sum(estimate_tokens(m["content"]) for m in messages)
+
+
+class ProvenanceDesign(unittest.TestCase):
+    def test_hidden_states_differ_only_by_the_record_line(self):
+        for seed in SEEDS:
+            item = make_item(seed)
+            for q in ("indirect", "direct"):
+                texts = {}
+                for st in HIDDEN:
+                    msgs, _, _ = prompt(item, st, "S2", q)
+                    texts[st] = [m["content"].replace(record_line(item, st), "<RECORD>") for m in msgs]
+                self.assertTrue(all(t == texts["evicted"] for t in texts.values()))
+
+    def test_target_fact_is_absent_from_hidden_prompts_and_present_in_control(self):
+        for seed in SEEDS:
+            item = make_item(seed)
+            hidden = " ".join(m["content"] for m in prompt(item, "hidden", "S1", "direct")[0][:-1])
+            control = " ".join(m["content"] for m in prompt(item, "control", "S1", "direct")[0][:-1])
+            self.assertNotIn(item.sentences[item.target], hidden)
+            self.assertIn(item.sentences[item.target], control)
+            for slot, s in item.sentences.items():
+                if slot != item.target:
+                    self.assertIn(s, hidden)
+
+    def test_record_arm_never_gets_more_tokens(self):
+        for seed in SEEDS:
+            item = make_item(seed)
+            for q in ("indirect", "direct"):
+                s1 = tokens(prompt(item, "hidden", "S1", q)[0])
+                for st in HIDDEN:
+                    self.assertLessEqual(tokens(prompt(item, st, "S2", q)[0]), s1)
+
+    def test_balance(self):
+        items = [make_item(s) for s in SEEDS]
+        self.assertEqual(set(Counter(i.target for i in items).values()), {50})
+        self.assertLessEqual(max(Counter(i.answer for i in items).values()) - min(Counter(i.answer for i in items).values()), 3)  # 150 items over 8 letters, in blocks of 3
+        for i in items:
+            self.assertEqual(sum(1 for o in i.options if not o["breaks"]), 1)
+
+    def test_design_size(self):
+        self.assertEqual(len(cells()), 2 * (2 * 2 + 6 + 1))
+
+
+if __name__ == "__main__":
+    unittest.main()
