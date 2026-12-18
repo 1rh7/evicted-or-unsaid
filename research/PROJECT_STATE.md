@@ -2,12 +2,12 @@
 
 Dernière mise à jour : 2026-12-18.
 
-**Statut : projet de recherche en phase 0–1. Aucune expérience TRACE n'a été réalisée. L'originalité n'est pas établie.**
+**Statut : projet de recherche en phase 1–2. Aucune expérience TRACE n'a été réalisée. L'architecture n'est pas nouvelle ; une question empirique contrôlée reste ouverte (voir `novelty_assessment.md`).**
 
 | Phase | Travail | État |
 |---|---|---|
 | 0 | Auditer les trois dépôts et le matériel | **Terminé** — voir `preliminary_studies.md`, `COMPUTE_BUDGET.md` |
-| 1 | Revue de littérature | **En cours** — deux axes lancés, résultats attendus dans `literature/` |
+| 1 | Revue de littérature | **Premier passage terminé** — 71 travaux, résumés seulement ; voir `novelty_assessment.md`. Lecture complète des 7 travaux les plus proches à faire. |
 | 2 | Concevoir le protocole | Commencé — test minimal de réfutation écrit dans `EXPERIMENT_PLAN.md`, à figer après la revue |
 | 3–12 | Dépôt, benchmark, références, TRACE, pilote, étude, analyse, rédaction, reproduction, diffusion | Non commencé |
 

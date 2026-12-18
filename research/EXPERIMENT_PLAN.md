@@ -51,3 +51,14 @@ Si aucune de ces trois situations ne se produit assez souvent, ou si B10 les gè
 - Équilibrer la lettre de la bonne réponse et la position de l'option d'abstention.
 - Toujours enregistrer la masse de probabilité hors des lettres, sans normaliser en silence.
 - Ne pas retirer l'accusé de réception de l'assistant en même temps que le fait, ou le faire varier séparément.
+
+## Révision après la revue de littérature (2026-12-18)
+
+La revue montre que les pointeurs vers le contenu évincé existent déjà (Context Bookmarking, ARC, Pichay). Le plan change sur quatre points :
+
+1. **Ajouter une référence « pointeur seul »**, à la manière de Context Bookmarking : le contexte contient un pointeur vers l'élément évincé, sans politique de décision. Les relecteurs la demanderont.
+2. **Rendre au système sans registre les tokens économisés.** Le registre occupe de la place : le système de comparaison reçoit le même nombre de tokens, remplis par plus d'historique.
+3. **Le registre est rempli par du code, jamais par le modèle.** Un banc d'essai récent (arXiv:2612.22551, à lire) rapporterait que la perte déclarée par un compresseur ne correspond à la perte mesurée que dans 35 cas sur 85.
+4. **Ajouter LongMemEval comme validation externe** (licence MIT, 30 questions d'abstention), en plus des conversations générées.
+
+La contribution visée devient une **étude contrôlée**, pas une architecture : voir `novelty_assessment.md`.

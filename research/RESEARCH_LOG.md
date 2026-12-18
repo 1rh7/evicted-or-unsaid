@@ -18,3 +18,15 @@
 **Reste hypothétique.** Tout ce qui concerne l'utilité d'un registre des pertes.
 
 **État de vérification.** Audit reproductible par les commandes de `preliminary_studies.md`, §2.
+
+## 2026-12-18 — Phase 1 : premier passage de la revue de littérature
+
+**Fait.** Deux axes de recherche, 76 entrées, 71 après dédoublonnage (`related_work_matrix.csv`). Existence de quatre travaux vérifiée directement sur arXiv : Context Bookmarking, ARC, « Will My Assistant Remember My Allergy? », TRACE-Memory.
+
+**Observé.** Des systèmes qui laissent un pointeur vers le contenu évincé sont déjà publiés (2026). La perte silencieuse de faits par compression est déjà mesurée. Le nom « TRACE » est porté par au moins six projets, dont TRACE-Memory.
+
+**Déduit.** L'architecture n'est pas une contribution. Reste une étude contrôlée de l'effet du registre sur la décision et la calibration, à stockage et budget égaux, sur de petits modèles.
+
+**Reste hypothétique.** Que cette question soit réellement ouverte : seuls les résumés ont été lus.
+
+**État de vérification.** Références non vérifiées dans le texte complet. `references.bib` à contrôler entrée par entrée.
