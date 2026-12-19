@@ -13,7 +13,7 @@
       <p class="kicker">A measured study · small language models · <b>work in progress</b></p>
       <h1>Evicted or unsaid?</h1>
       <p class="lead">An assistant built on a small model loses parts of a long conversation. From what it still sees, a fact that was pushed out of the context and a fact that was never said look exactly the same. A record of what left the context could tell them apart. This page reports four small experiments on whether such a record changes what a small model does, and on who should take the decision.</p>
-      <p class="status"><b>Status.</b> Pilot experiments on one synthetic task and three small local models. The next step is an external benchmark (LongMemEval). Nothing here should be read as a general result yet.</p>
+      <p class="status"><b>Status.</b> Four pilot experiments on one synthetic task, then a first external check on LongMemEval (19 December 2026), on three small local models. Only decisions are scored, not answers. Nothing here should be read as a general result yet.</p>
     </header>
 
     <section>
@@ -68,8 +68,20 @@
         <li><b>Thresholds tuned per model</b> on 40 development conversations from the same generator.</li>
         <li><b>Not a new architecture.</b> Leaving a pointer behind evicted context is already published (Context Bookmarking, Addressable Recall Compaction, MemGPT). What is measured here is narrower: the effect of a record on the decision, with memory, retrieval and budget held fixed.</li>
       </ul>
-      <h2>6. Next</h2>
-      <p>Run the same comparison on <b>LongMemEval</b>, a public benchmark of long conversational memory that includes abstention questions, so that the conversations and the questions are no longer mine. Then let the system discover the categories, and simulate what happens after the decision. Protocols, raw data, working notes and every script are in the <a href="https://github.com/1rh7/evicted-or-unsaid#readme">repository</a>.</p>
+      <h2>6. Checked on LongMemEval</h2>
+      <p>The same comparison was run on 398 test questions of <b>LongMemEval</b>, a public benchmark of long conversational memory (MIT licence), so that the conversations and the questions are not mine. The protocol and the thresholds were committed before the test run.</p>
+      <table class="design">
+        <thead><tr><th>Model</th><th>Model alone</th><th>Model + record</th><th>Rule, no model</th><th>Hybrid</th></tr></thead>
+        <tbody>
+          <tr><td>gemma4:e2b</td><td>48%</td><td>52%</td><td>77%</td><td><b>81%</b></td></tr>
+          <tr><td>gemma4:e4b</td><td>43%</td><td>46%</td><td>77%</td><td><b>85%</b></td></tr>
+          <tr><td>qwen3:1.7b</td><td>36%</td><td>34%</td><td><b>77%</b></td><td>57%</td></tr>
+        </tbody>
+      </table>
+      <p>Deciding in code again beats the model deciding with the record in front of it (+29, +39 and +23 points). But a word-overlap rule with no model reaches 77%, so most of the gain does not come from the model: the hybrid adds 4 and 8 points for the two gemma models and loses 20 for the smallest one, whose yes/no answers could not be measured properly here. On the benchmark's own 27 abstention questions the hybrid is not better. Details in the <a href="https://github.com/1rh7/evicted-or-unsaid#4-on-longmemeval-the-comparison-holds-and-most-of-the-gain-does-not-come-from-the-model">README</a>.</p>
+
+      <h2>7. Next</h2>
+      <p>Score the answers and not only the decisions, fix the measurement for the smallest model, and compare with a system that always searches first. Protocols, raw data, working notes and every script are in the <a href="https://github.com/1rh7/evicted-or-unsaid#readme">repository</a>.</p>
     </section>
   </main>
   <script src="results/results.js"></script>

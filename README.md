@@ -4,7 +4,7 @@ Does a record of what left the context change what a small language model does? 
 
 **[Live page](https://1rh7.github.io/evicted-or-unsaid/)** · runs locally with [Ollama](https://ollama.com)
 
-> **Work in progress.** These are pilot experiments on one synthetic task and three small local models. The next step is an external benchmark (LongMemEval, see [What comes next](#what-comes-next)). Nothing here should be read as a general result yet.
+> **Work in progress.** Four pilot experiments on one synthetic task, then a first external check on LongMemEval (2026-12-19), all on three small local models. The external check confirms the main comparison and shows that most of the gain does not come from the model (see [experiment 4](#4-on-longmemeval-the-comparison-holds-and-most-of-the-gain-does-not-come-from-the-model)). Only decisions are scored, not answers. Nothing here should be read as a general result yet.
 
 ![The four provenance states: what the model sees is identical](docs/design.png)
 
@@ -126,9 +126,40 @@ By situation, for the two gemma models (model + record / hybrid):
 - **It is only as good as what the model can perceive.** Balanced accuracy of the two yes/no questions on the test seeds: 0.89 and 0.77 (gemma4:e2b), 0.95 and 0.94 (gemma4:e4b), 0.59 and 0.51 (qwen3:1.7b). For qwen3:1.7b, close to chance, the hybrid system is 21 points worse than the keyword rule.
 - **The margin shrinks as the model grows:** +35 points at 2B parameters, +18 at 4B. The 4B model itself gains 12 points from the record; the 2B model, 1.
 
-## What the four experiments say together
+### 4. On LongMemEval, the comparison holds, and most of the gain does not come from the model
+
+Added on 2026-12-19. Protocol committed before any model saw a test question: [research/protocol_lme1.md](research/protocol_lme1.md). Thresholds were set on 99 development questions and committed before the test run. Full note (in French): [research/results_lme1.md](research/results_lme1.md).
+
+**Data.** [LongMemEval](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned) (Wu et al., ICLR 2025; MIT licence): 500 questions, each with a chat history of about 48 sessions in which the benchmark marks the messages that hold the answer. The conversations, the questions and the evidence marks are not mine. 398 test questions: 371 with an answer, 27 of the benchmark's abstention questions.
+
+**What I built on top.** The model sees a window of the most recent messages. For each question, three states: the evidence is **visible** (best action: answer), **evicted** but still in the archive (search), or **never said** because its sessions are removed from the history (say so). Evicted and never-said show exactly the same messages. The record lists every session that is not shown, with twelve keywords each, computed without a model and without the question.
+
+Best-action accuracy, the three states weighted equally:
+
+| Model | Model alone | Model + record | Rule, no model | Hybrid | Hybrid, threshold 0.5 |
+|---|---:|---:|---:|---:|---:|
+| gemma4:e2b | 48% | 52% | 77% | **81%** | 48% |
+| gemma4:e4b | 43% | 46% | 77% | **85%** | 68% |
+| qwen3:1.7b | 36% | 34% | **77%** | 57% | 59% |
+
+Hybrid minus model + record: **+29 [26, 32]**, **+39 [37, 42]** and **+23 [21, 25]** points (Holm-adjusted p = 0.003 for each). The rule uses word overlap between the question, the window and the record; the hybrid system asks the model two yes/no questions and applies the same policy.
+
+1. **The main result of experiment 3 carries over** to conversations I did not write: deciding in code beats letting the model decide with the record in front of it, for all three models.
+2. **Most of the gain does not come from the model.** A rule with no model at all reaches 77%. The hybrid adds 4 [1, 6] and 8 [5, 10] points for the two gemma models and is 20 points *below* the rule for qwen3:1.7b.
+3. **Showing the record to the model still barely helps** (+3, +2 and −2 points). With the record in front of it, gemma4:e4b stops answering from evidence that is on screen: it chooses to search 80% of the time.
+4. **A cheap record does carry the information.** Evicted and never-said cannot be told apart from the window. With the record, the rule separates them with a balanced accuracy of 0.73 and the hybrid with 0.75 and 0.79; the model reading the record itself reaches 0.55 and 0.66. One evicted answer in three is still not found by the rule.
+5. **For gemma4:e2b the hybrid depends entirely on tuned thresholds.** At a plain 0.5 threshold it is no better than the model with the record (48% against 52%). This model says "No" almost every time while giving a higher probability of "Yes" when the evidence is there. The development thresholds carried over to the test questions for both gemma models.
+6. **On the benchmark's own 27 abstention questions the hybrid is not better** than the model with the record for the gemma models (15 and 10 correct against 22 and 16): it searches more often, because a nearby session exists in the archive. With 27 questions these gaps are not established.
+
+**Two measurement problems.** qwen3:1.7b does not answer the question about the record with yes or no: its first token is `</think>` in 1,530 of 1,538 calls, and "Yes" and "No" together get 3% of the probability on average. Its hybrid score therefore rests on a residue and does not measure what the model would say if it were allowed to write. I saw this only when analysing the test run and changed nothing afterwards. One test question fails on every attempt for this model (370 questions instead of 371).
+
+**What was not tested.** Only the decision is scored. Choosing to answer when the evidence is visible counts as right even if the answer written next would be wrong: scoring free text needs a judge model, and the benchmark's judge is a paid API. "Never said" is built by removing sessions; the window places the evidence before the recent messages; a system could also simply always search first, which is not evaluated.
+
+## What the experiments say together
 
 For models of this size, on this task: a record of what left the context does not help when it is shown to the model, and can make it search for something the user deleted. Separating "understand" (the model) from "decide" (code) helps when a needed fact is missing and makes errors less harmful, at the price of needless questions and extra calls. The advantage depends on how well the model answers narrow questions, and it gets smaller as the model gets larger.
+
+The check on LongMemEval keeps the first two statements and corrects the third. On real conversations the decision is again far better taken outside the model, but a word-overlap rule with no model gets most of the way there, and the larger of the three models gained the most, not the least.
 
 ## Limits
 
@@ -145,10 +176,12 @@ For models of this size, on this task: a record of what left the context does no
 
 This study is not finished. In order:
 
-1. **LongMemEval.** Run the same comparison on a public benchmark of long conversational memory (MIT licence, 500 questions, 30 of them abstention questions), so that neither the conversations nor the questions are mine. This is the test that decides whether anything above holds outside the task I built.
-2. **Let the system discover the categories** instead of being given their names.
-3. **Simulate what follows the decision:** does the search succeed, does the user answer, how many extra turns does it cost?
-4. **Other model families and larger sizes,** to see whether the margin keeps shrinking.
+1. **Score the answers, not only the decisions,** on LongMemEval, with a judge that can be run locally and checked against a hand-labelled sample.
+1. **Fix the measurement for qwen3:1.7b** (let it write a few tokens instead of forcing one) and rerun it.
+1. **Compare with a system that always searches first,** which is the obvious alternative to deciding.
+1. **Try a record written by a model** instead of keywords.
+1. **Simulate what follows the decision:** does the search succeed, does the user answer, how many extra turns does it cost?
+1. **Other model families and larger sizes.**
 
 ## Reproduce
 
@@ -156,7 +189,7 @@ Requires [uv](https://docs.astral.sh/uv/) and, for the experiments with models, 
 
 ```bash
 uv sync
-uv run python -m unittest discover -s tests            # 18 offline tests of the designs
+uv run python -m unittest discover -s tests            # offline tests of the designs
 
 uv run python experiments/mvt0_headroom.py --n 300 --dense          # experiment 0 (needs embeddinggemma for --dense)
 uv run python experiments/mvt1_run.py gemma4:e2b --n 150            # experiment 1, one model
@@ -167,14 +200,20 @@ uv run python experiments/mvt3_thresholds.py                        # thresholds
 uv run python experiments/mvt3_run.py gemma4:e2b --n 150            # experiment 3
 uv run python experiments/mvt3_analyse.py
 uv run python experiments/build_page_data.py                        # numbers for index.html
+
+uv run python experiments/lme_fetch.py                              # experiment 4: downloads LongMemEval (MIT), 290 MB
+uv run python experiments/lme_run.py gemma4:e2b --split dev         # development questions
+uv run python experiments/lme_thresholds.py
+uv run python experiments/lme_run.py gemma4:e2b --split test        # test questions, about 30 to 70 minutes per model
+uv run python experiments/lme_analyse.py
 ```
 
-Every measurement is in `results/raw/*.jsonl` (60,300 test measurements, plus the development runs). The analyses can be rerun from those files without any model.
+Every measurement is in `results/raw/*.jsonl` (60,300 test measurements on the generated task and 16,074 on LongMemEval, plus the development runs). LongMemEval itself is not copied here. The analyses can be rerun from those files without any model.
 
 ## Files
 
 ```
-benchmark/     conversation generators: generator.py (exp. 0), provenance{,2,3}.py (exp. 1-3)
+benchmark/     conversation generators: generator.py (exp. 0), provenance{,2,3}.py (exp. 1-3); longmemeval.py (exp. 4)
 baselines/     BM25, embedding search, rule-based extraction, token estimate
 experiments/   one runner and one analysis script per experiment
 results/       summaries (JSON), raw measurements (results/raw/), thresholds
@@ -184,7 +223,7 @@ tests/         offline tests of the experimental designs
 index.html     the page; every figure is drawn from results/results.js
 ```
 
-Most of `research/` and `learning/` is in French: they are my working notes, kept as they were written. The protocols (`research/protocol_mvt*.md`), the audit (`research/preliminary_studies.md`) and the literature notes (`research/literature/`, `research/novelty_assessment.md`) are in English.
+Most of `research/` and `learning/` is in French: they are my working notes, kept as they were written. The protocols (`research/protocol_mvt*.md`, `research/protocol_lme1.md`), the audit (`research/preliminary_studies.md`) and the literature notes (`research/literature/`, `research/novelty_assessment.md`) are in English.
 
 ## Citing
 

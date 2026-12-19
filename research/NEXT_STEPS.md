@@ -1,8 +1,8 @@
 # Prochaines étapes
 
-L'étude est publiée comme travail en cours (dépôt `evicted-or-unsaid`). Elle n'est pas terminée.
+L'étude est publiée comme travail en cours (dépôt `evicted-or-unsaid`). Elle n'est pas terminée. La première vérification externe (LongMemEval) est faite.
 
-1. **LongMemEval** (licence MIT, 500 questions dont 30 d'abstention) : refaire la comparaison sur des conversations et des questions qui ne sont pas les miennes. C'est le test qui dira si les résultats tiennent hors de la tâche construite. Écrire et commiter le protocole avant tout lancement.
+1. **LongMemEval, première passe : faite** (`results_lme1.md`). Reste : noter les réponses et pas seulement les décisions (juge local, vérifié sur un échantillon étiqueté à la main) ; corriger la mesure de qwen3:1.7b (laisser écrire quelques jetons) ; comparer à un système qui cherche toujours d'abord ; essayer un registre écrit par un modèle.
 2. **Catégories non fournies** : laisser le système découvrir quels faits existent.
 3. **Simuler la suite de la décision** : recherche réussie ou non, réponse de l'utilisateur, nombre d'échanges.
 4. **Autres familles et tailles de modèles**, si du matériel est disponible.
@@ -11,3 +11,4 @@ L'étude est publiée comme travail en cours (dépôt `evicted-or-unsaid`). Elle
 Commandes utiles :
 - `uv run python -m unittest discover -s tests`
 - `uv run python experiments/mvt3_analyse.py`
+- `uv run python experiments/lme_analyse.py`

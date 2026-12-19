@@ -17,3 +17,4 @@
 | 2026-12-18 | Corrections publiées sur knows-it-forgot, context-budget et le profil GitHub. | Accord de l'auteur. knows-it-forgot : confiance non renormalisée (18 % et non 56 % pour gemma4:e4b sans fait), deux limites ajoutées, trois travaux proches cités, note de correction datée. context-budget : indice du prix chiffré (22 %). | Appliqué |
 | 2026-12-18 | Suite retenue : option B (qui doit décider, le modèle ou une règle hors modèle ?), avec les corrections de l'option C. | Recommandation acceptée par l'auteur. | En cours |
 | 2026-12-18 | Publication du dépôt comme travail en cours, avec LongMemEval annoncé comme prochaine étape. | Accord explicite de l'auteur. | Appliqué |
+| 2026-12-19 | LME-1 : registre à mots-clés choisi comme principal sur les questions de développement, avant tout modèle ; seuils gelés avant le test ; rien changé après avoir vu le défaut de mesure de qwen3:1.7b. | Protocole `protocol_lme1.md`. | Appliqué |
