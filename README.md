@@ -264,3 +264,5 @@ See `CITATION.cff`.
 ## Licence
 
 MIT.
+
+Two files reuse material from [LongMemEval](https://github.com/xiaowu0162/LongMemEval) (MIT licence, copyright (c) 2024 Di Wu): `benchmark/lme_judge_prompts.py` copies its answer-checking prompts, and `research/judge_sample_to_label.csv` quotes 60 of its questions and gold answers. The benchmark's conversations are not copied here.
