@@ -1,0 +1,97 @@
+{
+ "n_dev_questions": 99,
+ "rule": {
+  "visible": {
+   "threshold": 0.3482,
+   "balanced_accuracy_dev": 0.919,
+   "balanced_accuracy_dev_at_0.5": 0.879,
+   "n_yes": 99,
+   "n_no": 99
+  },
+  "record_first": {
+   "threshold": 0.3162,
+   "balanced_accuracy_dev": 0.636,
+   "balanced_accuracy_dev_at_0.5": 0.576,
+   "n_yes": 99,
+   "n_no": 99
+  },
+  "record_keywords": {
+   "threshold": 0.2928,
+   "balanced_accuracy_dev": 0.727,
+   "balanced_accuracy_dev_at_0.5": 0.611,
+   "n_yes": 99,
+   "n_no": 99
+  }
+ },
+ "models": {
+  "gemma4-e2b": {
+   "visible": {
+    "threshold": 3.349e-08,
+    "balanced_accuracy_dev": 0.949,
+    "balanced_accuracy_dev_at_0.5": 0.626,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_first": {
+    "threshold": 4.034e-05,
+    "balanced_accuracy_dev": 0.717,
+    "balanced_accuracy_dev_at_0.5": 0.571,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_keywords": {
+    "threshold": 7.541e-05,
+    "balanced_accuracy_dev": 0.788,
+    "balanced_accuracy_dev_at_0.5": 0.631,
+    "n_yes": 99,
+    "n_no": 99
+   }
+  },
+  "gemma4-e4b": {
+   "visible": {
+    "threshold": 1.767e-05,
+    "balanced_accuracy_dev": 0.98,
+    "balanced_accuracy_dev_at_0.5": 0.869,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_first": {
+    "threshold": 2.18e-05,
+    "balanced_accuracy_dev": 0.707,
+    "balanced_accuracy_dev_at_0.5": 0.561,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_keywords": {
+    "threshold": 0.0004926,
+    "balanced_accuracy_dev": 0.808,
+    "balanced_accuracy_dev_at_0.5": 0.677,
+    "n_yes": 99,
+    "n_no": 99
+   }
+  },
+  "qwen3-1.7b": {
+   "visible": {
+    "threshold": 0.8808,
+    "balanced_accuracy_dev": 0.788,
+    "balanced_accuracy_dev_at_0.5": 0.732,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_first": {
+    "threshold": 0.5429,
+    "balanced_accuracy_dev": 0.556,
+    "balanced_accuracy_dev_at_0.5": 0.551,
+    "n_yes": 99,
+    "n_no": 99
+   },
+   "record_keywords": {
+    "threshold": 0.9618,
+    "balanced_accuracy_dev": 0.662,
+    "balanced_accuracy_dev_at_0.5": 0.626,
+    "n_yes": 99,
+    "n_no": 99
+   }
+  }
+ }
+}
