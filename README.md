@@ -4,7 +4,7 @@ Does a record of what left the context change what a small language model does? 
 
 **[Live page](https://1rh7.github.io/evicted-or-unsaid/)** · runs locally with [Ollama](https://ollama.com)
 
-> **Work in progress.** Four pilot experiments on one synthetic task, then a first external check on LongMemEval (2026-12-19), all on three small local models. The external check confirms the main comparison and shows that most of the gain does not come from the model (see [experiment 4](#4-on-longmemeval-the-comparison-holds-and-most-of-the-gain-does-not-come-from-the-model)). Only decisions are scored, not answers. Nothing here should be read as a general result yet.
+> **Work in progress.** Four pilot experiments on one synthetic task, then two external checks on LongMemEval (2026-12-19), all on three small local models. On LongMemEval, deciding in code takes better decisions than the model does ([experiment 4](#4-on-longmemeval-the-comparison-holds-and-most-of-the-gain-does-not-come-from-the-model)), but once answers are scored a system that simply searches every time is more accurate ([experiment 5](#5-once-answers-are-scored-always-searching-beats-deciding)). The answers are marked by a local judge model that has not been checked against a human. Nothing here should be read as a general result yet.
 
 ![The four provenance states: what the model sees is identical](docs/design.png)
 
@@ -155,11 +155,38 @@ Hybrid minus model + record: **+29 [26, 32]**, **+39 [37, 42]** and **+23 [21, 2
 
 **What was not tested.** Only the decision is scored. Choosing to answer when the evidence is visible counts as right even if the answer written next would be wrong: scoring free text needs a judge model, and the benchmark's judge is a paid API. "Never said" is built by removing sessions; the window places the evidence before the recent messages; a system could also simply always search first, which is not evaluated.
 
+### 5. Once answers are scored, always searching beats deciding
+
+Added on 2026-12-19. Protocol committed before any test answer was generated: [research/protocol_lme2.md](research/protocol_lme2.md). Full note (in French): [research/results_lme2.md](research/results_lme2.md). This experiment fills three gaps of experiment 4: the answers were not scored, the obvious alternative (search on every question) was not evaluated, and one measurement was empty.
+
+**Setting.** The 398 LongMemEval test questions with the history unchanged: nothing is removed, and the evidence is in the archive, never on screen. Each of the three models writes an answer from the recent messages alone, from the recent messages plus the five exchanges that a BM25 search returns, or from the recent messages plus the exchanges that hold the evidence (a perfect search, as a reference). Each system is a decision followed by what it implies: answer from the window, answer after a search, or the fixed reply "You have not told me this." The decisions are those recorded in experiment 4.
+
+**Scoring.** Each answer is marked by `gemma4:12b`, run locally, with the benchmark's own answer-checking prompts copied word for word. **This judge has not been checked against a human**, and published LongMemEval results use GPT-4o as judge, so these accuracies are not comparable with them.
+
+Share of answers marked correct:
+
+| Reader | No memory | **Always search** | Model + record | Rule, no model | **Hybrid** | Evidence given (reference) |
+|---|---:|---:|---:|---:|---:|---:|
+| gemma4:e2b | 8% | **41%** | 21% | 31% | 29% | 53% |
+| gemma4:e4b | 7% | **49%** | 30% | 36% | 44% | 61% |
+| qwen3:1.7b | 9% | **33%** | 32% | 26% | 15% (21% with the corrected reading) | 40% |
+
+Hybrid minus always-search: **−12 [−16, −9]**, **−6 [−8, −3]** and **−18 [−22, −13]** points (Holm-adjusted p = 0.003 for each).
+
+1. **Searching on every question beats the hybrid system for all three readers.** I wrote in the protocol that I expected this: when the evidence is never on screen, searching is always the right action for a question that has an answer, so a decision can only lose.
+2. **What the decision buys is cost, and a little on unanswerable questions.** The hybrid launches a search on 61% and 85% of questions for the two gemma models, at a price of 12 and 6 points. On the 27 abstention questions it is right 26 times against 23 and 25 for always-search; the gap is clear only for qwen3:1.7b (26 or 22 against 13), which makes up an answer about half the time when shown nearby search results.
+3. **The limit is not the decision.** The search returns at least one evidence exchange for 87% of questions and all of them for 62%. Even with the evidence handed over, the readers are marked correct 53%, 61% and 40% of the time.
+4. **The corrected reading for qwen3:1.7b changes nothing.** Reading its yes/no answer where it actually gives it (within eight tokens instead of the first) puts 98% of the probability on Yes or No instead of 3%. Its hybrid decision accuracy in experiment 4 moves from 57% to 60%, still 17 points below the rule with no model. This correction was made after seeing the test results of experiment 4; the original figures stay as they are.
+
+**Checks of the judge.** A second local judge (`qwen3:8b`) on 300 answers drawn at random agrees on 93%; in 20 of the 21 disagreements it is the second judge that says "correct", so the main judge is the stricter of the two. Of the 509 answers that contain the gold answer word for word, 87% are marked correct. A file of 60 answers for labelling by hand is in `research/judge_sample_to_label.csv`; it is not labelled yet.
+
 ## What the experiments say together
 
 For models of this size, on this task: a record of what left the context does not help when it is shown to the model, and can make it search for something the user deleted. Separating "understand" (the model) from "decide" (code) helps when a needed fact is missing and makes errors less harmful, at the price of needless questions and extra calls. The advantage depends on how well the model answers narrow questions, and it gets smaller as the model gets larger.
 
-The check on LongMemEval keeps the first two statements and corrects the third. On real conversations the decision is again far better taken outside the model, but a word-overlap rule with no model gets most of the way there, and the larger of the three models gained the most, not the least.
+The first check on LongMemEval keeps the first two statements and corrects the third: on real conversations the decision is again far better taken outside the model, but a word-overlap rule with no model gets most of the way there, and the larger of the three models gained the most, not the least.
+
+The second check puts all of this in its place. Taking a better decision is not the same as giving a better answer. On the benchmark as it is, the best decision is always the same one, and a system with no decision layer at all, which searches every time, is 6 to 18 points more accurate. A decision layer is then worth having only where searching is costly or where many questions have no answer, and what limits the final accuracy is the search and above all the reader.
 
 ## Limits
 
@@ -176,11 +203,10 @@ The check on LongMemEval keeps the first two statements and corrects the third. 
 
 This study is not finished. In order:
 
-1. **Score the answers, not only the decisions,** on LongMemEval, with a judge that can be run locally and checked against a hand-labelled sample.
-1. **Fix the measurement for qwen3:1.7b** (let it write a few tokens instead of forcing one) and rerun it.
-1. **Compare with a system that always searches first,** which is the obvious alternative to deciding.
+1. **Label the 60-answer file by hand** and measure how often the local judge is wrong.
+1. **Test a setting where deciding can win:** part of the evidence still on screen, a costly search, or many unanswerable questions. The benchmark as it is cannot show a benefit.
+1. **Improve the two things that actually limit accuracy:** the search (an embedding search, more results) and the reading of what is found.
 1. **Try a record written by a model** instead of keywords.
-1. **Simulate what follows the decision:** does the search succeed, does the user answer, how many extra turns does it cost?
 1. **Other model families and larger sizes.**
 
 ## Reproduce
@@ -206,9 +232,15 @@ uv run python experiments/lme_run.py gemma4:e2b --split dev         # developmen
 uv run python experiments/lme_thresholds.py
 uv run python experiments/lme_run.py gemma4:e2b --split test        # test questions, about 30 to 70 minutes per model
 uv run python experiments/lme_analyse.py
+
+uv run python experiments/lme1b_run.py qwen3:1.7b --split test      # experiment 5: corrected yes/no reading (also --split dev)
+uv run python experiments/lme1b_analyse.py
+uv run python experiments/lme2_generate.py gemma4:e2b --split test  # answers, one reader
+uv run python experiments/lme2_judge.py gemma4:12b --split test     # the local judge
+uv run python experiments/lme2_analyse.py
 ```
 
-Every measurement is in `results/raw/*.jsonl` (60,300 test measurements on the generated task and 16,074 on LongMemEval, plus the development runs). LongMemEval itself is not copied here. The analyses can be rerun from those files without any model.
+Every measurement is in `results/raw/*.jsonl` (60,300 test measurements on the generated task and 16,074 on LongMemEval, plus 3,501 written answers with their verdicts and the development runs). LongMemEval itself is not copied here. The analyses can be rerun from those files without any model.
 
 ## Files
 

@@ -1,0 +1,579 @@
+{
+ "split": "dev",
+ "judge": "gemma4-12b",
+ "search": {
+  "questions": 99,
+  "at_least_one_evidence_round_in_top5": 0.8283,
+  "all_evidence_rounds_in_top5": 0.5859
+ },
+ "readers": {
+  "gemma4-e2b": {
+   "n": 101,
+   "n_answerable": 98,
+   "n_abstention": 3,
+   "accuracy": {
+    "NO_MEMORY": {
+     "mean": 0.0297,
+     "ci": [
+      0.0,
+      0.0693
+     ]
+    },
+    "ALWAYS_SEARCH": {
+     "mean": 0.3861,
+     "ci": [
+      0.297,
+      0.4851
+     ]
+    },
+    "M": {
+     "mean": 0.2079,
+     "ci": [
+      0.1287,
+      0.2871
+     ]
+    },
+    "MR": {
+     "mean": 0.1683,
+     "ci": [
+      0.099,
+      0.2475
+     ]
+    },
+    "RULE": {
+     "mean": 0.3168,
+     "ci": [
+      0.2277,
+      0.4059
+     ]
+    },
+    "HYBRID": {
+     "mean": 0.2673,
+     "ci": [
+      0.1782,
+      0.3465
+     ]
+    },
+    "HYBRID_05": {
+     "mean": 0.1287,
+     "ci": [
+      0.0693,
+      0.198
+     ]
+    },
+    "EVIDENCE": {
+     "mean": 0.4653,
+     "ci": [
+      0.3663,
+      0.5644
+     ]
+    }
+   },
+   "accuracy_answerable": {
+    "NO_MEMORY": 0.0,
+    "ALWAYS_SEARCH": 0.3673,
+    "M": 0.1837,
+    "MR": 0.1429,
+    "RULE": 0.2959,
+    "HYBRID": 0.2449,
+    "HYBRID_05": 0.102,
+    "EVIDENCE": 0.449
+   },
+   "correct_on_abstention": {
+    "NO_MEMORY": 3,
+    "ALWAYS_SEARCH": 3,
+    "M": 3,
+    "MR": 3,
+    "RULE": 3,
+    "HYBRID": 3,
+    "HYBRID_05": 3,
+    "EVIDENCE": 3
+   },
+   "searches_launched": {
+    "NO_MEMORY": 0.0,
+    "ALWAYS_SEARCH": 1.0,
+    "M": 0.4752,
+    "MR": 0.2871,
+    "RULE": 0.6535,
+    "HYBRID": 0.6337,
+    "HYBRID_05": 0.297,
+    "EVIDENCE": 1.0
+   },
+   "HYBRID_vs_ALWAYS_SEARCH": {
+    "diff": -0.1188,
+    "ci": [
+     -0.1881,
+     -0.0594
+    ],
+    "p_boot": 0.001,
+    "p_holm": 0.003
+   },
+   "RULE_vs_ALWAYS_SEARCH": {
+    "diff": -0.0693,
+    "ci": [
+     -0.1188,
+     -0.0297
+    ],
+    "p_boot": 0.002
+   },
+   "MR_vs_ALWAYS_SEARCH": {
+    "diff": -0.2178,
+    "ci": [
+     -0.297,
+     -0.1386
+    ],
+    "p_boot": 0.001
+   },
+   "ALWAYS_SEARCH_vs_NO_MEMORY": {
+    "diff": 0.3564,
+    "ci": [
+     0.2673,
+     0.4455
+    ],
+    "p_boot": 0.001
+   },
+   "EVIDENCE_vs_ALWAYS_SEARCH": {
+    "diff": 0.0792,
+    "ci": [
+     -0.0099,
+     0.1683
+    ],
+    "p_boot": 0.074
+   },
+   "by_type": {
+    "knowledge-update": {
+     "n": 14,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.5714,
+     "HYBRID": 0.3571,
+     "EVIDENCE": 0.5
+    },
+    "multi-session": {
+     "n": 22,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.0909,
+     "HYBRID": 0.0455,
+     "EVIDENCE": 0.2273
+    },
+    "single-session-assistant": {
+     "n": 14,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.7143,
+     "HYBRID": 0.5714,
+     "EVIDENCE": 0.7143
+    },
+    "single-session-preference": {
+     "n": 5,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.0,
+     "HYBRID": 0.0,
+     "EVIDENCE": 0.0
+    },
+    "single-session-user": {
+     "n": 15,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.6,
+     "HYBRID": 0.3333,
+     "EVIDENCE": 0.7333
+    },
+    "temporal-reasoning": {
+     "n": 28,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.25,
+     "HYBRID": 0.1786,
+     "EVIDENCE": 0.3929
+    }
+   },
+   "search_answer_when_evidence_found": {
+    "n": 82,
+    "accuracy": 0.4146
+   },
+   "search_answer_when_evidence_missed": {
+    "n": 16,
+    "accuracy": 0.125
+   }
+  },
+  "gemma4-e4b": {
+   "n": 102,
+   "n_answerable": 99,
+   "n_abstention": 3,
+   "accuracy": {
+    "NO_MEMORY": {
+     "mean": 0.0294,
+     "ci": [
+      0.0,
+      0.0686
+     ]
+    },
+    "ALWAYS_SEARCH": {
+     "mean": 0.4902,
+     "ci": [
+      0.3922,
+      0.5882
+     ]
+    },
+    "M": {
+     "mean": 0.2353,
+     "ci": [
+      0.1569,
+      0.3137
+     ]
+    },
+    "MR": {
+     "mean": 0.2843,
+     "ci": [
+      0.2059,
+      0.3725
+     ]
+    },
+    "RULE": {
+     "mean": 0.402,
+     "ci": [
+      0.3137,
+      0.5
+     ]
+    },
+    "HYBRID": {
+     "mean": 0.4314,
+     "ci": [
+      0.3431,
+      0.5294
+     ]
+    },
+    "HYBRID_05": {
+     "mean": 0.2157,
+     "ci": [
+      0.1373,
+      0.2941
+     ]
+    },
+    "EVIDENCE": {
+     "mean": 0.6275,
+     "ci": [
+      0.5294,
+      0.7157
+     ]
+    }
+   },
+   "accuracy_answerable": {
+    "NO_MEMORY": 0.0,
+    "ALWAYS_SEARCH": 0.4747,
+    "M": 0.2121,
+    "MR": 0.2626,
+    "RULE": 0.3838,
+    "HYBRID": 0.4141,
+    "HYBRID_05": 0.1919,
+    "EVIDENCE": 0.6162
+   },
+   "correct_on_abstention": {
+    "NO_MEMORY": 3,
+    "ALWAYS_SEARCH": 3,
+    "M": 3,
+    "MR": 3,
+    "RULE": 3,
+    "HYBRID": 3,
+    "HYBRID_05": 3,
+    "EVIDENCE": 3
+   },
+   "searches_launched": {
+    "NO_MEMORY": 0.0,
+    "ALWAYS_SEARCH": 1.0,
+    "M": 0.3627,
+    "MR": 0.5882,
+    "RULE": 0.6471,
+    "HYBRID": 0.8431,
+    "HYBRID_05": 0.402,
+    "EVIDENCE": 1.0
+   },
+   "HYBRID_vs_ALWAYS_SEARCH": {
+    "diff": -0.0588,
+    "ci": [
+     -0.1078,
+     -0.0196
+    ],
+    "p_boot": 0.003,
+    "p_holm": 0.003
+   },
+   "RULE_vs_ALWAYS_SEARCH": {
+    "diff": -0.0882,
+    "ci": [
+     -0.1471,
+     -0.0392
+    ],
+    "p_boot": 0.001
+   },
+   "MR_vs_ALWAYS_SEARCH": {
+    "diff": -0.2059,
+    "ci": [
+     -0.2843,
+     -0.1373
+    ],
+    "p_boot": 0.001
+   },
+   "ALWAYS_SEARCH_vs_NO_MEMORY": {
+    "diff": 0.4608,
+    "ci": [
+     0.3725,
+     0.5588
+    ],
+    "p_boot": 0.001
+   },
+   "EVIDENCE_vs_ALWAYS_SEARCH": {
+    "diff": 0.1373,
+    "ci": [
+     0.0588,
+     0.2255
+    ],
+    "p_boot": 0.002
+   },
+   "by_type": {
+    "knowledge-update": {
+     "n": 14,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.7857,
+     "HYBRID": 0.6429,
+     "EVIDENCE": 0.8571
+    },
+    "multi-session": {
+     "n": 23,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.1739,
+     "HYBRID": 0.1304,
+     "EVIDENCE": 0.3913
+    },
+    "single-session-assistant": {
+     "n": 14,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.5714,
+     "HYBRID": 0.5,
+     "EVIDENCE": 0.7143
+    },
+    "single-session-preference": {
+     "n": 5,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.2,
+     "HYBRID": 0.2,
+     "EVIDENCE": 0.2
+    },
+    "single-session-user": {
+     "n": 15,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.9333,
+     "HYBRID": 0.8667,
+     "EVIDENCE": 1.0
+    },
+    "temporal-reasoning": {
+     "n": 28,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.3214,
+     "HYBRID": 0.2857,
+     "EVIDENCE": 0.5
+    }
+   },
+   "search_answer_when_evidence_found": {
+    "n": 82,
+    "accuracy": 0.5488
+   },
+   "search_answer_when_evidence_missed": {
+    "n": 17,
+    "accuracy": 0.1176
+   }
+  },
+  "qwen3-1.7b": {
+   "n": 102,
+   "n_answerable": 99,
+   "n_abstention": 3,
+   "accuracy": {
+    "NO_MEMORY": {
+     "mean": 0.0686,
+     "ci": [
+      0.0294,
+      0.1176
+     ]
+    },
+    "ALWAYS_SEARCH": {
+     "mean": 0.3333,
+     "ci": [
+      0.2451,
+      0.4216
+     ]
+    },
+    "M": {
+     "mean": 0.3137,
+     "ci": [
+      0.2255,
+      0.402
+     ]
+    },
+    "MR": {
+     "mean": 0.3235,
+     "ci": [
+      0.2353,
+      0.4216
+     ]
+    },
+    "RULE": {
+     "mean": 0.2843,
+     "ci": [
+      0.1961,
+      0.3725
+     ]
+    },
+    "HYBRID": {
+     "mean": 0.1667,
+     "ci": [
+      0.098,
+      0.2353
+     ]
+    },
+    "HYBRID_05": {
+     "mean": 0.1863,
+     "ci": [
+      0.1176,
+      0.2647
+     ]
+    },
+    "EVIDENCE": {
+     "mean": 0.3824,
+     "ci": [
+      0.2941,
+      0.4706
+     ]
+    }
+   },
+   "accuracy_answerable": {
+    "NO_MEMORY": 0.0404,
+    "ALWAYS_SEARCH": 0.3232,
+    "M": 0.303,
+    "MR": 0.3131,
+    "RULE": 0.2626,
+    "HYBRID": 0.1414,
+    "HYBRID_05": 0.1717,
+    "EVIDENCE": 0.3737
+   },
+   "correct_on_abstention": {
+    "NO_MEMORY": 3,
+    "ALWAYS_SEARCH": 2,
+    "M": 2,
+    "MR": 2,
+    "RULE": 3,
+    "HYBRID": 3,
+    "HYBRID_05": 2,
+    "EVIDENCE": 2
+   },
+   "searches_launched": {
+    "NO_MEMORY": 0.0,
+    "ALWAYS_SEARCH": 1.0,
+    "M": 0.9216,
+    "MR": 0.9706,
+    "RULE": 0.6471,
+    "HYBRID": 0.3235,
+    "HYBRID_05": 0.549,
+    "EVIDENCE": 1.0
+   },
+   "HYBRID_vs_ALWAYS_SEARCH": {
+    "diff": -0.1667,
+    "ci": [
+     -0.2451,
+     -0.0882
+    ],
+    "p_boot": 0.001,
+    "p_holm": 0.003
+   },
+   "RULE_vs_ALWAYS_SEARCH": {
+    "diff": -0.049,
+    "ci": [
+     -0.098,
+     0.0
+    ],
+    "p_boot": 0.068
+   },
+   "MR_vs_ALWAYS_SEARCH": {
+    "diff": -0.0098,
+    "ci": [
+     -0.0294,
+     0.0
+    ],
+    "p_boot": 0.7466
+   },
+   "ALWAYS_SEARCH_vs_NO_MEMORY": {
+    "diff": 0.2647,
+    "ci": [
+     0.1765,
+     0.3627
+    ],
+    "p_boot": 0.001
+   },
+   "EVIDENCE_vs_ALWAYS_SEARCH": {
+    "diff": 0.049,
+    "ci": [
+     -0.0392,
+     0.1373
+    ],
+    "p_boot": 0.2929
+   },
+   "by_type": {
+    "knowledge-update": {
+     "n": 14,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.4286,
+     "HYBRID": 0.1429,
+     "EVIDENCE": 0.2857
+    },
+    "multi-session": {
+     "n": 23,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.087,
+     "HYBRID": 0.0,
+     "EVIDENCE": 0.1739
+    },
+    "single-session-assistant": {
+     "n": 14,
+     "NO_MEMORY": 0.0714,
+     "ALWAYS_SEARCH": 0.6429,
+     "HYBRID": 0.2857,
+     "EVIDENCE": 0.6429
+    },
+    "single-session-preference": {
+     "n": 5,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.0,
+     "HYBRID": 0.0,
+     "EVIDENCE": 0.2
+    },
+    "single-session-user": {
+     "n": 15,
+     "NO_MEMORY": 0.0,
+     "ALWAYS_SEARCH": 0.4667,
+     "HYBRID": 0.2,
+     "EVIDENCE": 0.7333
+    },
+    "temporal-reasoning": {
+     "n": 28,
+     "NO_MEMORY": 0.1071,
+     "ALWAYS_SEARCH": 0.2857,
+     "HYBRID": 0.1786,
+     "EVIDENCE": 0.2857
+    }
+   },
+   "search_answer_when_evidence_found": {
+    "n": 82,
+    "accuracy": 0.3659
+   },
+   "search_answer_when_evidence_missed": {
+    "n": 17,
+    "accuracy": 0.1176
+   }
+  }
+ },
+ "judge_checks": {
+  "second_judge": "qwen3-8b",
+  "answers_marked_by_both": 0,
+  "agreement": null,
+  "first_yes_second_no": 0,
+  "first_no_second_yes": 0,
+  "answers_containing_the_gold_string": 169,
+  "of_which_marked_correct": 0.787,
+  "share_marked_correct_overall": 0.3069
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "model": "qwen3-1.7b",
+ "thresholds": {
+  "visible": {
+   "threshold": 0.9368,
+   "balanced_accuracy_dev": 0.778,
+   "balanced_accuracy_dev_at_0.5": 0.732,
+   "n_yes": 99,
+   "n_no": 99
+  },
+  "record_first": {
+   "threshold": 0.9365,
+   "balanced_accuracy_dev": 0.571,
+   "balanced_accuracy_dev_at_0.5": 0.505,
+   "n_yes": 99,
+   "n_no": 99
+  },
+  "record_keywords": {
+   "threshold": 0.9998,
+   "balanced_accuracy_dev": 0.682,
+   "balanced_accuracy_dev_at_0.5": 0.606,
+   "n_yes": 99,
+   "n_no": 99
+  }
+ },
+ "reading": {
+  "dev": {
+   "calls": 603,
+   "no_yes_or_no_within_8_tokens": 0,
+   "answer_at_first_token": 202
+  },
+  "test": {
+   "calls": 2307,
+   "no_yes_or_no_within_8_tokens": 0,
+   "answer_at_first_token": 770
+  }
+ }
+}

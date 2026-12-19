@@ -13,7 +13,7 @@
       <p class="kicker">A measured study · small language models · <b>work in progress</b></p>
       <h1>Evicted or unsaid?</h1>
       <p class="lead">An assistant built on a small model loses parts of a long conversation. From what it still sees, a fact that was pushed out of the context and a fact that was never said look exactly the same. A record of what left the context could tell them apart. This page reports four small experiments on whether such a record changes what a small model does, and on who should take the decision.</p>
-      <p class="status"><b>Status.</b> Four pilot experiments on one synthetic task, then a first external check on LongMemEval (19 December 2026), on three small local models. Only decisions are scored, not answers. Nothing here should be read as a general result yet.</p>
+      <p class="status"><b>Status.</b> Four pilot experiments on one synthetic task, then two external checks on LongMemEval (19 December 2026), on three small local models. Answers are marked by a local judge model that has not been checked against a human. Nothing here should be read as a general result yet.</p>
     </header>
 
     <section>
@@ -80,8 +80,20 @@
       </table>
       <p>Deciding in code again beats the model deciding with the record in front of it (+29, +39 and +23 points). But a word-overlap rule with no model reaches 77%, so most of the gain does not come from the model: the hybrid adds 4 and 8 points for the two gemma models and loses 20 for the smallest one, whose yes/no answers could not be measured properly here. On the benchmark's own 27 abstention questions the hybrid is not better. Details in the <a href="https://github.com/1rh7/evicted-or-unsaid#4-on-longmemeval-the-comparison-holds-and-most-of-the-gain-does-not-come-from-the-model">README</a>.</p>
 
-      <h2>7. Next</h2>
-      <p>Score the answers and not only the decisions, fix the measurement for the smallest model, and compare with a system that always searches first. Protocols, raw data, working notes and every script are in the <a href="https://github.com/1rh7/evicted-or-unsaid#readme">repository</a>.</p>
+      <h2>7. Once answers are scored</h2>
+      <p>The first check scored decisions. The second scored the answers, on the benchmark as it is, where the evidence is never on screen. A local judge model marked every answer with the benchmark's own checking prompts; it has not been checked against a human.</p>
+      <table class="design">
+        <thead><tr><th>Reader</th><th>No memory</th><th>Always search</th><th>Hybrid</th><th>Evidence given</th></tr></thead>
+        <tbody>
+          <tr><td>gemma4:e2b</td><td>8%</td><td><b>41%</b></td><td>29%</td><td>53%</td></tr>
+          <tr><td>gemma4:e4b</td><td>7%</td><td><b>49%</b></td><td>44%</td><td>61%</td></tr>
+          <tr><td>qwen3:1.7b</td><td>9%</td><td><b>33%</b></td><td>15%</td><td>40%</td></tr>
+        </tbody>
+      </table>
+      <p>A system that searches on every question beats the hybrid system for all three readers (by 12, 6 and 18 points). When the evidence is never on screen, searching is always right, so a decision can only lose; it saves some searches and helps a little on questions that have no answer. What limits the final accuracy is the search and above all the reader: even with the evidence handed over, the best reader is marked correct 61% of the time.</p>
+
+      <h2>8. Next</h2>
+      <p>Label a sample of answers by hand to check the judge, test a setting where deciding can win (part of the evidence on screen, a costly search, many unanswerable questions), and improve the search and the reading. Protocols, raw data, working notes and every script are in the <a href="https://github.com/1rh7/evicted-or-unsaid#readme">repository</a>.</p>
     </section>
   </main>
   <script src="results/results.js"></script>

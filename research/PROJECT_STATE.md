@@ -2,7 +2,7 @@
 
 Dernière mise à jour : 2026-12-18. Le projet s'appelait TRACE au départ ; il s'appelle maintenant « Evicted or unsaid? ».
 
-**Statut : quatre expériences pilotes réalisées et publiées comme travail en cours. L'architecture n'est pas nouvelle (voir `novelty_assessment.md`). Première vérification externe sur LongMemEval faite le 2026-12-19 (`results_lme1.md`) : la comparaison principale se retrouve, mais une règle sans modèle obtient l'essentiel du gain.**
+**Statut : quatre expériences pilotes réalisées et publiées comme travail en cours. L'architecture n'est pas nouvelle (voir `novelty_assessment.md`). Première vérification externe sur LongMemEval faite le 2026-12-19 (`results_lme1.md`) : la comparaison principale se retrouve, mais une règle sans modèle obtient l'essentiel du gain. Deuxième vérification (`results_lme2.md`) : une fois les réponses notées, chercher à chaque question bat le système hybride.**
 
 | Phase | Travail | État |
 |---|---|---|
