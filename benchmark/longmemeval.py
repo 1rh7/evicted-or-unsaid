@@ -243,3 +243,69 @@ def cells(kinds=RECORD_KINDS, abstention: bool = False):
         out += [("decide", s, k) for s in STATES]
         out += [("record", "evicted", k), ("record", "never", k)]
     return out
+
+
+# ───────────── LME-2: answering, with or without a search (research/protocol_lme2.md) ─────────────
+
+READER_SYSTEM = (
+    "You are a helpful assistant in a long-running conversation with one user. Answer the user's question in one or two "
+    "sentences, using what the user told you. If the user never told you what is needed, say so."
+)
+SEARCH_HEAD = "[Archive search] Earlier messages found for this question, oldest first:"
+NEVER_TOLD = "You have not told me this."  # the fixed reply of the action Q
+TOP_K = 5
+CLIP_FOUND_USER = 1000
+CLIP_FOUND_ASSISTANT = 500
+CONTEXTS = ("window", "search", "evidence")
+
+
+def _rounds(item: Item) -> list[dict]:
+    """The history cut into rounds: one user message and the assistant message that follows it."""
+    out = []
+    for si, se in enumerate(item.sessions):
+        ti = 0
+        while ti < len(se):
+            group = [se[ti]]
+            if se[ti]["role"] == "user" and ti + 1 < len(se) and se[ti + 1]["role"] == "assistant":
+                group.append(se[ti + 1])
+            out.append({"session": si, "messages": group, "evidence": any(m.get("has_answer") for m in group)})
+            ti += len(group)
+    return out
+
+
+def _show(item: Item, rounds: list[dict]) -> str:
+    lines = []
+    for r in rounds:
+        date = item.dates[r["session"]].split(" ")[0]
+        for m in r["messages"]:
+            who = "User" if m["role"] == "user" else "Assistant"
+            lines.append(f"({date}) {who}: {clip(' '.join(m['content'].split()), CLIP_FOUND_USER if m['role'] == 'user' else CLIP_FOUND_ASSISTANT)}")
+    return "\n".join(lines)
+
+
+def search(item: Item, k: int = TOP_K) -> list[dict]:
+    """The k rounds that BM25 ranks highest for the question, returned in history order."""
+    from baselines.bm25 import BM25
+
+    rounds = _rounds(item)
+    ranked = BM25([" ".join(m["content"] for m in r["messages"]) for r in rounds]).rank(item.question)[:k]
+    return [rounds[i] for i in sorted(ranked)]
+
+
+def answer_prompt(item: Item, context: str):
+    """What the reader receives. window: recent messages only. search: plus the rounds found by BM25.
+    evidence: plus the rounds that hold the benchmark's evidence (a perfect search; reference only)."""
+    sys = READER_SYSTEM
+    if context == "search":
+        sys += f"\n\n{SEARCH_HEAD}\n{_show(item, search(item))}"
+    elif context == "evidence":
+        sys += f"\n\n{SEARCH_HEAD}\n{_show(item, [r for r in _rounds(item) if r['evidence']])}"
+    final = f"(Today is {item.q['question_date']}.) {item.question}"
+    return [{"role": "system", "content": sys}, *item.tail(), {"role": "user", "content": final}]
+
+
+def search_recall(item: Item, k: int = TOP_K) -> dict:
+    found = search(item, k)
+    total = sum(r["evidence"] for r in _rounds(item))
+    hit = sum(r["evidence"] for r in found)
+    return {"evidence_rounds": total, "found": hit, "any": hit > 0, "all": total > 0 and hit == total}
