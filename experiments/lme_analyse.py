@@ -95,8 +95,8 @@ def holm(p):
     return out
 
 
-def analyse(path: Path, split: str, thresholds: dict, by_id: dict):
-    model = path.stem.replace(f"lme1-{split}-", "")
+def analyse(path: Path, split: str, thresholds: dict, by_id: dict, model: str | None = None):
+    model = model or path.stem.replace(f"lme1-{split}-", "")
     th_model, th_rule = thresholds["models"][model], thresholds["rule"]
     rows = defaultdict(dict)
     errors, over, tokens_max, mass = 0, 0, 0, defaultdict(list)
